@@ -1,6 +1,6 @@
 # HCB 0.3.0-rc.2 运行时实测切片（MVP）
 
-> **发布状态（2026-12-15）**：GitHub https://github.com/PerryLink/dsh-hcb-runtime-matrix · npm https://www.npmjs.com/package/dsh-hcb-runtime-matrix（0.1.0）。本文中“未发布/未 push”是 MVP 定稿时的历史表述；发布后状态以本行为准。
+> **发布状态（2026-12-15）**：GitHub https://github.com/PerryLink/dsh-hcb-runtime-matrix 已发布（tag v0.1.0）；npm https://www.npmjs.com/package/dsh-hcb-runtime-matrix 尚未发布（首版 bootstrap 需要有效 npm token 或网页手动发布；OIDC 需包已存在）。本文中“未发布/未 push”是 MVP 定稿时的历史表述。
 
 
 > 运行时间：2026-12-14 23:30:50–23:33:21（Asia/Shanghai）  
