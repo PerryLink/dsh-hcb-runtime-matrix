@@ -1,0 +1,81 @@
+{
+  "id": "control-union-search-unpinned",
+  "role": "control",
+  "class": "control-release-age-resolution",
+  "spec": "dsh-union-search",
+  "name": "dsh-union-search",
+  "requestedVersion": null,
+  "selection": "Control: bare-name install of dsh-union-search. On 2026-12-14 pnpm's release-age policy resolved an older release whose engines.dsh rejects 0.3.0-rc.2, while pinned 0.41.58 (core row) passes.",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/dsh-union-search",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-14T15:33:18.945Z",
+  "resolved": {
+    "name": "dsh-union-search",
+    "version": null,
+    "bundleDeclared": null,
+    "dependencySpec": null,
+    "enabled": false,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app"
+    ],
+    "installedManifest": false
+  },
+  "install": {
+    "status": "failed",
+    "exitCode": 1,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 515,
+    "command": "/tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-union-search",
+    "allowBuilds": [],
+    "attemptedVersion": "0.41.4",
+    "blockedBuildScripts": [],
+    "error": "dsh: installation rejected: Plugin dsh-union-search@0.41.4 is incompatible with dsh 0.3.0-rc.2: requirements {\"engines.dsh\":\">=0.1.0-rc.2 <0.3.0-0\"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk explicitly, grant the exact-version exemption for dsh-union-search@0.41.4 on dsh 0.3.0-rc.2 with `dsh plugin allow-version` or the plugin manager, then retry the installation or restart dsh. Exact-version exemption: not active.\nPlugin dsh-union-search@0.41.4 is incompatible with dsh 0.3.0-rc.2: requirements {\"engines.dsh\":\">=0.1.0-rc.2 <0.3.0-0\"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk explicitly, grant the exact-version exemption for dsh-union-search@0.41.4 on dsh 0.3.0-rc.2 with `dsh plugin allow-version` or the plugin manager, then retry the installation or restart dsh. Exact-version exemption: not active.\ndsh: plugin command failed; diagnostics: /tmp/hcb030-6NYYxZ/rows/control-union-search-unpinned/dsh-home/profiles/hcb/.plugin-manager/logs/operation-UBzS3j/pnpm.log"
+  },
+  "dump": {
+    "status": "skipped",
+    "reason": "install failed"
+  },
+  "boot": {
+    "status": "skipped",
+    "reason": "install failed"
+  },
+  "status": "fail",
+  "errors": [
+    "install: dsh: installation rejected: Plugin dsh-union-search@0.41.4 is incompatible with dsh 0.3.0-rc.2: requirements {\"engines.dsh\":\">=0.1.0-rc.2 <0.3.0-0\"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk explicitly, grant the exact-version exemption for dsh-union-search@0.41.4 on dsh 0.3.0-rc.2 with `dsh plugin allow-version` or the plugin manager, then retry the installation or restart dsh. Exact-version exemption: not active.\nPlugin dsh-union-search@0.41.4 is incompatible with dsh 0.3.0-rc.2: requirements {\"engines.dsh\":\">=0.1.0-rc.2 <0.3.0-0\"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk explicitly, grant the exact-version exemption for dsh-union-search@0.41.4 on dsh 0.3.0-rc.2 with `dsh plugin allow-version` or the plugin manager, then retry the installation or restart dsh. Exact-version exemption: not active.\ndsh: plugin command failed; diagnostics: /tmp/hcb030-6NYYxZ/rows/control-union-search-unpinned/dsh-home/profiles/hcb/.plugin-manager/logs/operation-UBzS3j/pnpm.log"
+  ],
+  "warnings": [
+    "install: [WARN] 1 deprecated subdependencies found: whatwg-encoding@3.1.1"
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/control-union-search-unpinned/install.log",
+      "sha256": "d6be258d158a5e122685fb4626bef49eccc2d43176444ddec7b76feb36fe00fe",
+      "bytes": 2177
+    },
+    "profilePackageJson": {
+      "file": "evidence/control-union-search-unpinned/profile-package.json",
+      "sha256": "f00a1f98dcf587ed50225f0dfe1ff7d3188d0ec96ea0484197ae4800287b8d2c",
+      "bytes": 207
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/control-union-search-unpinned/pnpm-workspace.yaml",
+      "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+      "bytes": 61
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 164,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-14T15:33:19.645Z",
+  "evidenceDigest": "41c9a11c7b144221e2c3c0a3487bb4167726329c4d0f1c01d2129353e15b3c95"
+}

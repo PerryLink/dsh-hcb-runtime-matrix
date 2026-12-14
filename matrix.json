@@ -1,0 +1,3161 @@
+{
+  "schema": "hcb-runtime-matrix/0.3.0-mvp/1",
+  "task": "HCB 0.3.0-rc.2 runtime-tested MVP slice",
+  "generatedAt": "2026-12-14T15:33:21.029Z",
+  "runDurationMs": 151120,
+  "environment": {
+    "generatedAt": "2026-12-14T15:31:39.319Z",
+    "runtime": {
+      "source": "bootstrap-npm",
+      "bin": "/tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh",
+      "version": "0.3.0-rc.2",
+      "versionExitCode": 0,
+      "versionCommand": "/tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh --version",
+      "bootstrap": {
+        "package": "@deepseek-ai/dsh",
+        "version": "0.3.0-rc.2",
+        "command": "npm install --no-audit --no-fund --prefix /tmp/hcb030-6NYYxZ/runtime @deepseek-ai/dsh@0.3.0-rc.2",
+        "durationMs": 47931,
+        "logFile": "evidence/runtime-install.log",
+        "logSha256": "d56ef6f8f25a7f2bc8a52962c0e2ec93adacb1e93c1434a18c345951cf02ea62"
+      }
+    },
+    "dshVersion": "0.3.0-rc.2",
+    "node": "v24.22.3",
+    "nodeExecPath": "/home/yy/opt/node-v24.22.3-linux-x64/bin/node",
+    "os": "linux 6.6.114.1-microsoft-standard-WSL2 x64",
+    "platform": "linux",
+    "kernel": "6.6.114.1-microsoft-standard-WSL2",
+    "arch": "x64",
+    "osVersion": "#1 SMP PREEMPT_DYNAMIC Mon Dec  1 20:46:23 UTC 2025",
+    "pnpmVersion": "12.21.0",
+    "npmVersion": "11.19.1",
+    "npmRegistry": "https://registry.npmmirror.com",
+    "template": "web",
+    "bootEnabled": true,
+    "modelCalls": "none (install + dump-config + web boot only; model credentials stripped from child env)",
+    "isolation": "one isolated DSH_HOME per plugin under a fresh mkdtemp work root; system ~/.dsh untouched"
+  },
+  "method": {
+    "isolation": "fresh DSH_HOME per row; fresh web-template profile per row; empty temp cwd per row",
+    "steps": [
+      "profile-init: dsh --profile hcb --from-default-profile web --dump-config",
+      "install: dsh plugin --profile hcb add <spec> [--allow-build=...]",
+      "dump: dsh --profile hcb --dump-config (assert # == <package> layer present)",
+      "boot: dsh --profile hcb --no-open --port 0; wait for \"dsh web: http://...\" after the Loader tree mounts, settle, then SIGTERM"
+    ],
+    "bootAssertion": "web startup line observed and process still alive after settle window; startup line is documented as printed after the complete Loader tree mounts",
+    "modelCalls": "none; model API key environment variables are removed from child processes; no task or provider request is issued",
+    "buildScripts": "pnpm blocks dependency build scripts by default. Plugins that need it declare allowBuilds in plugins.json and the exact pnpm --allow-build flags are recorded per row. Controls without allowBuilds document the default refusal.",
+    "redaction": "web startup token, Bearer tokens and common API-key shapes are redacted before evidence is written",
+    "limitation": "A passing boot proves install + layer composition + Loader-tree mount on the tested Linux host; it does not exercise plugin features, credentials, connectors against real SaaS services, or model-backed behavior."
+  },
+  "runtime": {
+    "source": "bootstrap-npm",
+    "bin": "/tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh",
+    "version": "0.3.0-rc.2",
+    "versionExitCode": 0,
+    "versionCommand": "/tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh --version",
+    "bootstrap": {
+      "package": "@deepseek-ai/dsh",
+      "version": "0.3.0-rc.2",
+      "command": "npm install --no-audit --no-fund --prefix /tmp/hcb030-6NYYxZ/runtime @deepseek-ai/dsh@0.3.0-rc.2",
+      "durationMs": 47931,
+      "logFile": "evidence/runtime-install.log",
+      "logSha256": "d56ef6f8f25a7f2bc8a52962c0e2ec93adacb1e93c1434a18c345951cf02ea62"
+    },
+    "workDir": "<auto mkdtemp; cleaned after run>",
+    "workDirCleaned": true
+  },
+  "selection": {
+    "file": "plugins.json",
+    "notes": "Core rows = plugins that are installable on DSH 0.3.0-rc.2 as of 2026-12-14, pinned to the observed current release so each row is deterministic: official bundles are pinned to 0.3.0-rc.2 because npm dist-tag latest is stale (0.2.3-alpha.1 or older); community rows are the highest-weekly-download bundles from the npm search API (keywords:dsh-plugin, last-week downloads observed 2026-12-14) pinned to their observed latest version because pnpm 12's minimum release-age policy otherwise resolves older releases. Control rows are intentionally bare-name or gate/refusal cases to capture the default resolver behavior: stale official dist-tags, pnpm release-age resolving a 0.3.0-rc.2-incompatible older version, and the pnpm build-script approval gate (tencent-meeting). Weekly download numbers are a 2026-12-14 snapshot, not live values; resolved versions are read from the installed package manifests by run.mjs.",
+    "observedAt": "2026-12-14"
+  },
+  "summary": {
+    "total": 26,
+    "core": 19,
+    "control": 7,
+    "installOk": 20,
+    "dumpOk": 20,
+    "bootOk": 20,
+    "bootFailed": 0,
+    "bootSkipped": 6,
+    "passed": 20,
+    "partial": 0,
+    "failed": 6,
+    "corePassed": 19,
+    "coreFailed": 0
+  },
+  "rows": [
+    {
+      "id": "official-feishu",
+      "role": "core",
+      "class": "official-connector",
+      "spec": "@deepseek-ai/dsh-feishu@0.3.0-rc.2",
+      "name": "@deepseek-ai/dsh-feishu",
+      "requestedVersion": "0.3.0-rc.2",
+      "selection": "Official Feishu/Lark connector; pinned to 0.3.0-rc.2 because npm latest is 0.2.3-alpha.1. Installation needs pnpm build-script approval for @larksuite/cli (explicit --allow-build recorded in run).",
+      "note": null,
+      "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-feishu",
+      "buildPolicy": {
+        "allowBuilds": [
+          "@larksuite/cli"
+        ]
+      },
+      "startedAt": "2026-12-14T15:31:39.325Z",
+      "resolved": {
+        "name": "@deepseek-ai/dsh-feishu",
+        "version": "0.3.0-rc.2",
+        "description": "Feishu plugin: the official lark-cli with its embedded skills, and account connection from the Plugins page",
+        "license": "MIT",
+        "bundleDeclared": true,
+        "engines": {},
+        "dshPeers": {
+          "@deepseek-ai/dsh-cli-account": "0.3.0-rc.2",
+          "@deepseek-ai/dsh-skill": "0.3.0-rc.2",
+          "@deepseek-ai/dsh-subprocess": "0.3.0-rc.2"
+        },
+        "dependencySpec": "0.3.0-rc.2",
+        "enabled": true,
+        "profileBundles": [
+          "@deepseek-ai/dsh-base",
+          "@deepseek-ai/dsh-web-app",
+          "@deepseek-ai/dsh-feishu"
+        ]
+      },
+      "install": {
+        "status": "ok",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 506,
+        "command": "/tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh plugin --profile hcb add @deepseek-ai/dsh-feishu@0.3.0-rc.2 --allow-build=@larksuite/cli",
+        "allowBuilds": [
+          "@larksuite/cli"
+        ],
+        "attemptedVersion": null,
+        "blockedBuildScripts": [],
+        "error": null
+      },
+      "dump": {
+        "status": "ok",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 254,
+        "layerPresent": true,
+        "layerLine": 1420,
+        "layerHeader": "# == @deepseek-ai/dsh-feishu",
+        "pluginRowMatches": 1,
+        "bundleDeclared": true,
+        "sha256": "945ccf3617902dea001d7653d01d520e3b15bc4e4865344a7875f9146d3c07d9",
+        "error": null
+      },
+      "boot": {
+        "status": "ok",
+        "phase": "settled",
+        "startupMs": 2515,
+        "durationMs": 4200,
+        "exitCode": 0,
+        "exitSignal": null,
+        "forcedKill": false,
+        "startupUrl": "http://127.0.0.1:45879/?token=[REDACTED]",
+        "sha256": "68389db9d50e7ba1c27e365e8b2aaece9268e75c018c6a9ecca4354884af1118",
+        "diagnostics": null,
+        "error": null
+      },
+      "status": "pass",
+      "errors": [],
+      "warnings": [
+        "install: Agent skills awaiting approval: @deepseek-ai/dsh-feishu.",
+        "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+      ],
+      "evidence": {
+        "installLog": {
+          "file": "evidence/official-feishu/install.log",
+          "sha256": "bb09521d701cb345fd0f811770cc0f5e8165a20981803add124884edffccd842",
+          "bytes": 1079
+        },
+        "profilePackageJson": {
+          "file": "evidence/official-feishu/profile-package.json",
+          "sha256": "1e8bbe212f8b30ca969ef5b71cf62897555994214e061bc4c8fd23ab22904ab4",
+          "bytes": 289
+        },
+        "profilePnpmWorkspace": {
+          "file": "evidence/official-feishu/pnpm-workspace.yaml",
+          "sha256": "df522dd0d581e5a1f18c658576f0796e7024f69b989aa1e9c29e53a761f8c036",
+          "bytes": 252
+        },
+        "pluginPackageJson": {
+          "file": "evidence/official-feishu/plugin-package.json",
+          "sha256": "72f8ce72d7b01194267c2ee5149fa1eeff38760f92776f5009ff80963b951f15",
+          "bytes": 1970
+        },
+        "dumpConfig": {
+          "file": "evidence/official-feishu/dump-config.yml",
+          "sha256": "945ccf3617902dea001d7653d01d520e3b15bc4e4865344a7875f9146d3c07d9",
+          "bytes": 50998
+        },
+        "bootLog": {
+          "file": "evidence/official-feishu/boot.log",
+          "sha256": "68389db9d50e7ba1c27e365e8b2aaece9268e75c018c6a9ecca4354884af1118",
+          "bytes": 219
+        },
+        "rowJson": {
+          "file": "evidence/official-feishu/row.json",
+          "sha256": "1088854fd77c506a1c7ecb131d44a78b72ae441f107fd65abc3d99b95eafdb9c"
+        }
+      },
+      "setup": {
+        "profileInit": {
+          "exitCode": 0,
+          "timedOut": false,
+          "durationMs": 224,
+          "error": null
+        }
+      },
+      "finishedAt": "2026-12-14T15:31:44.584Z",
+      "evidenceDigest": "4d77138c571aa547c68d48524a942e7f8df9c1b3b6b4ba7275bad85de20ff792"
+    },
+    {
+      "id": "official-notion",
+      "role": "core",
+      "class": "official-connector",
+      "spec": "@deepseek-ai/dsh-notion@0.3.0-rc.2",
+      "name": "@deepseek-ai/dsh-notion",
+      "requestedVersion": "0.3.0-rc.2",
+      "selection": "Official Notion connector; pinned to 0.3.0-rc.2 because npm latest is 0.2.3-alpha.1.",
+      "note": null,
+      "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-notion",
+      "buildPolicy": {
+        "allowBuilds": []
+      },
+      "startedAt": "2026-12-14T15:31:44.633Z",
+      "resolved": {
+        "name": "@deepseek-ai/dsh-notion",
+        "version": "0.3.0-rc.2",
+        "description": "Notion plugin: Notion's hosted MCP server, authorized through the shared MCP manager",
+        "license": "MIT",
+        "bundleDeclared": true,
+        "engines": {},
+        "dshPeers": {},
+        "dependencySpec": "0.3.0-rc.2",
+        "enabled": true,
+        "profileBundles": [
+          "@deepseek-ai/dsh-base",
+          "@deepseek-ai/dsh-web-app",
+          "@deepseek-ai/dsh-notion"
+        ]
+      },
+      "install": {
+        "status": "ok",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 505,
+        "command": "/tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh plugin --profile hcb add @deepseek-ai/dsh-notion@0.3.0-rc.2",
+        "allowBuilds": [],
+        "attemptedVersion": null,
+        "blockedBuildScripts": [],
+        "error": null
+      },
+      "dump": {
+        "status": "ok",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 196,
+        "layerPresent": true,
+        "layerLine": 1420,
+        "layerHeader": "# == @deepseek-ai/dsh-notion",
+        "pluginRowMatches": 1,
+        "bundleDeclared": true,
+        "sha256": "90bed2bc2cd0cf3070d99657a88c75ff9a8ad0a0f50ad10ff96bd42c02ce4d0f",
+        "error": null
+      },
+      "boot": {
+        "status": "ok",
+        "phase": "settled",
+        "startupMs": 2285,
+        "durationMs": 3934,
+        "exitCode": 0,
+        "exitSignal": null,
+        "forcedKill": false,
+        "startupUrl": "http://127.0.0.1:45287/?token=[REDACTED]",
+        "sha256": "4accdcbf8c67811175abb798d93a43472ebecf9963ba7522b16db9dadcd98e4d",
+        "diagnostics": null,
+        "error": null
+      },
+      "status": "pass",
+      "errors": [],
+      "warnings": [
+        "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+      ],
+      "evidence": {
+        "installLog": {
+          "file": "evidence/official-notion/install.log",
+          "sha256": "6b151768d323839c27ce37c4a323e742407359e41dd2d4ae43646ba704e19aa2",
+          "bytes": 863
+        },
+        "profilePackageJson": {
+          "file": "evidence/official-notion/profile-package.json",
+          "sha256": "b561e88dd8e655355f41654d8d29e59fee2a925b174776da11e0fa4bd7f6faf3",
+          "bytes": 289
+        },
+        "profilePnpmWorkspace": {
+          "file": "evidence/official-notion/pnpm-workspace.yaml",
+          "sha256": "9b2f2956cc777ee359d5bd9e823d117b939f8e6c0f79df122d2389d993a9c40f",
+          "bytes": 128
+        },
+        "pluginPackageJson": {
+          "file": "evidence/official-notion/plugin-package.json",
+          "sha256": "07a413060ef5d4d905aafc8e3f3c6004f05338a857c4704365fa7ab602d72c2a",
+          "bytes": 1817
+        },
+        "dumpConfig": {
+          "file": "evidence/official-notion/dump-config.yml",
+          "sha256": "90bed2bc2cd0cf3070d99657a88c75ff9a8ad0a0f50ad10ff96bd42c02ce4d0f",
+          "bytes": 50998
+        },
+        "bootLog": {
+          "file": "evidence/official-notion/boot.log",
+          "sha256": "4accdcbf8c67811175abb798d93a43472ebecf9963ba7522b16db9dadcd98e4d",
+          "bytes": 219
+        },
+        "rowJson": {
+          "file": "evidence/official-notion/row.json",
+          "sha256": "387327cd283d65af8c721c1713ff9c90a7268df34b9e10e216f815f8635c50f7"
+        }
+      },
+      "setup": {
+        "profileInit": {
+          "exitCode": 0,
+          "timedOut": false,
+          "durationMs": 218,
+          "error": null
+        }
+      },
+      "finishedAt": "2026-12-14T15:31:49.583Z",
+      "evidenceDigest": "4a0bb0c3b78c0fc55b37c6da89fe844af126956fecc04becf0a8164f1a423fc1"
+    },
+    {
+      "id": "official-tencent-docs",
+      "role": "core",
+      "class": "official-connector",
+      "spec": "@deepseek-ai/dsh-tencent-docs@0.3.0-rc.2",
+      "name": "@deepseek-ai/dsh-tencent-docs",
+      "requestedVersion": "0.3.0-rc.2",
+      "selection": "Official Tencent Docs connector; pinned to 0.3.0-rc.2 because npm latest is 0.2.3-alpha.1.",
+      "note": null,
+      "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-tencent-docs",
+      "buildPolicy": {
+        "allowBuilds": []
+      },
+      "startedAt": "2026-12-14T15:31:49.605Z",
+      "resolved": {
+        "name": "@deepseek-ai/dsh-tencent-docs",
+        "version": "0.3.0-rc.2",
+        "description": "Tencent Docs plugin: Tencent Docs' hosted MCP server, authorized through the shared MCP manager",
+        "license": "MIT",
+        "bundleDeclared": true,
+        "engines": {},
+        "dshPeers": {},
+        "dependencySpec": "0.3.0-rc.2",
+        "enabled": true,
+        "profileBundles": [
+          "@deepseek-ai/dsh-base",
+          "@deepseek-ai/dsh-web-app",
+          "@deepseek-ai/dsh-tencent-docs"
+        ]
+      },
+      "install": {
+        "status": "ok",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 471,
+        "command": "/tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh plugin --profile hcb add @deepseek-ai/dsh-tencent-docs@0.3.0-rc.2",
+        "allowBuilds": [],
+        "attemptedVersion": null,
+        "blockedBuildScripts": [],
+        "error": null
+      },
+      "dump": {
+        "status": "ok",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 236,
+        "layerPresent": true,
+        "layerLine": 1420,
+        "layerHeader": "# == @deepseek-ai/dsh-tencent-docs",
+        "pluginRowMatches": 1,
+        "bundleDeclared": true,
+        "sha256": "1220f9234c47a92147bdeafd940d9b5f62480ff322e9e90089fca9fe7612ec01",
+        "error": null
+      },
+      "boot": {
+        "status": "ok",
+        "phase": "settled",
+        "startupMs": 2811,
+        "durationMs": 4501,
+        "exitCode": 0,
+        "exitSignal": null,
+        "forcedKill": false,
+        "startupUrl": "http://127.0.0.1:46181/?token=[REDACTED]",
+        "sha256": "da84f9aa3ebd82ebdd599e2f12d3e27b281aed68993900d6a24d4a5b5c42c455",
+        "diagnostics": null,
+        "error": null
+      },
+      "status": "pass",
+      "errors": [],
+      "warnings": [
+        "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+      ],
+      "evidence": {
+        "installLog": {
+          "file": "evidence/official-tencent-docs/install.log",
+          "sha256": "244320b9b0cce340974d7a0f468dbe57b78f8598b2467c64b785306e977874b6",
+          "bytes": 881
+        },
+        "profilePackageJson": {
+          "file": "evidence/official-tencent-docs/profile-package.json",
+          "sha256": "c3c11e6e9ef782737f6d41154655099e30cf976dacd123ec4c42cb34ab2e2846",
+          "bytes": 301
+        },
+        "profilePnpmWorkspace": {
+          "file": "evidence/official-tencent-docs/pnpm-workspace.yaml",
+          "sha256": "bc13641e31e1e92bd35efb049511ddae79c624dd2a7ba50e8e53108bf4f9fd36",
+          "bytes": 134
+        },
+        "pluginPackageJson": {
+          "file": "evidence/official-tencent-docs/plugin-package.json",
+          "sha256": "b112bae2f2d57f90af2c986d3c020ebde3592aacc55b36819e75cb882d436abf",
+          "bytes": 1840
+        },
+        "dumpConfig": {
+          "file": "evidence/official-tencent-docs/dump-config.yml",
+          "sha256": "1220f9234c47a92147bdeafd940d9b5f62480ff322e9e90089fca9fe7612ec01",
+          "bytes": 51016
+        },
+        "bootLog": {
+          "file": "evidence/official-tencent-docs/boot.log",
+          "sha256": "da84f9aa3ebd82ebdd599e2f12d3e27b281aed68993900d6a24d4a5b5c42c455",
+          "bytes": 219
+        },
+        "rowJson": {
+          "file": "evidence/official-tencent-docs/row.json",
+          "sha256": "0c6569618fe3eac8301235942a7ceb7f042b10cb752e076dada2be8bb6460854"
+        }
+      },
+      "setup": {
+        "profileInit": {
+          "exitCode": 0,
+          "timedOut": false,
+          "durationMs": 165,
+          "error": null
+        }
+      },
+      "finishedAt": "2026-12-14T15:31:55.055Z",
+      "evidenceDigest": "c10f02d29d1e4b416473baceedc9101896f20853a81c392dac1fc8ef4d0f726e"
+    },
+    {
+      "id": "official-subagent-codex",
+      "role": "core",
+      "class": "official-on-demand",
+      "spec": "@deepseek-ai/dsh-subagent-codex@0.3.0-rc.2",
+      "name": "@deepseek-ai/dsh-subagent-codex",
+      "requestedVersion": "0.3.0-rc.2",
+      "selection": "Official on-demand Codex subagent provider bundle; pinned to 0.3.0-rc.2 (npm latest tag is 0.0.1-rc.1).",
+      "note": null,
+      "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-subagent-codex",
+      "buildPolicy": {
+        "allowBuilds": []
+      },
+      "startedAt": "2026-12-14T15:31:55.078Z",
+      "resolved": {
+        "name": "@deepseek-ai/dsh-subagent-codex",
+        "version": "0.3.0-rc.2",
+        "description": "One-shot Codex subagent provider over the official app-server protocol",
+        "license": "MIT",
+        "bundleDeclared": true,
+        "engines": {},
+        "dshPeers": {
+          "@deepseek-ai/dsh-error": "0.3.0-rc.2",
+          "@deepseek-ai/dsh-llm": "0.3.0-rc.2",
+          "@deepseek-ai/dsh-session": "0.3.0-rc.2",
+          "@deepseek-ai/dsh-subagent": "0.3.0-rc.2",
+          "@deepseek-ai/dsh-subprocess": "0.3.0-rc.2",
+          "@deepseek-ai/dsh-timeout": "0.3.0-rc.2"
+        },
+        "dependencySpec": "0.3.0-rc.2",
+        "enabled": true,
+        "profileBundles": [
+          "@deepseek-ai/dsh-base",
+          "@deepseek-ai/dsh-web-app",
+          "@deepseek-ai/dsh-subagent-codex"
+        ]
+      },
+      "install": {
+        "status": "ok",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 494,
+        "command": "/tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh plugin --profile hcb add @deepseek-ai/dsh-subagent-codex@0.3.0-rc.2",
+        "allowBuilds": [],
+        "attemptedVersion": null,
+        "blockedBuildScripts": [],
+        "error": null
+      },
+      "dump": {
+        "status": "ok",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 185,
+        "layerPresent": true,
+        "layerLine": 1420,
+        "layerHeader": "# == @deepseek-ai/dsh-subagent-codex",
+        "pluginRowMatches": 1,
+        "bundleDeclared": true,
+        "sha256": "0a9fe0e1c9635121b2af8b1afbc56e9447880e7ad7bfb8d2c74aaa447c6c95b1",
+        "error": null
+      },
+      "boot": {
+        "status": "ok",
+        "phase": "settled",
+        "startupMs": 2214,
+        "durationMs": 3889,
+        "exitCode": 0,
+        "exitSignal": null,
+        "forcedKill": false,
+        "startupUrl": "http://127.0.0.1:45571/?token=[REDACTED]",
+        "sha256": "dcff8c006805a4219e3001bb7a693a39e8cc8b9e6d4746615e890c44dd244c34",
+        "diagnostics": null,
+        "error": null
+      },
+      "status": "pass",
+      "errors": [],
+      "warnings": [
+        "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+      ],
+      "evidence": {
+        "installLog": {
+          "file": "evidence/official-subagent-codex/install.log",
+          "sha256": "bd4a6145902727fa553ae6ccf33b3d21c9380ced02cb02f5c915d498316abfca",
+          "bytes": 1017
+        },
+        "profilePackageJson": {
+          "file": "evidence/official-subagent-codex/profile-package.json",
+          "sha256": "2c907c17fc18158c184fba6231117aee7259fd8137edf611d36bc62bbcf322c3",
+          "bytes": 305
+        },
+        "profilePnpmWorkspace": {
+          "file": "evidence/official-subagent-codex/pnpm-workspace.yaml",
+          "sha256": "3642d7258f5ce9e69587ed1a8b951bf680d9700e629972cad3bbfbcc650226b6",
+          "bytes": 271
+        },
+        "pluginPackageJson": {
+          "file": "evidence/official-subagent-codex/plugin-package.json",
+          "sha256": "e7ad6c45d2952bbd52d02f69715d2bbd6270e79d7b5c93f8f81d424eb13f6c7f",
+          "bytes": 2596
+        },
+        "dumpConfig": {
+          "file": "evidence/official-subagent-codex/dump-config.yml",
+          "sha256": "0a9fe0e1c9635121b2af8b1afbc56e9447880e7ad7bfb8d2c74aaa447c6c95b1",
+          "bytes": 51179
+        },
+        "bootLog": {
+          "file": "evidence/official-subagent-codex/boot.log",
+          "sha256": "dcff8c006805a4219e3001bb7a693a39e8cc8b9e6d4746615e890c44dd244c34",
+          "bytes": 219
+        },
+        "rowJson": {
+          "file": "evidence/official-subagent-codex/row.json",
+          "sha256": "737dba09c410d5c1d29323841e3e242441c3be367ada7028a5541e7234da90ac"
+        }
+      },
+      "setup": {
+        "profileInit": {
+          "exitCode": 0,
+          "timedOut": false,
+          "durationMs": 161,
+          "error": null
+        }
+      },
+      "finishedAt": "2026-12-14T15:31:59.885Z",
+      "evidenceDigest": "e9b859995d8e4148806d04810837d887fe89c975fe7b4c8c1834a7ea7539598f"
+    },
+    {
+      "id": "official-timeline",
+      "role": "core",
+      "class": "official-optional-bundle",
+      "spec": "@deepseek-ai/dsh-timeline@0.3.0-rc.2",
+      "name": "@deepseek-ai/dsh-timeline",
+      "requestedVersion": "0.3.0-rc.2",
+      "selection": "Official optional timeline bundle; pinned to 0.3.0-rc.2 because npm latest is 0.2.3-alpha.1.",
+      "note": null,
+      "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-timeline",
+      "buildPolicy": {
+        "allowBuilds": []
+      },
+      "startedAt": "2026-12-14T15:31:59.913Z",
+      "resolved": {
+        "name": "@deepseek-ai/dsh-timeline",
+        "version": "0.3.0-rc.2",
+        "description": "Replace Todo in long-running sessions with task trees, a live progress bar, and timed reports",
+        "license": "MIT",
+        "bundleDeclared": true,
+        "engines": {},
+        "dshPeers": {
+          "@deepseek-ai/dsh-error": "0.3.0-rc.2",
+          "@deepseek-ai/dsh-scope": "0.3.0-rc.2",
+          "@deepseek-ai/dsh-session-store": "0.3.0-rc.2",
+          "@deepseek-ai/dsh-tools": "0.3.0-rc.2"
+        },
+        "dependencySpec": "0.3.0-rc.2",
+        "enabled": true,
+        "profileBundles": [
+          "@deepseek-ai/dsh-base",
+          "@deepseek-ai/dsh-web-app",
+          "@deepseek-ai/dsh-timeline"
+        ]
+      },
+      "install": {
+        "status": "ok",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 615,
+        "command": "/tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh plugin --profile hcb add @deepseek-ai/dsh-timeline@0.3.0-rc.2",
+        "allowBuilds": [],
+        "attemptedVersion": null,
+        "blockedBuildScripts": [],
+        "error": null
+      },
+      "dump": {
+        "status": "ok",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 252,
+        "layerPresent": true,
+        "layerLine": 1420,
+        "layerHeader": "# == @deepseek-ai/dsh-timeline",
+        "pluginRowMatches": 1,
+        "bundleDeclared": true,
+        "sha256": "e1b74996c5ce91433c52e6f29d87ed75a8f1d8cad9d89e87f69a6ce105edac31",
+        "error": null
+      },
+      "boot": {
+        "status": "ok",
+        "phase": "settled",
+        "startupMs": 2460,
+        "durationMs": 4135,
+        "exitCode": 0,
+        "exitSignal": null,
+        "forcedKill": false,
+        "startupUrl": "http://127.0.0.1:45161/?token=[REDACTED]",
+        "sha256": "607cf5369f10e08df21201d6353e87845de83af1bb9d4dd7b992cdd82072f974",
+        "diagnostics": null,
+        "error": null
+      },
+      "status": "pass",
+      "errors": [],
+      "warnings": [
+        "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+      ],
+      "evidence": {
+        "installLog": {
+          "file": "evidence/official-timeline/install.log",
+          "sha256": "cbed56c27968d03333454e1119de5a60f1185b7816f90555a421538d0d157d00",
+          "bytes": 1120
+        },
+        "profilePackageJson": {
+          "file": "evidence/official-timeline/profile-package.json",
+          "sha256": "f3e0551068eab5b65c081952b3ce10ccc815660e9bb98c33db5a3ff1a41c1acd",
+          "bytes": 293
+        },
+        "profilePnpmWorkspace": {
+          "file": "evidence/official-timeline/pnpm-workspace.yaml",
+          "sha256": "9bff81354949d01c54b79034a5c13668ce8b53bd785689c5466acd4e2d54e56c",
+          "bytes": 392
+        },
+        "pluginPackageJson": {
+          "file": "evidence/official-timeline/plugin-package.json",
+          "sha256": "a77716b69d9e64102d49a0c0c91a2fdb1ed9093036f5a3bbcef1cf7be356abfd",
+          "bytes": 4255
+        },
+        "dumpConfig": {
+          "file": "evidence/official-timeline/dump-config.yml",
+          "sha256": "e1b74996c5ce91433c52e6f29d87ed75a8f1d8cad9d89e87f69a6ce105edac31",
+          "bytes": 51017
+        },
+        "bootLog": {
+          "file": "evidence/official-timeline/boot.log",
+          "sha256": "607cf5369f10e08df21201d6353e87845de83af1bb9d4dd7b992cdd82072f974",
+          "bytes": 219
+        },
+        "rowJson": {
+          "file": "evidence/official-timeline/row.json",
+          "sha256": "668b3430fffd89460e6135191bae9be5e89b9fbba64e39837d030f5c7c559ad9"
+        }
+      },
+      "setup": {
+        "profileInit": {
+          "exitCode": 0,
+          "timedOut": false,
+          "durationMs": 201,
+          "error": null
+        }
+      },
+      "finishedAt": "2026-12-14T15:32:05.193Z",
+      "evidenceDigest": "874bdd2d99ab3bb755777a77612fc0c225b666b0197f52f4e541a2276d51fef5"
+    },
+    {
+      "id": "official-wecom",
+      "role": "core",
+      "class": "official-connector",
+      "spec": "@deepseek-ai/dsh-wecom@0.3.0-rc.2",
+      "name": "@deepseek-ai/dsh-wecom",
+      "requestedVersion": "0.3.0-rc.2",
+      "selection": "Official WeCom connector; pinned to 0.3.0-rc.2 because npm latest is 0.2.3-alpha.1.",
+      "note": null,
+      "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-wecom",
+      "buildPolicy": {
+        "allowBuilds": []
+      },
+      "startedAt": "2026-12-14T15:32:05.214Z",
+      "resolved": {
+        "name": "@deepseek-ai/dsh-wecom",
+        "version": "0.3.0-rc.2",
+        "description": "WeCom plugin: the official wecom-cli with its skills, and authorization from the Plugins page",
+        "license": "MIT",
+        "bundleDeclared": true,
+        "engines": {},
+        "dshPeers": {
+          "@deepseek-ai/dsh-cli-account": "0.3.0-rc.2",
+          "@deepseek-ai/dsh-upstream-skills": "0.3.0-rc.2"
+        },
+        "dependencySpec": "0.3.0-rc.2",
+        "enabled": true,
+        "profileBundles": [
+          "@deepseek-ai/dsh-base",
+          "@deepseek-ai/dsh-web-app",
+          "@deepseek-ai/dsh-wecom"
+        ]
+      },
+      "install": {
+        "status": "ok",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 704,
+        "command": "/tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh plugin --profile hcb add @deepseek-ai/dsh-wecom@0.3.0-rc.2",
+        "allowBuilds": [],
+        "attemptedVersion": null,
+        "blockedBuildScripts": [],
+        "error": null
+      },
+      "dump": {
+        "status": "ok",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 178,
+        "layerPresent": true,
+        "layerLine": 1420,
+        "layerHeader": "# == @deepseek-ai/dsh-wecom",
+        "pluginRowMatches": 1,
+        "bundleDeclared": true,
+        "sha256": "38399f1abf7054fe342fec5703d266c94efb6394464b846b25721bb6fed61eee",
+        "error": null
+      },
+      "boot": {
+        "status": "ok",
+        "phase": "settled",
+        "startupMs": 2133,
+        "durationMs": 3820,
+        "exitCode": 0,
+        "exitSignal": null,
+        "forcedKill": false,
+        "startupUrl": "http://127.0.0.1:46555/?token=[REDACTED]",
+        "sha256": "c3d70f6fcebe2c15a7052714daeb58424b0749c3c34d0332aee4a45d0ab4e059",
+        "diagnostics": null,
+        "error": null
+      },
+      "status": "pass",
+      "errors": [],
+      "warnings": [
+        "install: Agent skills awaiting approval: @deepseek-ai/dsh-wecom.",
+        "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+      ],
+      "evidence": {
+        "installLog": {
+          "file": "evidence/official-wecom/install.log",
+          "sha256": "32fca56e5e4ee323e65797dfa1f2c4ac8120683e99232b0238ec49ed9892ec7d",
+          "bytes": 993
+        },
+        "profilePackageJson": {
+          "file": "evidence/official-wecom/profile-package.json",
+          "sha256": "46410c27b6ff998042fb61f118f9225a3015e6d7c98640cf095620cbe5e91c3d",
+          "bytes": 287
+        },
+        "profilePnpmWorkspace": {
+          "file": "evidence/official-wecom/pnpm-workspace.yaml",
+          "sha256": "21b6b46759b7ff2a12417c7d851d222ac7a4d350a005711dc359fc02bd8b274f",
+          "bytes": 173
+        },
+        "pluginPackageJson": {
+          "file": "evidence/official-wecom/plugin-package.json",
+          "sha256": "d7847896cf39013f5cf12ab64e55375036dca49ea6d9dbdf2a8243fa04f42b55",
+          "bytes": 1877
+        },
+        "dumpConfig": {
+          "file": "evidence/official-wecom/dump-config.yml",
+          "sha256": "38399f1abf7054fe342fec5703d266c94efb6394464b846b25721bb6fed61eee",
+          "bytes": 50995
+        },
+        "bootLog": {
+          "file": "evidence/official-wecom/boot.log",
+          "sha256": "c3d70f6fcebe2c15a7052714daeb58424b0749c3c34d0332aee4a45d0ab4e059",
+          "bytes": 219
+        },
+        "rowJson": {
+          "file": "evidence/official-wecom/row.json",
+          "sha256": "6666a687aa414e5716e6ebf2957ea8c61c10cddc352dfb13b08d0912788719e4"
+        }
+      },
+      "setup": {
+        "profileInit": {
+          "exitCode": 0,
+          "timedOut": false,
+          "durationMs": 205,
+          "error": null
+        }
+      },
+      "finishedAt": "2026-12-14T15:32:10.181Z",
+      "evidenceDigest": "ecea4ce69d6edc61f0c0d64356d7b8b7057f5070d69b3ec979505f2f38ed5b96"
+    },
+    {
+      "id": "community-mobile-plugin",
+      "role": "core",
+      "class": "community-high-download",
+      "spec": "dsh-mobile-plugin@0.5.187",
+      "name": "dsh-mobile-plugin",
+      "requestedVersion": "0.5.187",
+      "selection": "Highest-download community plugin family (mobile API / relay client); ~365k weekly downloads observed 2026-12-14; pinned to the observed latest version.",
+      "note": null,
+      "sourceUrl": "https://www.npmjs.com/package/dsh-mobile-plugin",
+      "buildPolicy": {
+        "allowBuilds": []
+      },
+      "startedAt": "2026-12-14T15:32:10.199Z",
+      "resolved": {
+        "name": "dsh-mobile-plugin",
+        "version": "0.5.187",
+        "description": "Mobile API (/api/mobile/v1) and relay client for the DSH mobile app — desktop profile build (dsh 0.2.x / 0.3.x, peers resolved by the host)",
+        "license": "MIT",
+        "bundleDeclared": true,
+        "engines": {
+          "dsh": ">=0.2.0-0 || ^0.3.0-alpha.1"
+        },
+        "dshPeers": {
+          "@deepseek-ai/dsh-client-locale": "^0.1.1-rc.2 || ^0.2.0-rc.1 || ^0.2.1-rc.2 || ^0.2.2-rc.1 || ^0.2.3-alpha.1 || ^0.3.0-alpha.1",
+          "@deepseek-ai/dsh-settings": "^0.1.1-rc.2 || ^0.2.0-rc.1 || ^0.2.1-rc.2 || ^0.2.2-rc.1 || ^0.2.3-alpha.1 || ^0.3.0-alpha.1",
+          "@deepseek-ai/dsh-tools": "^0.1.1-rc.2 || ^0.2.0-rc.1 || ^0.2.1-rc.2 || ^0.2.2-rc.1 || ^0.2.3-alpha.1 || ^0.3.0-alpha.1"
+        },
+        "dependencySpec": "0.5.187",
+        "enabled": true,
+        "profileBundles": [
+          "@deepseek-ai/dsh-base",
+          "@deepseek-ai/dsh-web-app",
+          "dsh-mobile-plugin"
+        ]
+      },
+      "install": {
+        "status": "ok",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 827,
+        "command": "/tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-mobile-plugin@0.5.187",
+        "allowBuilds": [],
+        "attemptedVersion": null,
+        "blockedBuildScripts": [],
+        "error": null
+      },
+      "dump": {
+        "status": "ok",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 184,
+        "layerPresent": true,
+        "layerLine": 1420,
+        "layerHeader": "# == dsh-mobile-plugin",
+        "pluginRowMatches": 1,
+        "bundleDeclared": true,
+        "sha256": "420198f1e6638e586e0625318a22754d46ecdef013ca8a6d55e1ed8159e46daa",
+        "error": null
+      },
+      "boot": {
+        "status": "ok",
+        "phase": "settled",
+        "startupMs": 2515,
+        "durationMs": 4203,
+        "exitCode": 0,
+        "exitSignal": null,
+        "forcedKill": false,
+        "startupUrl": "http://127.0.0.1:46269/?token=[REDACTED]",
+        "sha256": "7d1118964a61574734b7fd157162fe871d2ee512de7a9c3a72830f667e01a510",
+        "diagnostics": null,
+        "error": null
+      },
+      "status": "pass",
+      "errors": [],
+      "warnings": [
+        "install: Agent skills awaiting approval: dsh-mobile-plugin.",
+        "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+      ],
+      "evidence": {
+        "installLog": {
+          "file": "evidence/community-mobile-plugin/install.log",
+          "sha256": "67a00136266f5caf52dc20843c6427983887a76d804dacbda69c4624383df63b",
+          "bytes": 962
+        },
+        "profilePackageJson": {
+          "file": "evidence/community-mobile-plugin/profile-package.json",
+          "sha256": "fc6d73ff172473d46eadee66c7762094229a4b36deaf9793a1918fb03e7c08d0",
+          "bytes": 274
+        },
+        "profilePnpmWorkspace": {
+          "file": "evidence/community-mobile-plugin/pnpm-workspace.yaml",
+          "sha256": "78e2a03442d77dcdb3862228f5135083663308f286d4af2da4cba992cea8ba09",
+          "bytes": 117
+        },
+        "pluginPackageJson": {
+          "file": "evidence/community-mobile-plugin/plugin-package.json",
+          "sha256": "0d2faca71dd146f8273e7a2c0923fd7a02d6edaed6d27b68612cbf0f7b169af5",
+          "bytes": 9121
+        },
+        "dumpConfig": {
+          "file": "evidence/community-mobile-plugin/dump-config.yml",
+          "sha256": "420198f1e6638e586e0625318a22754d46ecdef013ca8a6d55e1ed8159e46daa",
+          "bytes": 50988
+        },
+        "bootLog": {
+          "file": "evidence/community-mobile-plugin/boot.log",
+          "sha256": "7d1118964a61574734b7fd157162fe871d2ee512de7a9c3a72830f667e01a510",
+          "bytes": 219
+        },
+        "rowJson": {
+          "file": "evidence/community-mobile-plugin/row.json",
+          "sha256": "57bbfdecec4985dcd243d1ee08d2b854181c11706e45c611adbcc0beb3f25abe"
+        }
+      },
+      "setup": {
+        "profileInit": {
+          "exitCode": 0,
+          "timedOut": false,
+          "durationMs": 253,
+          "error": null
+        }
+      },
+      "finishedAt": "2026-12-14T15:32:15.756Z",
+      "evidenceDigest": "fef83dcd9d611055388a14bdfb480ef29389c4c0c2b8af5ba93e3916a1388e21"
+    },
+    {
+      "id": "community-windows-mcp",
+      "role": "core",
+      "class": "community-high-download",
+      "spec": "dsh-windows-mcp@0.2.23",
+      "name": "dsh-windows-mcp",
+      "requestedVersion": "0.2.23",
+      "selection": "Top weekly-download community plugin (~694k/week observed 2026-12-14); Windows desktop automation bundle run on this Linux host to see whether install and Loader mount are platform-gated; pinned to observed latest.",
+      "note": null,
+      "sourceUrl": "https://www.npmjs.com/package/dsh-windows-mcp",
+      "buildPolicy": {
+        "allowBuilds": []
+      },
+      "startedAt": "2026-12-14T15:32:15.777Z",
+      "resolved": {
+        "name": "dsh-windows-mcp",
+        "version": "0.2.23",
+        "description": "Windows desktop automation for DeepSeek Harness — plugs CursorTouch/Windows-MCP (screenshot, UI automation, input, clipboard, processes, registry) into DSH through the official MCP client bridge.",
+        "license": "MIT",
+        "bundleDeclared": true,
+        "engines": {
+          "node": ">=22"
+        },
+        "dshPeers": {},
+        "dependencySpec": "0.2.23",
+        "enabled": true,
+        "profileBundles": [
+          "@deepseek-ai/dsh-base",
+          "@deepseek-ai/dsh-web-app",
+          "dsh-windows-mcp"
+        ]
+      },
+      "install": {
+        "status": "ok",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 478,
+        "command": "/tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-windows-mcp@0.2.23",
+        "allowBuilds": [],
+        "attemptedVersion": null,
+        "blockedBuildScripts": [],
+        "error": null
+      },
+      "dump": {
+        "status": "ok",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 155,
+        "layerPresent": true,
+        "layerLine": 1420,
+        "layerHeader": "# == dsh-windows-mcp",
+        "pluginRowMatches": 1,
+        "bundleDeclared": true,
+        "sha256": "29149ec47761de7e19328f205e0a3bdfaf69b641d880da668e5f7fe06396b467",
+        "error": null
+      },
+      "boot": {
+        "status": "ok",
+        "phase": "settled",
+        "startupMs": 2579,
+        "durationMs": 4261,
+        "exitCode": 0,
+        "exitSignal": null,
+        "forcedKill": false,
+        "startupUrl": "http://127.0.0.1:44941/?token=[REDACTED]",
+        "sha256": "35ff42d03b17a0d7bea6102131ea108b3ca52b1c6855dfd765cb384bbee2534a",
+        "diagnostics": null,
+        "error": null
+      },
+      "status": "pass",
+      "errors": [],
+      "warnings": [],
+      "evidence": {
+        "installLog": {
+          "file": "evidence/community-windows-mcp/install.log",
+          "sha256": "44ceb756e63d5332e7ef5bd285546da613f54ea9f62b02bda1b3da79cff21d5b",
+          "bytes": 743
+        },
+        "profilePackageJson": {
+          "file": "evidence/community-windows-mcp/profile-package.json",
+          "sha256": "582e9a09e799321fcb352fa349f5aa81bd46c2d3afb1d0882da8088623050f9d",
+          "bytes": 269
+        },
+        "profilePnpmWorkspace": {
+          "file": "evidence/community-windows-mcp/pnpm-workspace.yaml",
+          "sha256": "8e32a1539aec9c054ad9fd8041f9d3818cde5aae0f6c40ac3f6c57712d56c1bc",
+          "bytes": 114
+        },
+        "pluginPackageJson": {
+          "file": "evidence/community-windows-mcp/plugin-package.json",
+          "sha256": "756ec47a7efd79cca5d3a85d7c46d510fdbffcfa9a8df5d330456e75503f5203",
+          "bytes": 1490
+        },
+        "dumpConfig": {
+          "file": "evidence/community-windows-mcp/dump-config.yml",
+          "sha256": "29149ec47761de7e19328f205e0a3bdfaf69b641d880da668e5f7fe06396b467",
+          "bytes": 51544
+        },
+        "bootLog": {
+          "file": "evidence/community-windows-mcp/boot.log",
+          "sha256": "35ff42d03b17a0d7bea6102131ea108b3ca52b1c6855dfd765cb384bbee2534a",
+          "bytes": 219
+        },
+        "rowJson": {
+          "file": "evidence/community-windows-mcp/row.json",
+          "sha256": "f98f62893b83f89b3183a2f31b56e42899850f5022efafb9de632ac1ed8d6f87"
+        }
+      },
+      "setup": {
+        "profileInit": {
+          "exitCode": 0,
+          "timedOut": false,
+          "durationMs": 183,
+          "error": null
+        }
+      },
+      "finishedAt": "2026-12-14T15:32:20.912Z",
+      "evidenceDigest": "ab280478d5d32a1d6f5af921da264169f5cd6126e9a32ddd113d986a92fb9861"
+    },
+    {
+      "id": "community-tokenbank",
+      "role": "core",
+      "class": "community-high-download",
+      "spec": "dsh-tokenbank@0.3.21",
+      "name": "dsh-tokenbank",
+      "requestedVersion": "0.3.21",
+      "selection": "~417k weekly downloads observed 2026-12-14; free-model provider bundle. Only install/dump/boot are exercised (no model request); pinned to observed latest.",
+      "note": null,
+      "sourceUrl": "https://www.npmjs.com/package/dsh-tokenbank",
+      "buildPolicy": {
+        "allowBuilds": []
+      },
+      "startedAt": "2026-12-14T15:32:20.942Z",
+      "resolved": {
+        "name": "dsh-tokenbank",
+        "version": "0.3.21",
+        "description": "DSH 免费模型插件：一键使用免费模型，自动更新无须配置；注册领免费 APIKey 送 $5 体验金，TOKEN「炒股」、每日签到、分享领TOKEN、凭证托管（闲置临时额度转永久余额）。TokenBank官网：https://bank.skillpie.cn。",
+        "license": "MIT",
+        "bundleDeclared": true,
+        "engines": {
+          "node": ">=22.13",
+          "dsh": ">=0.2.1-rc.3"
+        },
+        "dshPeers": {},
+        "dependencySpec": "0.3.21",
+        "enabled": true,
+        "profileBundles": [
+          "@deepseek-ai/dsh-base",
+          "@deepseek-ai/dsh-web-app",
+          "dsh-tokenbank"
+        ]
+      },
+      "install": {
+        "status": "ok",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 543,
+        "command": "/tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-tokenbank@0.3.21",
+        "allowBuilds": [],
+        "attemptedVersion": null,
+        "blockedBuildScripts": [],
+        "error": null
+      },
+      "dump": {
+        "status": "ok",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 195,
+        "layerPresent": true,
+        "layerLine": 1420,
+        "layerHeader": "# == dsh-tokenbank",
+        "pluginRowMatches": 1,
+        "bundleDeclared": true,
+        "sha256": "1feeaa5882ee062e9dfb966fc32e0bb4914a0b127c5074737eacdde2524e7ccc",
+        "error": null
+      },
+      "boot": {
+        "status": "ok",
+        "phase": "settled",
+        "startupMs": 2670,
+        "durationMs": 4335,
+        "exitCode": 0,
+        "exitSignal": null,
+        "forcedKill": false,
+        "startupUrl": "http://127.0.0.1:46251/?token=[REDACTED]",
+        "sha256": "3f08d82633f84604da1d74faa28ee1a2f8a78dd95249591daf4a08abe4761566",
+        "diagnostics": null,
+        "error": null
+      },
+      "status": "pass",
+      "errors": [],
+      "warnings": [],
+      "evidence": {
+        "installLog": {
+          "file": "evidence/community-tokenbank/install.log",
+          "sha256": "8e297cedf672d53c0b12f7a30204e7054003435e77f594909fa7d61011b4002a",
+          "bytes": 737
+        },
+        "profilePackageJson": {
+          "file": "evidence/community-tokenbank/profile-package.json",
+          "sha256": "4d489f121268e8b3315b0bc62a48eb5f713dbc246d500e50ad21132579c86ea9",
+          "bytes": 265
+        },
+        "profilePnpmWorkspace": {
+          "file": "evidence/community-tokenbank/pnpm-workspace.yaml",
+          "sha256": "776e01fe69a987f93301c0d76f5e323976a4cea36ed2976637267a7d0a86044b",
+          "bytes": 112
+        },
+        "pluginPackageJson": {
+          "file": "evidence/community-tokenbank/plugin-package.json",
+          "sha256": "28d3bcda948c6230df8c672bdc3e9f76f743b63749665eeddc7fdb427b186748",
+          "bytes": 1404
+        },
+        "dumpConfig": {
+          "file": "evidence/community-tokenbank/dump-config.yml",
+          "sha256": "1feeaa5882ee062e9dfb966fc32e0bb4914a0b127c5074737eacdde2524e7ccc",
+          "bytes": 50996
+        },
+        "bootLog": {
+          "file": "evidence/community-tokenbank/boot.log",
+          "sha256": "3f08d82633f84604da1d74faa28ee1a2f8a78dd95249591daf4a08abe4761566",
+          "bytes": 219
+        },
+        "rowJson": {
+          "file": "evidence/community-tokenbank/row.json",
+          "sha256": "96d1142ef60f0b1ab7fc5d9a3cfab8079383c4adf20104ce3513f0a79977dc74"
+        }
+      },
+      "setup": {
+        "profileInit": {
+          "exitCode": 0,
+          "timedOut": false,
+          "durationMs": 190,
+          "error": null
+        }
+      },
+      "finishedAt": "2026-12-14T15:32:26.301Z",
+      "evidenceDigest": "86fb186af32c665c54b5e035bb1e539c3c2be372840ea24d934e04aa221a2d36"
+    },
+    {
+      "id": "community-cheso-design",
+      "role": "core",
+      "class": "community-high-download",
+      "spec": "dsh-cheso-design@0.1.9",
+      "name": "dsh-cheso-design",
+      "requestedVersion": "0.1.9",
+      "selection": "~182k weekly downloads observed 2026-12-14; presentation/design bundle; pinned to observed latest (0.1.9 supports 0.3.0-rc.2; bare-name resolution is a control row).",
+      "note": null,
+      "sourceUrl": "https://www.npmjs.com/package/dsh-cheso-design",
+      "buildPolicy": {
+        "allowBuilds": []
+      },
+      "startedAt": "2026-12-14T15:32:26.329Z",
+      "resolved": {
+        "name": "dsh-cheso-design",
+        "version": "0.1.9",
+        "description": "Turn your ideas, files, and research into presentations (PPT), images, posters, videos and motion with Cheso",
+        "license": "MIT",
+        "bundleDeclared": true,
+        "engines": {
+          "dsh": ">=0.2.1-rc.1"
+        },
+        "dshPeers": {
+          "@deepseek-ai/dsh-tools": ">=0.2.1-rc.1 || >=0.2.2-rc.1 || >=0.3.0-rc.1"
+        },
+        "dependencySpec": "0.1.9",
+        "enabled": true,
+        "profileBundles": [
+          "@deepseek-ai/dsh-base",
+          "@deepseek-ai/dsh-web-app",
+          "dsh-cheso-design"
+        ]
+      },
+      "install": {
+        "status": "ok",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 432,
+        "command": "/tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-cheso-design@0.1.9",
+        "allowBuilds": [],
+        "attemptedVersion": null,
+        "blockedBuildScripts": [],
+        "error": null
+      },
+      "dump": {
+        "status": "ok",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 155,
+        "layerPresent": true,
+        "layerLine": 1420,
+        "layerHeader": "# == dsh-cheso-design",
+        "pluginRowMatches": 1,
+        "bundleDeclared": true,
+        "sha256": "7ffea50cc45c2157dfe97d70209cd69e2cd76c3e2834701bfba0355cced4001c",
+        "error": null
+      },
+      "boot": {
+        "status": "ok",
+        "phase": "settled",
+        "startupMs": 2020,
+        "durationMs": 3695,
+        "exitCode": 0,
+        "exitSignal": null,
+        "forcedKill": false,
+        "startupUrl": "http://127.0.0.1:46107/?token=[REDACTED]",
+        "sha256": "451ecdd4aab2e7ce6f7abbd621ac15f29275fa929562069e9e0e6de96207bd2c",
+        "diagnostics": null,
+        "error": null
+      },
+      "status": "pass",
+      "errors": [],
+      "warnings": [
+        "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+      ],
+      "evidence": {
+        "installLog": {
+          "file": "evidence/community-cheso-design/install.log",
+          "sha256": "ab7e8b2c3a33e5ef48e37e795401ff01ff9022e37561ef760f4e95e0be8f44ec",
+          "bytes": 824
+        },
+        "profilePackageJson": {
+          "file": "evidence/community-cheso-design/profile-package.json",
+          "sha256": "a05f663436b8e135e242694ed7eec6ba08bf98686e7c83a26843d1bba8b85c00",
+          "bytes": 270
+        },
+        "profilePnpmWorkspace": {
+          "file": "evidence/community-cheso-design/pnpm-workspace.yaml",
+          "sha256": "fc60bee02efad2cfeb4100ba3612fac411764c839a396d2c353df9bd2f2835cf",
+          "bytes": 114
+        },
+        "pluginPackageJson": {
+          "file": "evidence/community-cheso-design/plugin-package.json",
+          "sha256": "43d96677c41f688b172087224c2c775a0888d72defd0f3bbfa7ca7821d9ade0d",
+          "bytes": 2137
+        },
+        "dumpConfig": {
+          "file": "evidence/community-cheso-design/dump-config.yml",
+          "sha256": "7ffea50cc45c2157dfe97d70209cd69e2cd76c3e2834701bfba0355cced4001c",
+          "bytes": 50981
+        },
+        "bootLog": {
+          "file": "evidence/community-cheso-design/boot.log",
+          "sha256": "451ecdd4aab2e7ce6f7abbd621ac15f29275fa929562069e9e0e6de96207bd2c",
+          "bytes": 219
+        },
+        "rowJson": {
+          "file": "evidence/community-cheso-design/row.json",
+          "sha256": "eec251156c11b1364a3259894c8f082339db90a220076042f9351aee108d2c06"
+        }
+      },
+      "setup": {
+        "profileInit": {
+          "exitCode": 0,
+          "timedOut": false,
+          "durationMs": 163,
+          "error": null
+        }
+      },
+      "finishedAt": "2026-12-14T15:32:30.870Z",
+      "evidenceDigest": "76a07abba201e3f1344291d80ac7f204f4503391276b1f7093d3af8845060ac7"
+    },
+    {
+      "id": "community-context",
+      "role": "core",
+      "class": "community-high-download",
+      "spec": "dsh-context@0.95.1",
+      "name": "dsh-context",
+      "requestedVersion": "0.95.1",
+      "selection": "~116k weekly downloads observed 2026-12-14; context insight/management bundle; pinned to observed latest.",
+      "note": null,
+      "sourceUrl": "https://www.npmjs.com/package/dsh-context",
+      "buildPolicy": {
+        "allowBuilds": []
+      },
+      "startedAt": "2026-12-14T15:32:30.908Z",
+      "resolved": {
+        "name": "dsh-context",
+        "version": "0.95.1",
+        "description": "A DeepSeek Harness plugin for context insight and management, with context dashboard and context command, for understanding how the context is made of, and how it evolves.",
+        "license": "Apache-2.0",
+        "bundleDeclared": true,
+        "engines": {
+          "node": "^22.19.0 || >=24.0.0",
+          "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1 || >=0.3.0-rc.2"
+        },
+        "dshPeers": {
+          "@deepseek-ai/dsh-client-ui-primitives": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1 || >=0.3.0-rc.2",
+          "@deepseek-ai/dsh-session": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1 || >=0.3.0-rc.2"
+        },
+        "dependencySpec": "0.95.1",
+        "enabled": true,
+        "profileBundles": [
+          "@deepseek-ai/dsh-base",
+          "@deepseek-ai/dsh-web-app",
+          "dsh-context"
+        ]
+      },
+      "install": {
+        "status": "ok",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 534,
+        "command": "/tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-context@0.95.1",
+        "allowBuilds": [],
+        "attemptedVersion": null,
+        "blockedBuildScripts": [],
+        "error": null
+      },
+      "dump": {
+        "status": "ok",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 208,
+        "layerPresent": true,
+        "layerLine": 1420,
+        "layerHeader": "# == dsh-context",
+        "pluginRowMatches": 1,
+        "bundleDeclared": true,
+        "sha256": "702a013af8cae9abe4591d8997694fda99a238271821865a949f51d891e735c4",
+        "error": null
+      },
+      "boot": {
+        "status": "ok",
+        "phase": "settled",
+        "startupMs": 2339,
+        "durationMs": 3996,
+        "exitCode": 0,
+        "exitSignal": null,
+        "forcedKill": false,
+        "startupUrl": "http://127.0.0.1:46513/?token=[REDACTED]",
+        "sha256": "1a2979ad8f6d667e5d918f9ecded7ead5552001ef2f80c5c9dcc28eb98a3afff",
+        "diagnostics": null,
+        "error": null
+      },
+      "status": "pass",
+      "errors": [],
+      "warnings": [
+        "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+      ],
+      "evidence": {
+        "installLog": {
+          "file": "evidence/community-context/install.log",
+          "sha256": "0a9dd3dd5b4fde2b3a60000226e9e9fc02408dfdac6dde02f616c5edb731dfdb",
+          "bytes": 813
+        },
+        "profilePackageJson": {
+          "file": "evidence/community-context/profile-package.json",
+          "sha256": "2de7c3d5af8ebd13008b1a16b8ffb6edee00b64847a66124617006e9e4beaa79",
+          "bytes": 261
+        },
+        "profilePnpmWorkspace": {
+          "file": "evidence/community-context/pnpm-workspace.yaml",
+          "sha256": "3fbf5fecf361a0af2a2cdc5f51581467579128f3445902ef50563b0b3b2b3a57",
+          "bytes": 110
+        },
+        "pluginPackageJson": {
+          "file": "evidence/community-context/plugin-package.json",
+          "sha256": "a717af2123c297fbec8b36053757fb3de5e061087fe35eb51b07f5cc71b97d1d",
+          "bytes": 5003
+        },
+        "dumpConfig": {
+          "file": "evidence/community-context/dump-config.yml",
+          "sha256": "702a013af8cae9abe4591d8997694fda99a238271821865a949f51d891e735c4",
+          "bytes": 50977
+        },
+        "bootLog": {
+          "file": "evidence/community-context/boot.log",
+          "sha256": "1a2979ad8f6d667e5d918f9ecded7ead5552001ef2f80c5c9dcc28eb98a3afff",
+          "bytes": 219
+        },
+        "rowJson": {
+          "file": "evidence/community-context/row.json",
+          "sha256": "317ed2827a6cb89aa3b8495a0ef9dca9d738c0a9c9b7c2b834ef5a775e626c01"
+        }
+      },
+      "setup": {
+        "profileInit": {
+          "exitCode": 0,
+          "timedOut": false,
+          "durationMs": 193,
+          "error": null
+        }
+      },
+      "finishedAt": "2026-12-14T15:32:35.945Z",
+      "evidenceDigest": "bfb3efbe0a028da19fad4ca7eea8089b77ab9bb657a1ba1f612bd1464f15988e"
+    },
+    {
+      "id": "community-union-search",
+      "role": "core",
+      "class": "community-high-download",
+      "spec": "dsh-union-search@0.41.58",
+      "name": "dsh-union-search",
+      "requestedVersion": "0.41.58",
+      "selection": "~99k weekly downloads observed 2026-12-14; union web-search bundle (former dsh-free-search); pinned to observed latest (0.41.58 supports 0.3.0-rc.2; bare-name resolution is a control row).",
+      "note": null,
+      "sourceUrl": "https://www.npmjs.com/package/dsh-union-search",
+      "buildPolicy": {
+        "allowBuilds": []
+      },
+      "startedAt": "2026-12-14T15:32:35.985Z",
+      "resolved": {
+        "name": "dsh-union-search",
+        "version": "0.41.58",
+        "description": "Union web search for DeepSeek Harness (renamed from dsh-free-search): free keyless engines + many professional paid search APIs — 68 usable engines across free-keyless / freemium / paid tiers (Bing/DuckDuckGo/360/Degoog/WeChat/Toutiao/SearXNG multi-instance union, Exa/Tavily/Keenable/Firecrawl/Parallel keyless; Zhihu global/site via MCP and Perplexity/SerpBase/Serply/DeepSeek official/You.com/Baidu/Kimi/Aliyun/Doubao/Zhipu/Bocha/Metaso with key; OpenAI/Gemini/Claude/Grok model built-in search, explicit-only) + auto smart routing + global engine enable/disable & fallback priority + multi mode (parallel top-3 merge) + multi_search cross-source tool + failure-aware fallback + block system built-in search toggle + experimental free advance_fetch (no API key, no billing; host-twin GitHub-Flavored Markdown conversion + CSS selector/fields structured extraction) + time filtering + platform search + web_fetch + vertical-slot engines (news/baike/wiki/image/video/dev: sogou-video, wikipedia, stackoverflow, csdn; 8 keyless external SERP engines yahoo/yahoojp/seznam/naver/daum/bilibili/googlenews/mwmbl; 10 browser-tier engines that borrow a logged-in browser via dsh-browser-cdp with no search API key: baidu/so360/sogou/yandex/mojeek/ecosia/brave/google/google-hk browser variants plus bing_browser (continuation-only: inserted once when the plain-HTTP bing path returns a degraded SERP)), with web settings UI.",
+        "license": "MIT",
+        "bundleDeclared": true,
+        "engines": {
+          "node": ">=20",
+          "dsh": ">=0.1.0-rc.2 <0.4.0-0"
+        },
+        "dshPeers": {
+          "@deepseek-ai/dsh-client-ui-commands": "0.1.0-rc.2 || 0.1.0-rc.3 || 0.1.0-rc.6 || 0.1.0-rc.7 || 0.1.0-rc.8 || 0.1.1-rc.1 || 0.1.1-rc.2 || 0.1.2-rc.1 || 0.1.5-rc.1 || 0.1.5-rc.2 || 0.1.5-rc.3 || 0.1.7-rc.1 || 0.1.7-rc.2 || 0.2.0-rc.1 || 0.2.0-rc.2 || 0.2.1-rc.1 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.4 || 0.2.2-rc.5 || 0.3.0-rc.1",
+          "@deepseek-ai/dsh-client-ui-plugin-manager": "0.1.0-rc.2 || 0.1.0-rc.3 || 0.1.0-rc.6 || 0.1.0-rc.7 || 0.1.0-rc.8 || 0.1.1-rc.1 || 0.1.1-rc.2 || 0.1.2-rc.1 || 0.1.5-rc.1 || 0.1.5-rc.2 || 0.1.5-rc.3 || 0.1.7-rc.1 || 0.1.7-rc.2 || 0.2.0-rc.1 || 0.2.0-rc.2 || 0.2.1-rc.1 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.4 || 0.2.2-rc.5 || 0.3.0-rc.1",
+          "@deepseek-ai/dsh-client-ui-renderer": "0.1.0-rc.2 || 0.1.0-rc.3 || 0.1.0-rc.6 || 0.1.0-rc.7 || 0.1.0-rc.8 || 0.1.1-rc.1 || 0.1.1-rc.2 || 0.1.2-rc.1 || 0.1.5-rc.1 || 0.1.5-rc.2 || 0.1.5-rc.3 || 0.1.7-rc.1 || 0.1.7-rc.2 || 0.2.0-rc.1 || 0.2.0-rc.2 || 0.2.1-rc.1 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.4 || 0.2.2-rc.5 || 0.3.0-rc.1",
+          "@deepseek-ai/dsh-settings": "0.1.0-rc.2 || 0.1.0-rc.3 || 0.1.0-rc.6 || 0.1.0-rc.7 || 0.1.0-rc.8 || 0.1.1-rc.1 || 0.1.1-rc.2 || 0.1.2-rc.1 || 0.1.5-rc.1 || 0.1.5-rc.2 || 0.1.5-rc.3 || 0.1.7-rc.1 || 0.1.7-rc.2 || 0.2.0-rc.1 || 0.2.0-rc.2 || 0.2.1-rc.1 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.4 || 0.2.2-rc.5 || 0.3.0-rc.1",
+          "@deepseek-ai/dsh-tools": "0.1.0-rc.2 || 0.1.0-rc.3 || 0.1.0-rc.6 || 0.1.0-rc.7 || 0.1.0-rc.8 || 0.1.1-rc.1 || 0.1.1-rc.2 || 0.1.2-rc.1 || 0.1.5-rc.1 || 0.1.5-rc.2 || 0.1.5-rc.3 || 0.1.7-rc.1 || 0.1.7-rc.2 || 0.2.0-rc.1 || 0.2.0-rc.2 || 0.2.1-rc.1 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.4 || 0.2.2-rc.5 || 0.3.0-rc.1"
+        },
+        "dependencySpec": "0.41.58",
+        "enabled": true,
+        "profileBundles": [
+          "@deepseek-ai/dsh-base",
+          "@deepseek-ai/dsh-web-app",
+          "dsh-union-search"
+        ]
+      },
+      "install": {
+        "status": "ok",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 509,
+        "command": "/tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-union-search@0.41.58",
+        "allowBuilds": [],
+        "attemptedVersion": null,
+        "blockedBuildScripts": [],
+        "error": null
+      },
+      "dump": {
+        "status": "ok",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 163,
+        "layerPresent": true,
+        "layerLine": 1420,
+        "layerHeader": "# == dsh-union-search",
+        "pluginRowMatches": 1,
+        "bundleDeclared": true,
+        "sha256": "61131eef22c3679bf563f651d7df51e930add7593e4ffd5e74e47e90528a1114",
+        "error": null
+      },
+      "boot": {
+        "status": "ok",
+        "phase": "settled",
+        "startupMs": 2481,
+        "durationMs": 4133,
+        "exitCode": 0,
+        "exitSignal": null,
+        "forcedKill": false,
+        "startupUrl": "http://127.0.0.1:46095/?token=[REDACTED]",
+        "sha256": "cefd587ff16c57ec4b42b284737fab8efe0c7392bbc236f089ae993020dfa09e",
+        "diagnostics": null,
+        "error": null
+      },
+      "status": "pass",
+      "errors": [],
+      "warnings": [
+        "install: [WARN] 1 deprecated subdependencies found: whatwg-encoding@3.1.1"
+      ],
+      "evidence": {
+        "installLog": {
+          "file": "evidence/community-union-search/install.log",
+          "sha256": "9d7b995656813943918be2cc8e63e341aeef4e8cbc5c76df847ae5f0c163ebb0",
+          "bytes": 848
+        },
+        "profilePackageJson": {
+          "file": "evidence/community-union-search/profile-package.json",
+          "sha256": "cc6b459bdb79539b3e231340976f6a8b99bab9692ff56742f8d667adbca3e6a7",
+          "bytes": 272
+        },
+        "profilePnpmWorkspace": {
+          "file": "evidence/community-union-search/pnpm-workspace.yaml",
+          "sha256": "50b0f743e76e8a24bb65cf735ba2e427b336e999b2328dcac6b234c6023f776c",
+          "bytes": 116
+        },
+        "pluginPackageJson": {
+          "file": "evidence/community-union-search/plugin-package.json",
+          "sha256": "df69a868c2bc41dc1712cb1cbf079cee419edce498272ac435ffe65f29c614ba",
+          "bytes": 9832
+        },
+        "dumpConfig": {
+          "file": "evidence/community-union-search/dump-config.yml",
+          "sha256": "61131eef22c3679bf563f651d7df51e930add7593e4ffd5e74e47e90528a1114",
+          "bytes": 51066
+        },
+        "bootLog": {
+          "file": "evidence/community-union-search/boot.log",
+          "sha256": "cefd587ff16c57ec4b42b284737fab8efe0c7392bbc236f089ae993020dfa09e",
+          "bytes": 219
+        },
+        "rowJson": {
+          "file": "evidence/community-union-search/row.json",
+          "sha256": "5b8be3b6b70d7137bbb5a6b174c70e09206404aeb023e580f08712379639fccc"
+        }
+      },
+      "setup": {
+        "profileInit": {
+          "exitCode": 0,
+          "timedOut": false,
+          "durationMs": 146,
+          "error": null
+        }
+      },
+      "finishedAt": "2026-12-14T15:32:41.030Z",
+      "evidenceDigest": "fa1a886423156e4f7790fe1a9b336cc2927ec1fe108d374d3d6a2db1d5a74956"
+    },
+    {
+      "id": "community-prime-memory",
+      "role": "core",
+      "class": "community-high-download",
+      "spec": "dsh-prime-memory@0.32.2",
+      "name": "dsh-prime-memory",
+      "requestedVersion": "0.32.2",
+      "selection": "~76k weekly downloads observed 2026-12-14; layered memory bundle; pinned to observed latest.",
+      "note": null,
+      "sourceUrl": "https://www.npmjs.com/package/dsh-prime-memory",
+      "buildPolicy": {
+        "allowBuilds": []
+      },
+      "startedAt": "2026-12-14T15:32:41.057Z",
+      "resolved": {
+        "name": "dsh-prime-memory",
+        "version": "0.32.2",
+        "description": "L0~L3 分层蒸馏记忆插件 for DeepSeek Harness：自动捕获对话（L0）、抽取原子记忆（L1）、整合场景块（L2）、蒸馏核心画像/团队方法论（L3），并在模型步骤前自动召回注入。移植自 MemoryCore (TencentDB Agent Memory) 的管线设计。",
+        "license": "MIT",
+        "bundleDeclared": true,
+        "engines": {
+          "node": ">=22.16.0",
+          "dsh": ">=0.1.0-rc.2 <0.4.0-0"
+        },
+        "dshPeers": {
+          "@deepseek-ai/dsh-agent": ">=0.1.0-rc.2 <0.4.0-0",
+          "@deepseek-ai/dsh-client-connection": ">=0.1.0-rc.2 <0.4.0-0",
+          "@deepseek-ai/dsh-client-ui-primitives": ">=0.1.0-rc.2 <0.4.0-0",
+          "@deepseek-ai/dsh-home-paths": ">=0.1.0-rc.2 <0.4.0-0",
+          "@deepseek-ai/dsh-llm": ">=0.1.0-rc.2 <0.4.0-0",
+          "@deepseek-ai/dsh-session": ">=0.1.0-rc.2 <0.4.0-0",
+          "@deepseek-ai/dsh-settings": ">=0.1.0-rc.2 <0.4.0-0",
+          "@deepseek-ai/dsh-system-prompt": ">=0.1.0-rc.2 <0.4.0-0",
+          "@deepseek-ai/dsh-tools": ">=0.1.0-rc.2 <0.4.0-0"
+        },
+        "dependencySpec": "0.32.2",
+        "enabled": true,
+        "profileBundles": [
+          "@deepseek-ai/dsh-base",
+          "@deepseek-ai/dsh-web-app",
+          "dsh-prime-memory"
+        ]
+      },
+      "install": {
+        "status": "ok",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 486,
+        "command": "/tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-prime-memory@0.32.2",
+        "allowBuilds": [],
+        "attemptedVersion": null,
+        "blockedBuildScripts": [],
+        "error": null
+      },
+      "dump": {
+        "status": "ok",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 165,
+        "layerPresent": true,
+        "layerLine": 1420,
+        "layerHeader": "# == dsh-prime-memory",
+        "pluginRowMatches": 1,
+        "bundleDeclared": true,
+        "sha256": "15e781c82ef75a73510bd345d4eadd516a44885386f52d5254f5e0b5b2b6fe14",
+        "error": null
+      },
+      "boot": {
+        "status": "ok",
+        "phase": "settled",
+        "startupMs": 2336,
+        "durationMs": 3999,
+        "exitCode": 0,
+        "exitSignal": null,
+        "forcedKill": false,
+        "startupUrl": "http://127.0.0.1:46217/?token=[REDACTED]",
+        "sha256": "7def7cf9ff47c7f463b6e7e5dd993dd2f8db207d9d6c646c9ca99f8fd7d5a442",
+        "diagnostics": null,
+        "error": null
+      },
+      "status": "pass",
+      "errors": [],
+      "warnings": [
+        "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+      ],
+      "evidence": {
+        "installLog": {
+          "file": "evidence/community-prime-memory/install.log",
+          "sha256": "347f80ecc83c8e1e0c18b7a1a82e90d25de80542e59aec87c4c273c70c48fbe1",
+          "bytes": 675
+        },
+        "profilePackageJson": {
+          "file": "evidence/community-prime-memory/profile-package.json",
+          "sha256": "82cfc95fb60a230914b7b0912e20e75b88cf34840742e0569e50ebf8923a1dd7",
+          "bytes": 271
+        },
+        "profilePnpmWorkspace": {
+          "file": "evidence/community-prime-memory/pnpm-workspace.yaml",
+          "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+          "bytes": 61
+        },
+        "pluginPackageJson": {
+          "file": "evidence/community-prime-memory/plugin-package.json",
+          "sha256": "c9c1ca2cb2ab7ff77fc0953893bdc92354931c4bca27af45a5ead5e6879cd5bc",
+          "bytes": 5465
+        },
+        "dumpConfig": {
+          "file": "evidence/community-prime-memory/dump-config.yml",
+          "sha256": "15e781c82ef75a73510bd345d4eadd516a44885386f52d5254f5e0b5b2b6fe14",
+          "bytes": 50986
+        },
+        "bootLog": {
+          "file": "evidence/community-prime-memory/boot.log",
+          "sha256": "7def7cf9ff47c7f463b6e7e5dd993dd2f8db207d9d6c646c9ca99f8fd7d5a442",
+          "bytes": 219
+        },
+        "rowJson": {
+          "file": "evidence/community-prime-memory/row.json",
+          "sha256": "e086cd9ea4521545ec3860c24800dfaa562986de027ffefa3e87ec99620c701f"
+        }
+      },
+      "setup": {
+        "profileInit": {
+          "exitCode": 0,
+          "timedOut": false,
+          "durationMs": 155,
+          "error": null
+        }
+      },
+      "finishedAt": "2026-12-14T15:32:45.961Z",
+      "evidenceDigest": "afc306b10630728a6f119d83da2c48b86256e8246379c2398954d303e1103e97"
+    },
+    {
+      "id": "community-perm-gate",
+      "role": "core",
+      "class": "community-high-download",
+      "spec": "dsh-perm-gate@5.10.83",
+      "name": "dsh-perm-gate",
+      "requestedVersion": "5.10.83",
+      "selection": "~67k weekly downloads observed 2026-12-14; permission-gate bundle (description targets the 0.1.5 line but current engines.dsh allows 0.3.0-rc.2; tested as-is); pinned to observed latest.",
+      "note": null,
+      "sourceUrl": "https://www.npmjs.com/package/dsh-perm-gate",
+      "buildPolicy": {
+        "allowBuilds": []
+      },
+      "startedAt": "2026-12-14T15:32:45.987Z",
+      "resolved": {
+        "name": "dsh-perm-gate",
+        "version": "5.10.83",
+        "description": "DSH permission-gate for the DeepSeek Harness 0.1.5 line: a single self-sufficient, deterministic-first, fail-closed gate covering P0 hard-deny -> P1 session grant -> P2 static rule (allow/deny) chain -> P3 optional LLM semantic classifier -> P4 ask, with command whitelist/blacklist.",
+        "license": "MIT",
+        "bundleDeclared": true,
+        "engines": {
+          "node": ">=24",
+          "dsh": ">=0.1.0-rc.2 <0.4.0-0"
+        },
+        "dshPeers": {
+          "@deepseek-ai/dsh-client-locale": ">=0.1.0-rc.2 <0.4.0-0",
+          "@deepseek-ai/dsh-client-ui-renderer": ">=0.1.0-rc.2 <0.4.0-0",
+          "@deepseek-ai/dsh-client-ui-settings": ">=0.1.0-rc.2 <0.4.0-0",
+          "@deepseek-ai/dsh-settings": ">=0.1.0-rc.2 <0.4.0-0",
+          "@deepseek-ai/dsh-client-ui-conversation": ">=0.1.0-rc.2 <0.4.0-0"
+        },
+        "dependencySpec": "5.10.83",
+        "enabled": true,
+        "profileBundles": [
+          "@deepseek-ai/dsh-base",
+          "@deepseek-ai/dsh-web-app",
+          "dsh-perm-gate"
+        ]
+      },
+      "install": {
+        "status": "ok",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 509,
+        "command": "/tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-perm-gate@5.10.83",
+        "allowBuilds": [],
+        "attemptedVersion": null,
+        "blockedBuildScripts": [],
+        "error": null
+      },
+      "dump": {
+        "status": "ok",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 150,
+        "layerPresent": true,
+        "layerLine": 1455,
+        "layerHeader": "# == dsh-perm-gate",
+        "pluginRowMatches": 1,
+        "bundleDeclared": true,
+        "sha256": "ca0ea7db543421408498b0fbdda5d300f8329ca1df02faf1b9b056b086f9bec4",
+        "error": null
+      },
+      "boot": {
+        "status": "ok",
+        "phase": "settled",
+        "startupMs": 2141,
+        "durationMs": 3803,
+        "exitCode": 0,
+        "exitSignal": null,
+        "forcedKill": false,
+        "startupUrl": "http://127.0.0.1:46551/?token=[REDACTED]",
+        "sha256": "91b5c0d6bc378070255a27e9c7c2bfd59ea686b8c44905a767047b73cf20ec77",
+        "diagnostics": null,
+        "error": null
+      },
+      "status": "pass",
+      "errors": [],
+      "warnings": [
+        "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+      ],
+      "evidence": {
+        "installLog": {
+          "file": "evidence/community-perm-gate/install.log",
+          "sha256": "bda719373727aea8b0147efc9ec023b86c9a34f32c394e1946516bcc32361403",
+          "bytes": 827
+        },
+        "profilePackageJson": {
+          "file": "evidence/community-perm-gate/profile-package.json",
+          "sha256": "d5019b27804be2a4dbe32d502e2153e054c94f95cfad4a06da0e208a85e33cf2",
+          "bytes": 266
+        },
+        "profilePnpmWorkspace": {
+          "file": "evidence/community-perm-gate/pnpm-workspace.yaml",
+          "sha256": "30c4f27a913bba2c6fff6245d22982dfd6dd4385bbd5d0839c5445f3a5a2e512",
+          "bytes": 113
+        },
+        "pluginPackageJson": {
+          "file": "evidence/community-perm-gate/plugin-package.json",
+          "sha256": "0be514ff112f16f5952ae62efe9dc2d39dddacd43bfa4c9fc26d719a33363be4",
+          "bytes": 5147
+        },
+        "dumpConfig": {
+          "file": "evidence/community-perm-gate/dump-config.yml",
+          "sha256": "ca0ea7db543421408498b0fbdda5d300f8329ca1df02faf1b9b056b086f9bec4",
+          "bytes": 53520
+        },
+        "bootLog": {
+          "file": "evidence/community-perm-gate/boot.log",
+          "sha256": "91b5c0d6bc378070255a27e9c7c2bfd59ea686b8c44905a767047b73cf20ec77",
+          "bytes": 578
+        },
+        "rowJson": {
+          "file": "evidence/community-perm-gate/row.json",
+          "sha256": "77d61aaafc7439079355b2380e7c34d970b141f0d65b9d2d896204ec73a8d31e"
+        }
+      },
+      "setup": {
+        "profileInit": {
+          "exitCode": 0,
+          "timedOut": false,
+          "durationMs": 149,
+          "error": null
+        }
+      },
+      "finishedAt": "2026-12-14T15:32:50.678Z",
+      "evidenceDigest": "a755fb93c3328604714f87509025177965b57539d815384c5eeb2ed7d539101b"
+    },
+    {
+      "id": "community-manage-session",
+      "role": "core",
+      "class": "community-high-download",
+      "spec": "dsh-manage-session@2.1.8",
+      "name": "dsh-manage-session",
+      "requestedVersion": "2.1.8",
+      "selection": "~58k weekly downloads observed 2026-12-14; session console bundle; pinned to observed latest (2.1.8 supports 0.3.0-rc.2; bare-name resolution is a control row).",
+      "note": null,
+      "sourceUrl": "https://www.npmjs.com/package/dsh-manage-session",
+      "buildPolicy": {
+        "allowBuilds": []
+      },
+      "startedAt": "2026-12-14T15:32:50.692Z",
+      "resolved": {
+        "name": "dsh-manage-session",
+        "version": "2.1.8",
+        "description": "会话控制台：统一管理活跃与已归档会话 —— 归档（archive）视图、按工作区搜索、恢复、删除进回收站（可还原）、按周期压缩归档、四门会话体检。Session console for active and archived sessions: archive view, workspace search, restore, recycle-bin delete, periodic .tar.zst compaction and a four-gate health check. 侧栏入口优先落在顶部工具槽位（插件行之后），否则回落底栏；首屏零 I/O 标题源 + 分帧流式补齐。（原名 dsh-session-steward）",
+        "license": "MIT",
+        "bundleDeclared": true,
+        "engines": {
+          "node": ">=20",
+          "dsh": ">=0.1.0-rc.2 <0.4.0-0"
+        },
+        "dshPeers": {
+          "@deepseek-ai/dsh-client-locale": "0.1.0-rc.2 || 0.1.0-rc.3 || 0.1.0-rc.6 || 0.1.0-rc.7 || 0.1.0-rc.8 || 0.1.1-rc.1 || 0.1.1-rc.2 || 0.1.2-rc.1 || 0.1.5-rc.1 || 0.1.5-rc.2 || 0.1.5-rc.3 || 0.1.7-rc.1 || 0.1.7-rc.2 || 0.2.0-rc.1 || 0.2.0-rc.2 || 0.2.1-rc.1 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.4 || 0.2.2-rc.5 || 0.3.0-rc.1",
+          "@deepseek-ai/dsh-client-ui-context-menu": ">=0.2.2-alpha.3 <0.4.0-0",
+          "@deepseek-ai/dsh-client-ui-settings": "0.1.0-rc.2 || 0.1.0-rc.3 || 0.1.0-rc.6 || 0.1.0-rc.7 || 0.1.0-rc.8 || 0.1.1-rc.1 || 0.1.1-rc.2 || 0.1.2-rc.1 || 0.1.5-rc.1 || 0.1.5-rc.2 || 0.1.5-rc.3 || 0.1.7-rc.1 || 0.1.7-rc.2 || 0.2.0-rc.1 || 0.2.0-rc.2 || 0.2.1-rc.1 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.4 || 0.2.2-rc.5 || 0.3.0-rc.1",
+          "@deepseek-ai/dsh-client-ui-settings-general": "0.1.0-rc.2 || 0.1.0-rc.3 || 0.1.0-rc.6 || 0.1.0-rc.7 || 0.1.0-rc.8 || 0.1.1-rc.1 || 0.1.1-rc.2 || 0.1.2-rc.1 || 0.1.5-rc.1 || 0.1.5-rc.2 || 0.1.5-rc.3 || 0.1.7-rc.1 || 0.1.7-rc.2 || 0.2.0-rc.1 || 0.2.0-rc.2 || 0.2.1-rc.1 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.4 || 0.2.2-rc.5 || 0.3.0-rc.1",
+          "@deepseek-ai/dsh-client-ui-slots": "0.1.0-rc.2 || 0.1.0-rc.3 || 0.1.0-rc.6 || 0.1.0-rc.7 || 0.1.0-rc.8 || 0.1.1-rc.1 || 0.1.1-rc.2 || 0.1.2-rc.1 || 0.1.5-rc.1 || 0.1.5-rc.2 || 0.1.5-rc.3 || 0.1.7-rc.1 || 0.1.7-rc.2 || 0.2.0-rc.1 || 0.2.0-rc.2 || 0.2.1-rc.1 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.4 || 0.2.2-rc.5 || 0.3.0-rc.1",
+          "@deepseek-ai/dsh-session": "0.1.0-rc.2 || 0.1.0-rc.3 || 0.1.0-rc.6 || 0.1.0-rc.7 || 0.1.0-rc.8 || 0.1.1-rc.1 || 0.1.1-rc.2 || 0.1.2-rc.1 || 0.1.5-rc.1 || 0.1.5-rc.2 || 0.1.5-rc.3 || 0.1.7-rc.1 || 0.1.7-rc.2 || 0.2.0-rc.1 || 0.2.0-rc.2 || 0.2.1-rc.1 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.4 || 0.2.2-rc.5 || 0.3.0-rc.1"
+        },
+        "dependencySpec": "2.1.8",
+        "enabled": true,
+        "profileBundles": [
+          "@deepseek-ai/dsh-base",
+          "@deepseek-ai/dsh-web-app",
+          "dsh-manage-session"
+        ]
+      },
+      "install": {
+        "status": "ok",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 467,
+        "command": "/tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-manage-session@2.1.8",
+        "allowBuilds": [],
+        "attemptedVersion": null,
+        "blockedBuildScripts": [],
+        "error": null
+      },
+      "dump": {
+        "status": "ok",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 160,
+        "layerPresent": true,
+        "layerLine": 1420,
+        "layerHeader": "# == dsh-manage-session",
+        "pluginRowMatches": 1,
+        "bundleDeclared": true,
+        "sha256": "c003cb9d7cc6ec6c9ba977ec38c767b09e46115a6016f915793011d60bfa0d4e",
+        "error": null
+      },
+      "boot": {
+        "status": "ok",
+        "phase": "settled",
+        "startupMs": 1761,
+        "durationMs": 3429,
+        "exitCode": 0,
+        "exitSignal": null,
+        "forcedKill": false,
+        "startupUrl": "http://127.0.0.1:45011/?token=[REDACTED]",
+        "sha256": "389f66ddde565c71cb443726667ea16b290e5347029ad504e37d8dc4e2fcf39c",
+        "diagnostics": null,
+        "error": null
+      },
+      "status": "pass",
+      "errors": [],
+      "warnings": [
+        "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+      ],
+      "evidence": {
+        "installLog": {
+          "file": "evidence/community-manage-session/install.log",
+          "sha256": "508a0c29ae3ee0eae483243536b471a346df60bd7f130add0259528653199910",
+          "bytes": 830
+        },
+        "profilePackageJson": {
+          "file": "evidence/community-manage-session/profile-package.json",
+          "sha256": "66439afde230ad2693f24ed5e1a99166c2cd524a11c678ca54507e227f25c886",
+          "bytes": 274
+        },
+        "profilePnpmWorkspace": {
+          "file": "evidence/community-manage-session/pnpm-workspace.yaml",
+          "sha256": "5e67874f5f9d943bc9bbf20f17d6dc39be0243f2ea24b6c24994c0f97ab316d2",
+          "bytes": 116
+        },
+        "pluginPackageJson": {
+          "file": "evidence/community-manage-session/plugin-package.json",
+          "sha256": "7dbbd9cd2532670080e3fb10e3885d146c364907f21592de140af0b7c5a2a292",
+          "bytes": 6729
+        },
+        "dumpConfig": {
+          "file": "evidence/community-manage-session/dump-config.yml",
+          "sha256": "c003cb9d7cc6ec6c9ba977ec38c767b09e46115a6016f915793011d60bfa0d4e",
+          "bytes": 50998
+        },
+        "bootLog": {
+          "file": "evidence/community-manage-session/boot.log",
+          "sha256": "389f66ddde565c71cb443726667ea16b290e5347029ad504e37d8dc4e2fcf39c",
+          "bytes": 219
+        },
+        "rowJson": {
+          "file": "evidence/community-manage-session/row.json",
+          "sha256": "9bf0c352bbee462a5c2e703628afe8112dfc77b40e368afb91bfaed4ccfb9fbc"
+        }
+      },
+      "setup": {
+        "profileInit": {
+          "exitCode": 0,
+          "timedOut": false,
+          "durationMs": 157,
+          "error": null
+        }
+      },
+      "finishedAt": "2026-12-14T15:32:54.947Z",
+      "evidenceDigest": "af89e676fb75d16242d43a04b995c18add2b6f7fe95d9f1af0b45db1a5b89ce5"
+    },
+    {
+      "id": "community-cost-meter",
+      "role": "core",
+      "class": "community-high-download",
+      "spec": "dsh-cost-meter@1.9.115",
+      "name": "dsh-cost-meter",
+      "requestedVersion": "1.9.115",
+      "selection": "~43k weekly downloads observed 2026-12-14; session cost-meter bundle; pinned to observed latest (1.9.115 supports 0.3.0-rc.2; bare-name resolution is a control row).",
+      "note": null,
+      "sourceUrl": "https://www.npmjs.com/package/dsh-cost-meter",
+      "buildPolicy": {
+        "allowBuilds": []
+      },
+      "startedAt": "2026-12-14T15:32:54.958Z",
+      "resolved": {
+        "name": "dsh-cost-meter",
+        "version": "1.9.115",
+        "description": "DeepSeek Harness 会话费用统计插件:本会话成本、当日费用、历史记录与官方价格同步,支持多厂商多模型价格计费(内置 170+ 模型 ID 价格目录与自动匹配)、主流 Coding Plan 订阅额度查询与显示(19 家,含 OpenKodo、Ollama Cloud、WorkBuddy 官方积分、OpenDesign 工作区查询、含小米 MiMo Token Plan 控制台 Cookie 查询、SCNet Token Plan 本地 Credits 计量与火山方舟 Coding Plan 与 Agent Plan 独立额度、千问 Token Plan 阿里云 AccessKey 查询)、自定义 Provider 余额查询(可配任意 HTTP 端点)与余额进度条、峰谷计价时段显示与切换前弹窗/系统通知提醒(位置/提前量/类型可配),界面中英双语。Session cost tracking plugin for DeepSeek Harness: per-conversation cost, daily totals, history and official price sync, with multi-vendor model pricing (built-in 170+ model-ID catalog with auto-matching), Coding Plan quota queries & display for 19 providers (including OpenKodo, Ollama Cloud, WorkBuddy official credits, OpenDesign workspace queries, Xiaomi MiMo Token Plan via console cookie, local credits metering for the SCNet Token Plan and separate Volcano Ark Coding Plan and Agent Plan quotas, plus Qwen Token Plan via Alibaba Cloud AccessKey), plan/API dual-track billing with per-1% & full-window Token Plan usage estimates, custom provider balance lookup (configurable HTTP endpoint) and balance progress bar, plus peak/off-peak pricing display with pre-switch popup & system-notification alerts (position / lead time / type configurable), in a bilingual (Chinese/English) UI.",
+        "license": "MIT",
+        "bundleDeclared": true,
+        "engines": {
+          "node": ">=20",
+          "dsh": ">=0.2.0-rc.1 || >=0.3.0-0"
+        },
+        "dshPeers": {
+          "@deepseek-ai/dsh-credentials": ">=0.2.0-rc.1 || >=0.2.1-0 || >=0.2.2-0 || >=0.2.3-0 || >=0.3.0-0",
+          "@deepseek-ai/dsh-home-paths": ">=0.2.0-rc.1 || >=0.2.1-0 || >=0.2.2-0 || >=0.2.3-0 || >=0.3.0-0"
+        },
+        "dependencySpec": "1.9.115",
+        "enabled": true,
+        "profileBundles": [
+          "@deepseek-ai/dsh-base",
+          "@deepseek-ai/dsh-web-app",
+          "dsh-cost-meter"
+        ]
+      },
+      "install": {
+        "status": "ok",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 421,
+        "command": "/tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-cost-meter@1.9.115",
+        "allowBuilds": [],
+        "attemptedVersion": null,
+        "blockedBuildScripts": [],
+        "error": null
+      },
+      "dump": {
+        "status": "ok",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 148,
+        "layerPresent": true,
+        "layerLine": 1420,
+        "layerHeader": "# == dsh-cost-meter",
+        "pluginRowMatches": 1,
+        "bundleDeclared": true,
+        "sha256": "6b0a60a25123af2f85e12a8240a52f26ff316c5f13f363873f8439def45a321d",
+        "error": null
+      },
+      "boot": {
+        "status": "ok",
+        "phase": "settled",
+        "startupMs": 1944,
+        "durationMs": 3599,
+        "exitCode": 0,
+        "exitSignal": null,
+        "forcedKill": false,
+        "startupUrl": "http://127.0.0.1:45423/?token=[REDACTED]",
+        "sha256": "610ff15d5d2b9a8568a2100be3d589c877b638e1f5d307e71ce8a4ecd30672de",
+        "diagnostics": null,
+        "error": null
+      },
+      "status": "pass",
+      "errors": [],
+      "warnings": [
+        "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+      ],
+      "evidence": {
+        "installLog": {
+          "file": "evidence/community-cost-meter/install.log",
+          "sha256": "7f2768647950cc6f71e04576d4c3506d5f6e533bb60665ab8796c7de6cb0547e",
+          "bytes": 825
+        },
+        "profilePackageJson": {
+          "file": "evidence/community-cost-meter/profile-package.json",
+          "sha256": "a8a129058028e14024624cd7717460ee915f3cd537c056db417cec5918b44bf6",
+          "bytes": 268
+        },
+        "profilePnpmWorkspace": {
+          "file": "evidence/community-cost-meter/pnpm-workspace.yaml",
+          "sha256": "3528a6fad2e236f880192c94951a4e37f96c7c6ddc5b0c238f74d75be245ebd9",
+          "bytes": 114
+        },
+        "pluginPackageJson": {
+          "file": "evidence/community-cost-meter/plugin-package.json",
+          "sha256": "ec920f698fe8c4ac23e60f039d12530e7e11914a3a0dc84b5a9383fb688b4309",
+          "bytes": 12621
+        },
+        "dumpConfig": {
+          "file": "evidence/community-cost-meter/dump-config.yml",
+          "sha256": "6b0a60a25123af2f85e12a8240a52f26ff316c5f13f363873f8439def45a321d",
+          "bytes": 50982
+        },
+        "bootLog": {
+          "file": "evidence/community-cost-meter/boot.log",
+          "sha256": "610ff15d5d2b9a8568a2100be3d589c877b638e1f5d307e71ce8a4ecd30672de",
+          "bytes": 419
+        },
+        "rowJson": {
+          "file": "evidence/community-cost-meter/row.json",
+          "sha256": "f89c81dd388b91deda7a2c9c7d30d378dbd763929a238502164654cd8c5f4d07"
+        }
+      },
+      "setup": {
+        "profileInit": {
+          "exitCode": 0,
+          "timedOut": false,
+          "durationMs": 149,
+          "error": null
+        }
+      },
+      "finishedAt": "2026-12-14T15:32:59.321Z",
+      "evidenceDigest": "685847a9fe95f8584d37689ed2e96a49ea054f389c8c1e71c610a6a66a800dbb"
+    },
+    {
+      "id": "community-remote",
+      "role": "core",
+      "class": "community-high-download",
+      "spec": "dsh-remote@1.6.10",
+      "name": "dsh-remote",
+      "requestedVersion": "1.6.10",
+      "selection": "~99k weekly downloads observed 2026-12-14; SSH remote workspaces bundle; pinned to observed latest 1.6.10, whose engines.dsh includes 0.3.0-rc.2 (bare-name resolution is a control row).",
+      "note": null,
+      "sourceUrl": "https://www.npmjs.com/package/dsh-remote",
+      "buildPolicy": {
+        "allowBuilds": []
+      },
+      "startedAt": "2026-12-14T15:32:59.337Z",
+      "resolved": {
+        "name": "dsh-remote",
+        "version": "1.6.10",
+        "description": "SSH remote workspaces for DeepSeek Harness: parallel projects across hosts, remote file browsing and editing, recursive search, terminals, Git diffs, and workspace-bound Agent tools to edit, build and test remotely. Optional IDE layout.",
+        "license": "MIT",
+        "bundleDeclared": true,
+        "engines": {
+          "dsh": ">=0.1.0-rc.6 <0.2.3-0 || >=0.1.5-0 <0.1.6 || >=0.1.7-0 <0.1.8 || >=0.2.0-0 <0.2.1 || >=0.2.1-0 <0.2.2 || >=0.2.2-0 <0.2.3-0 || 0.2.3-alpha.4 || 0.3.0-rc.1 || 0.3.0-rc.2"
+        },
+        "dshPeers": {
+          "@deepseek-ai/dsh-client-connection": ">=0.1.2-rc.1 <0.2.3-0 || >=0.1.5-0 <0.1.6 || >=0.1.7-0 <0.1.8 || >=0.2.0-0 <0.2.1 || >=0.2.1-0 <0.2.2 || >=0.2.2-0 <0.2.3-0 || 0.2.3-alpha.4 || 0.3.0-rc.1 || 0.3.0-rc.2",
+          "@deepseek-ai/dsh-client-locale": ">=0.1.2-rc.1 <0.2.3-0 || >=0.1.5-0 <0.1.6 || >=0.1.7-0 <0.1.8 || >=0.2.0-0 <0.2.1 || >=0.2.1-0 <0.2.2 || >=0.2.2-0 <0.2.3-0 || 0.2.3-alpha.4 || 0.3.0-rc.1 || 0.3.0-rc.2",
+          "@deepseek-ai/dsh-client-ui-renderer": ">=0.1.2-rc.1 <0.2.3-0 || >=0.1.5-0 <0.1.6 || >=0.1.7-0 <0.1.8 || >=0.2.0-0 <0.2.1 || >=0.2.1-0 <0.2.2 || >=0.2.2-0 <0.2.3-0 || 0.2.3-alpha.4 || 0.3.0-rc.1 || 0.3.0-rc.2",
+          "@deepseek-ai/dsh-commands": ">=0.1.0-rc.6 <0.2.3-0 || >=0.1.5-0 <0.1.6 || >=0.1.7-0 <0.1.8 || >=0.2.0-0 <0.2.1 || >=0.2.1-0 <0.2.2 || >=0.2.2-0 <0.2.3-0 || 0.2.3-alpha.4 || 0.3.0-rc.1 || 0.3.0-rc.2",
+          "@deepseek-ai/dsh-host-webserver": ">=0.1.0-rc.6 <0.2.3-0 || >=0.1.5-0 <0.1.6 || >=0.1.7-0 <0.1.8 || >=0.2.0-0 <0.2.1 || >=0.2.1-0 <0.2.2 || >=0.2.2-0 <0.2.3-0 || 0.2.3-alpha.4 || 0.3.0-rc.1 || 0.3.0-rc.2",
+          "@deepseek-ai/dsh-system-prompt": ">=0.1.0-rc.6 <0.2.3-0 || >=0.1.5-0 <0.1.6 || >=0.1.7-0 <0.1.8 || >=0.2.0-0 <0.2.1 || >=0.2.1-0 <0.2.2 || >=0.2.2-0 <0.2.3-0 || 0.2.3-alpha.4 || 0.3.0-rc.1 || 0.3.0-rc.2",
+          "@deepseek-ai/dsh-tools": ">=0.1.0-rc.6 <0.2.3-0 || >=0.1.5-0 <0.1.6 || >=0.1.7-0 <0.1.8 || >=0.2.0-0 <0.2.1 || >=0.2.1-0 <0.2.2 || >=0.2.2-0 <0.2.3-0 || 0.2.3-alpha.4 || 0.3.0-rc.1 || 0.3.0-rc.2"
+        },
+        "dependencySpec": "1.6.10",
+        "enabled": true,
+        "profileBundles": [
+          "@deepseek-ai/dsh-base",
+          "@deepseek-ai/dsh-web-app",
+          "dsh-remote"
+        ]
+      },
+      "install": {
+        "status": "ok",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 447,
+        "command": "/tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-remote@1.6.10",
+        "allowBuilds": [],
+        "attemptedVersion": null,
+        "blockedBuildScripts": [],
+        "error": null
+      },
+      "dump": {
+        "status": "ok",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 160,
+        "layerPresent": true,
+        "layerLine": 1420,
+        "layerHeader": "# == dsh-remote",
+        "pluginRowMatches": 1,
+        "bundleDeclared": true,
+        "sha256": "cd4cee84ad74c0a16181a9b3fc5168f03188330c95ab2f1fc0103c7790df735b",
+        "error": null
+      },
+      "boot": {
+        "status": "ok",
+        "phase": "settled",
+        "startupMs": 1954,
+        "durationMs": 3619,
+        "exitCode": 0,
+        "exitSignal": null,
+        "forcedKill": false,
+        "startupUrl": "http://127.0.0.1:46177/?token=[REDACTED]",
+        "sha256": "f0c9e72d4b72ca58f63c17b38805d7779e32a39b245f1b6b85cdc4517230e6b6",
+        "diagnostics": null,
+        "error": null
+      },
+      "status": "pass",
+      "errors": [],
+      "warnings": [
+        "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+      ],
+      "evidence": {
+        "installLog": {
+          "file": "evidence/community-remote/install.log",
+          "sha256": "5c85fa97a500b8ed4530e5e086807c75fc632e3afec42efa057303b94524be6c",
+          "bytes": 815
+        },
+        "profilePackageJson": {
+          "file": "evidence/community-remote/profile-package.json",
+          "sha256": "8f7142c08859372a7a9b6236e2e893f060eb701166a76ea1043deb18b503fa6d",
+          "bytes": 259
+        },
+        "profilePnpmWorkspace": {
+          "file": "evidence/community-remote/pnpm-workspace.yaml",
+          "sha256": "6db47954f0dfdae4ce8d6ac28ff39466d37fb00164c6d683d87b19544ee61740",
+          "bytes": 109
+        },
+        "pluginPackageJson": {
+          "file": "evidence/community-remote/plugin-package.json",
+          "sha256": "b2855e2dfe1c0f41d3f8c6fe9aaf51cc1296d1cc7cffbd16589dfc0b540b845a",
+          "bytes": 20520
+        },
+        "dumpConfig": {
+          "file": "evidence/community-remote/dump-config.yml",
+          "sha256": "cd4cee84ad74c0a16181a9b3fc5168f03188330c95ab2f1fc0103c7790df735b",
+          "bytes": 50974
+        },
+        "bootLog": {
+          "file": "evidence/community-remote/boot.log",
+          "sha256": "f0c9e72d4b72ca58f63c17b38805d7779e32a39b245f1b6b85cdc4517230e6b6",
+          "bytes": 219
+        },
+        "rowJson": {
+          "file": "evidence/community-remote/row.json",
+          "sha256": "80e47fa35f5ef9089b17193d2f9c88bd274222c80764e5b51dbdc5e985f9f5a4"
+        }
+      },
+      "setup": {
+        "profileInit": {
+          "exitCode": 0,
+          "timedOut": false,
+          "durationMs": 159,
+          "error": null
+        }
+      },
+      "finishedAt": "2026-12-14T15:33:03.776Z",
+      "evidenceDigest": "043f2bd138914c818414b7370bb5e01fde81a5cc2eacdc48ff22dadf129099a8"
+    },
+    {
+      "id": "perrylink-auto-review",
+      "role": "core",
+      "class": "perrylink-hcb-roster",
+      "spec": "dsh-auto-review@0.15.6",
+      "name": "dsh-auto-review",
+      "requestedVersion": "0.15.6",
+      "selection": "HCB roster / PerryLink asset (261 stars per 2026-12-14 research); 0.3.0-rc.2 compatibility is directly relevant to HCB; pinned to observed latest.",
+      "note": null,
+      "sourceUrl": "https://www.npmjs.com/package/dsh-auto-review",
+      "buildPolicy": {
+        "allowBuilds": []
+      },
+      "startedAt": "2026-12-14T15:33:03.794Z",
+      "resolved": {
+        "name": "dsh-auto-review",
+        "version": "0.15.6",
+        "description": "Second-model AI auto-review for DeepSeek Harness approval requests: a read-only reviewer subagent or the local non-generative Phocinae-Largha-150M-v1 decision model decides allow/deny on the approval answerer chain, with fail-closed fallback and full session-log audit.",
+        "license": "Apache-2.0",
+        "bundleDeclared": true,
+        "engines": {
+          "node": "^24.22.3 || >=26.13.1",
+          "dsh": ">=0.2.2-0 <0.3.0"
+        },
+        "dshPeers": {
+          "@deepseek-ai/dsh-agent": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+          "@deepseek-ai/dsh-brand": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+          "@deepseek-ai/dsh-client-connection": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+          "@deepseek-ai/dsh-client-locale": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+          "@deepseek-ai/dsh-client-ui-conversation": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+          "@deepseek-ai/dsh-client-ui-slots": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+          "@deepseek-ai/dsh-commands": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+          "@deepseek-ai/dsh-llm": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+          "@deepseek-ai/dsh-session": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+          "@deepseek-ai/dsh-session-projection": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+          "@deepseek-ai/dsh-subagent": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+          "@deepseek-ai/dsh-tools": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+          "@deepseek-ai/dsh-user-approval": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+        },
+        "dependencySpec": "0.15.6",
+        "enabled": true,
+        "profileBundles": [
+          "@deepseek-ai/dsh-base",
+          "@deepseek-ai/dsh-web-app",
+          "dsh-auto-review"
+        ]
+      },
+      "install": {
+        "status": "ok",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 511,
+        "command": "/tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-auto-review@0.15.6",
+        "allowBuilds": [],
+        "attemptedVersion": null,
+        "blockedBuildScripts": [],
+        "error": null
+      },
+      "dump": {
+        "status": "ok",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 153,
+        "layerPresent": true,
+        "layerLine": 1420,
+        "layerHeader": "# == dsh-auto-review",
+        "pluginRowMatches": 1,
+        "bundleDeclared": true,
+        "sha256": "a7d1f984bf450402e890be9454b1a6bb55cdb37c719698a2976801dbaa3360e5",
+        "error": null
+      },
+      "boot": {
+        "status": "ok",
+        "phase": "settled",
+        "startupMs": 1922,
+        "durationMs": 3575,
+        "exitCode": 0,
+        "exitSignal": null,
+        "forcedKill": false,
+        "startupUrl": "http://127.0.0.1:46389/?token=[REDACTED]",
+        "sha256": "7bb6986bae88570c3cd8653d0af6d50716480a642847e36cdfe0902d1229e0d7",
+        "diagnostics": null,
+        "error": null
+      },
+      "status": "pass",
+      "errors": [],
+      "warnings": [
+        "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+      ],
+      "evidence": {
+        "installLog": {
+          "file": "evidence/perrylink-auto-review/install.log",
+          "sha256": "4817de6c233b9ee8ca016dd57cf03566c1d0141a2bfcbd6317dada6f7be4411b",
+          "bytes": 661
+        },
+        "profilePackageJson": {
+          "file": "evidence/perrylink-auto-review/profile-package.json",
+          "sha256": "f21992542bf05cd4c9054f5d01922acc0b0bb4534fb9b690680ccfaf5d22fe54",
+          "bytes": 269
+        },
+        "profilePnpmWorkspace": {
+          "file": "evidence/perrylink-auto-review/pnpm-workspace.yaml",
+          "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+          "bytes": 61
+        },
+        "pluginPackageJson": {
+          "file": "evidence/perrylink-auto-review/plugin-package.json",
+          "sha256": "3761d8762ff0b09959017f862c1ce109bf6029f9cd32b959086480285ba46575",
+          "bytes": 11377
+        },
+        "dumpConfig": {
+          "file": "evidence/perrylink-auto-review/dump-config.yml",
+          "sha256": "a7d1f984bf450402e890be9454b1a6bb55cdb37c719698a2976801dbaa3360e5",
+          "bytes": 51104
+        },
+        "bootLog": {
+          "file": "evidence/perrylink-auto-review/boot.log",
+          "sha256": "7bb6986bae88570c3cd8653d0af6d50716480a642847e36cdfe0902d1229e0d7",
+          "bytes": 219
+        },
+        "rowJson": {
+          "file": "evidence/perrylink-auto-review/row.json",
+          "sha256": "5c3a3607acaca61897fe06112bbe930aa623b9470d8ab31cb39d3edc2cefc576"
+        }
+      },
+      "setup": {
+        "profileInit": {
+          "exitCode": 0,
+          "timedOut": false,
+          "durationMs": 156,
+          "error": null
+        }
+      },
+      "finishedAt": "2026-12-14T15:33:08.244Z",
+      "evidenceDigest": "e7cdaec496a3a6015b2d693380ef67d14b6530bc8f9ec759ad9d7e980a47103f"
+    },
+    {
+      "id": "perrylink-memento",
+      "role": "core",
+      "class": "perrylink-hcb-roster",
+      "spec": "dsh-memento@0.5.35",
+      "name": "dsh-memento",
+      "requestedVersion": "0.5.35",
+      "selection": "HCB roster / PerryLink memory asset (147 stars per 2026-12-14 research); engines.dsh allows <0.4.0-0; pinned to observed latest.",
+      "note": null,
+      "sourceUrl": "https://www.npmjs.com/package/dsh-memento",
+      "buildPolicy": {
+        "allowBuilds": []
+      },
+      "startedAt": "2026-12-14T15:33:08.261Z",
+      "resolved": {
+        "name": "dsh-memento",
+        "version": "0.5.35",
+        "description": "Bounded, layered, approval-gated, auditable cross-session memory for DeepSeek Harness — a capability seam (ctx.memory service + local SQLite provider + memory tool + frozen snapshot injection), not another memory warehouse",
+        "license": "Apache-2.0",
+        "bundleDeclared": true,
+        "engines": {
+          "node": "^22.19.0 || >=24.9.0",
+          "dsh": ">=0.2.0-0 <0.4.0-0"
+        },
+        "dshPeers": {
+          "@deepseek-ai/dsh-session": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+          "@deepseek-ai/dsh-settings": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+          "@deepseek-ai/dsh-tools": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+        },
+        "dependencySpec": "0.5.35",
+        "enabled": true,
+        "profileBundles": [
+          "@deepseek-ai/dsh-base",
+          "@deepseek-ai/dsh-web-app",
+          "dsh-memento"
+        ]
+      },
+      "install": {
+        "status": "ok",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 448,
+        "command": "/tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-memento@0.5.35",
+        "allowBuilds": [],
+        "attemptedVersion": null,
+        "blockedBuildScripts": [],
+        "error": null
+      },
+      "dump": {
+        "status": "ok",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 154,
+        "layerPresent": true,
+        "layerLine": 1420,
+        "layerHeader": "# == dsh-memento",
+        "pluginRowMatches": 1,
+        "bundleDeclared": true,
+        "sha256": "bed643713aa1018aa40dccb7cd505a96f1e102e53b203c09deb22045942b247e",
+        "error": null
+      },
+      "boot": {
+        "status": "ok",
+        "phase": "settled",
+        "startupMs": 1895,
+        "durationMs": 3558,
+        "exitCode": 0,
+        "exitSignal": null,
+        "forcedKill": false,
+        "startupUrl": "http://127.0.0.1:45187/?token=[REDACTED]",
+        "sha256": "aac467a3a7f23916970c700d3686f700c09e76920c967684a7bbc3dd3b2f4ceb",
+        "diagnostics": null,
+        "error": null
+      },
+      "status": "pass",
+      "errors": [],
+      "warnings": [
+        "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+      ],
+      "evidence": {
+        "installLog": {
+          "file": "evidence/perrylink-memento/install.log",
+          "sha256": "357ee21c50798834e82e9d59577c414ff6777459110888ac234b0082712d3ed0",
+          "bytes": 651
+        },
+        "profilePackageJson": {
+          "file": "evidence/perrylink-memento/profile-package.json",
+          "sha256": "e27ce7e5ad397033cac2d7f672fb59ffad620b1a1a44dfb841c129b5fd67dc46",
+          "bytes": 261
+        },
+        "profilePnpmWorkspace": {
+          "file": "evidence/perrylink-memento/pnpm-workspace.yaml",
+          "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+          "bytes": 61
+        },
+        "pluginPackageJson": {
+          "file": "evidence/perrylink-memento/plugin-package.json",
+          "sha256": "952a68ad6392ff89cc33b26771c20f740e5e43b93800294ff3818296b9fd304e",
+          "bytes": 6213
+        },
+        "dumpConfig": {
+          "file": "evidence/perrylink-memento/dump-config.yml",
+          "sha256": "bed643713aa1018aa40dccb7cd505a96f1e102e53b203c09deb22045942b247e",
+          "bytes": 50973
+        },
+        "bootLog": {
+          "file": "evidence/perrylink-memento/boot.log",
+          "sha256": "aac467a3a7f23916970c700d3686f700c09e76920c967684a7bbc3dd3b2f4ceb",
+          "bytes": 219
+        },
+        "rowJson": {
+          "file": "evidence/perrylink-memento/row.json",
+          "sha256": "6d232bfd3a3cd840e2125e2ea00b59e70c17ce5969acebd083d296f05fa1cb0d"
+        }
+      },
+      "setup": {
+        "profileInit": {
+          "exitCode": 0,
+          "timedOut": false,
+          "durationMs": 155,
+          "error": null
+        }
+      },
+      "finishedAt": "2026-12-14T15:33:12.631Z",
+      "evidenceDigest": "d04615f74ebc09b61170181a0097839be289de18054654421fd3736ac473d0ec"
+    },
+    {
+      "id": "control-remote-unpinned",
+      "role": "control",
+      "class": "control-release-age-resolution",
+      "spec": "dsh-remote",
+      "name": "dsh-remote",
+      "requestedVersion": null,
+      "selection": "Control: bare-name install of dsh-remote. On 2026-12-14 pnpm's release-age policy resolved 1.6.8 whose engines.dsh rejects 0.3.0-rc.2, while pinned 1.6.10 (core row) declares 0.3.0-rc.2 and passes. Expected: installation rejected by dsh compatibility check, profile restored.",
+      "note": null,
+      "sourceUrl": "https://www.npmjs.com/package/dsh-remote",
+      "buildPolicy": {
+        "allowBuilds": []
+      },
+      "startedAt": "2026-12-14T15:33:12.644Z",
+      "resolved": {
+        "name": "dsh-remote",
+        "version": null,
+        "bundleDeclared": null,
+        "dependencySpec": null,
+        "enabled": false,
+        "profileBundles": [
+          "@deepseek-ai/dsh-base",
+          "@deepseek-ai/dsh-web-app"
+        ],
+        "installedManifest": false
+      },
+      "install": {
+        "status": "failed",
+        "exitCode": 1,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 518,
+        "command": "/tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-remote",
+        "allowBuilds": [],
+        "attemptedVersion": "1.6.8",
+        "blockedBuildScripts": [],
+        "error": "dsh: installation rejected: Plugin dsh-remote@1.6.8 is incompatible with dsh 0.3.0-rc.2: requirements {\"engines.dsh\":\">=0.1.0-rc.6 <0.2.3-0 || >=0.1.5-0 <0.1.6 || >=0.1.7-0 <0.1.8 || >=0.2.0-0 <0.2.1 || >=0.2.1-0 <0.2.2 || >=0.2.2-0 <0.2.3-0 || 0.2.3-alpha.4\"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk explicitly, grant the exact-version exemption for dsh-remote@1.6.8 on dsh 0.3.0-rc.2 with `dsh plugin allow-version` or the plugin manager, then retry the installation or restart dsh. Exact-version exemption: not active.\nPlugin dsh-remote@1.6.8 is incompatible with dsh 0.3.0-rc.2: requirements {\"engines.dsh\":\">=0.1.0-rc.6 <0.2.3-0 || >=0.1.5-0 <0.1.6 || >=0.1.7-0 <0.1.8 || >=0.2.0-0 <0.2.1 || >=0.2.1-0 <0.2.2 || >=0.2.2-0 <0.2.3-0 || 0.2.3-alpha.4\"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk explicitly, grant the exact-version exemption for dsh-remote@1.6.8 on dsh 0.3.0-rc.2 with `dsh plugin allow-version` or the plugin manager, then retry the installation or restart dsh. Exact-version exemption: not active.\ndsh: plugin command failed; diagnostics: /tmp/hcb030-6NYYxZ/rows/control-remote-unpinned/dsh-home/profiles/hcb/.plugin-manager/logs/operation-rMhSPb/pnpm.log"
+      },
+      "dump": {
+        "status": "skipped",
+        "reason": "install failed"
+      },
+      "boot": {
+        "status": "skipped",
+        "reason": "install failed"
+      },
+      "status": "fail",
+      "errors": [
+        "install: dsh: installation rejected: Plugin dsh-remote@1.6.8 is incompatible with dsh 0.3.0-rc.2: requirements {\"engines.dsh\":\">=0.1.0-rc.6 <0.2.3-0 || >=0.1.5-0 <0.1.6 || >=0.1.7-0 <0.1.8 || >=0.2.0-0 <0.2.1 || >=0.2.1-0 <0.2.2 || >=0.2.2-0 <0.2.3-0 || 0.2.3-alpha.4\"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk explicitly, grant the exact-version exemption for dsh-remote@1.6.8 on dsh 0.3.0-rc.2 with `dsh plugin allow-version` or the plugin manager, then retry the installation or restart dsh. Exact-version exemption: not active.\nPlugin dsh-remote@1.6.8 is incompatible with dsh 0.3.0-rc.2: requirements {\"engines.dsh\":\">=0.1.0-rc.6 <0.2.3-0 || >=0.1.5-0 <0.1.6 || >=0.1.7-0 <0.1.8 || >=0.2.0-0 <0.2.1 || >=0.2.1-0 <0.2.2 || >=0.2.2-0 <0.2.3-0 || 0.2.3-alpha.4\"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk explicitly, grant the exact-version exemption for dsh-remote@1.6.8 on dsh 0.3.0-rc.2 with `dsh plugin allow-version` or the plugin manager, then retry the installation or restart dsh. Exact-version exemption: not active.\ndsh: plugin command failed; diagnostics: /tmp/hcb030-6NYYxZ/rows/control-remote-unpinned/dsh-home/profiles/hcb/.plugin-manager/logs/operation-rMhSPb/pnpm.log"
+      ],
+      "warnings": [
+        "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+      ],
+      "evidence": {
+        "installLog": {
+          "file": "evidence/control-remote-unpinned/install.log",
+          "sha256": "a8d606e88a78f0f7e5ebf2371068f4028e042a849262ab9a7674a0963955a32f",
+          "bytes": 2342
+        },
+        "profilePackageJson": {
+          "file": "evidence/control-remote-unpinned/profile-package.json",
+          "sha256": "f00a1f98dcf587ed50225f0dfe1ff7d3188d0ec96ea0484197ae4800287b8d2c",
+          "bytes": 207
+        },
+        "profilePnpmWorkspace": {
+          "file": "evidence/control-remote-unpinned/pnpm-workspace.yaml",
+          "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+          "bytes": 61
+        },
+        "rowJson": {
+          "file": "evidence/control-remote-unpinned/row.json",
+          "sha256": "7caceb8f355dd54d7fad00720b9863947826b186793f362a3e60918ffca7c152"
+        }
+      },
+      "setup": {
+        "profileInit": {
+          "exitCode": 0,
+          "timedOut": false,
+          "durationMs": 146,
+          "error": null
+        }
+      },
+      "finishedAt": "2026-12-14T15:33:13.331Z",
+      "evidenceDigest": "13d894a26daa1715d3d670050c785368d754bd361f7c4421c270cd2c4560f809"
+    },
+    {
+      "id": "control-tencent-meeting-build-gate",
+      "role": "control",
+      "class": "control-build-script-gate",
+      "spec": "@deepseek-ai/dsh-tencent-meeting@0.3.0-rc.2",
+      "name": "@deepseek-ai/dsh-tencent-meeting",
+      "requestedVersion": "0.3.0-rc.2",
+      "selection": "Control: official connector pinned to 0.3.0-rc.2 without build-script approval. Expected: pnpm ERR_PNPM_IGNORED_BUILDS for @tencentcloud/tmeet (the default CLI path).",
+      "note": null,
+      "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-tencent-meeting",
+      "buildPolicy": {
+        "allowBuilds": []
+      },
+      "startedAt": "2026-12-14T15:33:13.345Z",
+      "resolved": {
+        "name": "@deepseek-ai/dsh-tencent-meeting",
+        "version": "0.3.0-rc.2",
+        "description": "Tencent Meeting plugin: the official tmeet with its skill, and account connection from the Plugins page",
+        "license": "MIT",
+        "bundleDeclared": true,
+        "engines": {},
+        "dshPeers": {
+          "@deepseek-ai/dsh-cli-account": "0.3.0-rc.2",
+          "@deepseek-ai/dsh-upstream-skills": "0.3.0-rc.2"
+        },
+        "dependencySpec": "0.3.0-rc.2",
+        "enabled": false,
+        "profileBundles": [
+          "@deepseek-ai/dsh-base",
+          "@deepseek-ai/dsh-web-app"
+        ]
+      },
+      "install": {
+        "status": "failed",
+        "exitCode": 1,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 476,
+        "command": "/tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh plugin --profile hcb add @deepseek-ai/dsh-tencent-meeting@0.3.0-rc.2",
+        "allowBuilds": [],
+        "attemptedVersion": null,
+        "blockedBuildScripts": [
+          "@tencentcloud/tmeet@1.1.3"
+        ],
+        "error": "Error: ERR_PNPM_IGNORED_BUILDS\n  ╰─▶ Ignored build scripts: @tencentcloud/tmeet@1.1.3\nCommand failed with exit code 1: pnpm add '@deepseek-ai/dsh-tencent-meeting@0.3.0-rc.2'dsh: plugin command failed; diagnostics: /tmp/hcb030-6NYYxZ/rows/control-tencent-meeting-build-gate/dsh-home/profiles/hcb/.plugin-manager/logs/operation-SndBr3/pnpm.log"
+      },
+      "dump": {
+        "status": "skipped",
+        "reason": "install failed"
+      },
+      "boot": {
+        "status": "skipped",
+        "reason": "install failed"
+      },
+      "status": "fail",
+      "errors": [
+        "install: Error: ERR_PNPM_IGNORED_BUILDS\n  ╰─▶ Ignored build scripts: @tencentcloud/tmeet@1.1.3\nCommand failed with exit code 1: pnpm add '@deepseek-ai/dsh-tencent-meeting@0.3.0-rc.2'dsh: plugin command failed; diagnostics: /tmp/hcb030-6NYYxZ/rows/control-tencent-meeting-build-gate/dsh-home/profiles/hcb/.plugin-manager/logs/operation-SndBr3/pnpm.log"
+      ],
+      "warnings": [
+        "install: Agent skills awaiting approval: @deepseek-ai/dsh-tencent-meeting.",
+        "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.",
+        "failed install left profile/plugin residue; inspect evidence"
+      ],
+      "evidence": {
+        "installLog": {
+          "file": "evidence/control-tencent-meeting-build-gate/install.log",
+          "sha256": "de86b3bdd7eaa4c30734b784c4345eaa2a477776cd6d6826cdbf3bcbd68d3a59",
+          "bytes": 1483
+        },
+        "profilePackageJson": {
+          "file": "evidence/control-tencent-meeting-build-gate/profile-package.json",
+          "sha256": "2d88101f28beb6db30c30dedd35eecc19f3e649827a198f77f9b6202129cb1bf",
+          "bytes": 263
+        },
+        "profilePnpmWorkspace": {
+          "file": "evidence/control-tencent-meeting-build-gate/pnpm-workspace.yaml",
+          "sha256": "25df16f831c6612ad562dddfac2072b03873176e419b5bb5bcd5b0d56822946f",
+          "bytes": 183
+        },
+        "pluginPackageJson": {
+          "file": "evidence/control-tencent-meeting-build-gate/plugin-package.json",
+          "sha256": "de109f0004db7701dc3fe277587d453a2afbfcbc78e7d1a2852371f69f5ccdb0",
+          "bytes": 1916
+        },
+        "rowJson": {
+          "file": "evidence/control-tencent-meeting-build-gate/row.json",
+          "sha256": "a38bde69b783ecd6393ab50e05dedeb74d4551c551f9affbae11924d8a0cc24c"
+        }
+      },
+      "setup": {
+        "profileInit": {
+          "exitCode": 0,
+          "timedOut": false,
+          "durationMs": 168,
+          "error": null
+        }
+      },
+      "finishedAt": "2026-12-14T15:33:14.017Z",
+      "evidenceDigest": "698eda6f534fcd2a864fc659f1db3a3a2f71ccaa6626c91cad9400f9b3139cfc"
+    },
+    {
+      "id": "control-notion-unpinned",
+      "role": "control",
+      "class": "control-stale-dist-tag",
+      "spec": "@deepseek-ai/dsh-notion",
+      "name": "@deepseek-ai/dsh-notion",
+      "requestedVersion": null,
+      "selection": "Control: official Notion connector installed by bare name. npm dist-tag latest is stale 0.2.3-alpha.1 (no DSH peers), so it installs and boots but is not the 0.3.0-rc.2 build; demonstrates why official rows are pinned.",
+      "note": null,
+      "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-notion",
+      "buildPolicy": {
+        "allowBuilds": []
+      },
+      "startedAt": "2026-12-14T15:33:14.030Z",
+      "resolved": {
+        "name": "@deepseek-ai/dsh-notion",
+        "version": "0.2.3-alpha.1",
+        "description": "Notion plugin: Notion's hosted MCP server, authorized through the shared MCP manager",
+        "license": "MIT",
+        "bundleDeclared": true,
+        "engines": {},
+        "dshPeers": {},
+        "dependencySpec": "0.2.3-alpha.1",
+        "enabled": true,
+        "profileBundles": [
+          "@deepseek-ai/dsh-base",
+          "@deepseek-ai/dsh-web-app",
+          "@deepseek-ai/dsh-notion"
+        ]
+      },
+      "install": {
+        "status": "ok",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 445,
+        "command": "/tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh plugin --profile hcb add @deepseek-ai/dsh-notion",
+        "allowBuilds": [],
+        "attemptedVersion": null,
+        "blockedBuildScripts": [],
+        "error": null
+      },
+      "dump": {
+        "status": "ok",
+        "exitCode": 0,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 147,
+        "layerPresent": true,
+        "layerLine": 1420,
+        "layerHeader": "# == @deepseek-ai/dsh-notion",
+        "pluginRowMatches": 1,
+        "bundleDeclared": true,
+        "sha256": "90bed2bc2cd0cf3070d99657a88c75ff9a8ad0a0f50ad10ff96bd42c02ce4d0f",
+        "error": null
+      },
+      "boot": {
+        "status": "ok",
+        "phase": "settled",
+        "startupMs": 1786,
+        "durationMs": 3440,
+        "exitCode": 0,
+        "exitSignal": null,
+        "forcedKill": false,
+        "startupUrl": "http://127.0.0.1:44927/?token=[REDACTED]",
+        "sha256": "7a972cb8bc87f2e0c51cd9012b037381d8e08ad6c9d23c49dd7037447a31e458",
+        "diagnostics": null,
+        "error": null
+      },
+      "status": "pass",
+      "errors": [],
+      "warnings": [
+        "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+      ],
+      "evidence": {
+        "installLog": {
+          "file": "evidence/control-notion-unpinned/install.log",
+          "sha256": "3bb1e2acb0bcefea90000b5f1ef4655e3a722568774e08786743335c24df7b20",
+          "bytes": 678
+        },
+        "profilePackageJson": {
+          "file": "evidence/control-notion-unpinned/profile-package.json",
+          "sha256": "8c38573d7c4bb14771990057c32e388d72a0fb80bcdfacdb5c143eb8e181d5db",
+          "bytes": 292
+        },
+        "profilePnpmWorkspace": {
+          "file": "evidence/control-notion-unpinned/pnpm-workspace.yaml",
+          "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+          "bytes": 61
+        },
+        "pluginPackageJson": {
+          "file": "evidence/control-notion-unpinned/plugin-package.json",
+          "sha256": "6895f4121d5becfcbe88ea4e573468148ee742f349e8e7a7b18e41031f91646b",
+          "bytes": 1850
+        },
+        "dumpConfig": {
+          "file": "evidence/control-notion-unpinned/dump-config.yml",
+          "sha256": "90bed2bc2cd0cf3070d99657a88c75ff9a8ad0a0f50ad10ff96bd42c02ce4d0f",
+          "bytes": 50998
+        },
+        "bootLog": {
+          "file": "evidence/control-notion-unpinned/boot.log",
+          "sha256": "7a972cb8bc87f2e0c51cd9012b037381d8e08ad6c9d23c49dd7037447a31e458",
+          "bytes": 219
+        },
+        "rowJson": {
+          "file": "evidence/control-notion-unpinned/row.json",
+          "sha256": "1fef3ede773c53d96687fd77df98436886a5cac668cd1cfc58956d5af4146537"
+        }
+      },
+      "setup": {
+        "profileInit": {
+          "exitCode": 0,
+          "timedOut": false,
+          "durationMs": 158,
+          "error": null
+        }
+      },
+      "finishedAt": "2026-12-14T15:33:18.261Z",
+      "evidenceDigest": "b7c8e49fc4356142af1f59c03be9ea065e2b050ee3ec33aba705c2aff0d120f2"
+    },
+    {
+      "id": "control-cheso-design-unpinned",
+      "role": "control",
+      "class": "control-release-age-resolution",
+      "spec": "dsh-cheso-design",
+      "name": "dsh-cheso-design",
+      "requestedVersion": null,
+      "selection": "Control: bare-name install of dsh-cheso-design. On 2026-12-14 pnpm's release-age policy resolved an older release whose engines.dsh rejects 0.3.0-rc.2, while pinned 0.1.9 (core row) passes. Documents why community rows are pinned.",
+      "note": null,
+      "sourceUrl": "https://www.npmjs.com/package/dsh-cheso-design",
+      "buildPolicy": {
+        "allowBuilds": []
+      },
+      "startedAt": "2026-12-14T15:33:18.282Z",
+      "resolved": {
+        "name": "dsh-cheso-design",
+        "version": null,
+        "bundleDeclared": null,
+        "dependencySpec": null,
+        "enabled": false,
+        "profileBundles": [
+          "@deepseek-ai/dsh-base",
+          "@deepseek-ai/dsh-web-app"
+        ],
+        "installedManifest": false
+      },
+      "install": {
+        "status": "failed",
+        "exitCode": 1,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 465,
+        "command": "/tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-cheso-design",
+        "allowBuilds": [],
+        "attemptedVersion": "0.1.6",
+        "blockedBuildScripts": [],
+        "error": "dsh: installation rejected: Plugin dsh-cheso-design@0.1.6 is incompatible with dsh 0.3.0-rc.2: requirements {\"engines.dsh\":\">=0.2.1-rc.1 <0.2.2-0 || >=0.2.2-rc.1 <0.3.0-0\"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk explicitly, grant the exact-version exemption for dsh-cheso-design@0.1.6 on dsh 0.3.0-rc.2 with `dsh plugin allow-version` or the plugin manager, then retry the installation or restart dsh. Exact-version exemption: not active.\nPlugin dsh-cheso-design@0.1.6 is incompatible with dsh 0.3.0-rc.2: requirements {\"engines.dsh\":\">=0.2.1-rc.1 <0.2.2-0 || >=0.2.2-rc.1 <0.3.0-0\"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk explicitly, grant the exact-version exemption for dsh-cheso-design@0.1.6 on dsh 0.3.0-rc.2 with `dsh plugin allow-version` or the plugin manager, then retry the installation or restart dsh. Exact-version exemption: not active.\ndsh: plugin command failed; diagnostics: /tmp/hcb030-6NYYxZ/rows/control-cheso-design-unpinned/dsh-home/profiles/hcb/.plugin-manager/logs/operation-Z4yoqW/pnpm.log"
+      },
+      "dump": {
+        "status": "skipped",
+        "reason": "install failed"
+      },
+      "boot": {
+        "status": "skipped",
+        "reason": "install failed"
+      },
+      "status": "fail",
+      "errors": [
+        "install: dsh: installation rejected: Plugin dsh-cheso-design@0.1.6 is incompatible with dsh 0.3.0-rc.2: requirements {\"engines.dsh\":\">=0.2.1-rc.1 <0.2.2-0 || >=0.2.2-rc.1 <0.3.0-0\"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk explicitly, grant the exact-version exemption for dsh-cheso-design@0.1.6 on dsh 0.3.0-rc.2 with `dsh plugin allow-version` or the plugin manager, then retry the installation or restart dsh. Exact-version exemption: not active.\nPlugin dsh-cheso-design@0.1.6 is incompatible with dsh 0.3.0-rc.2: requirements {\"engines.dsh\":\">=0.2.1-rc.1 <0.2.2-0 || >=0.2.2-rc.1 <0.3.0-0\"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk explicitly, grant the exact-version exemption for dsh-cheso-design@0.1.6 on dsh 0.3.0-rc.2 with `dsh plugin allow-version` or the plugin manager, then retry the installation or restart dsh. Exact-version exemption: not active.\ndsh: plugin command failed; diagnostics: /tmp/hcb030-6NYYxZ/rows/control-cheso-design-unpinned/dsh-home/profiles/hcb/.plugin-manager/logs/operation-Z4yoqW/pnpm.log"
+      ],
+      "warnings": [
+        "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+      ],
+      "evidence": {
+        "installLog": {
+          "file": "evidence/control-cheso-design-unpinned/install.log",
+          "sha256": "fd88383be510bc5279e954ab85133743526f780796ea45006e6ec8f7526e35a0",
+          "bytes": 2202
+        },
+        "profilePackageJson": {
+          "file": "evidence/control-cheso-design-unpinned/profile-package.json",
+          "sha256": "f00a1f98dcf587ed50225f0dfe1ff7d3188d0ec96ea0484197ae4800287b8d2c",
+          "bytes": 207
+        },
+        "profilePnpmWorkspace": {
+          "file": "evidence/control-cheso-design-unpinned/pnpm-workspace.yaml",
+          "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+          "bytes": 61
+        },
+        "rowJson": {
+          "file": "evidence/control-cheso-design-unpinned/row.json",
+          "sha256": "c53d0487207ac03d48ee51ea9b52d2be8388cffd3dad2e9b97afd7972e17a2ac"
+        }
+      },
+      "setup": {
+        "profileInit": {
+          "exitCode": 0,
+          "timedOut": false,
+          "durationMs": 158,
+          "error": null
+        }
+      },
+      "finishedAt": "2026-12-14T15:33:18.929Z",
+      "evidenceDigest": "697200022eb6a50e8a1db51a7fb831de03350f15537ff4bcf50460680b6cf228"
+    },
+    {
+      "id": "control-union-search-unpinned",
+      "role": "control",
+      "class": "control-release-age-resolution",
+      "spec": "dsh-union-search",
+      "name": "dsh-union-search",
+      "requestedVersion": null,
+      "selection": "Control: bare-name install of dsh-union-search. On 2026-12-14 pnpm's release-age policy resolved an older release whose engines.dsh rejects 0.3.0-rc.2, while pinned 0.41.58 (core row) passes.",
+      "note": null,
+      "sourceUrl": "https://www.npmjs.com/package/dsh-union-search",
+      "buildPolicy": {
+        "allowBuilds": []
+      },
+      "startedAt": "2026-12-14T15:33:18.945Z",
+      "resolved": {
+        "name": "dsh-union-search",
+        "version": null,
+        "bundleDeclared": null,
+        "dependencySpec": null,
+        "enabled": false,
+        "profileBundles": [
+          "@deepseek-ai/dsh-base",
+          "@deepseek-ai/dsh-web-app"
+        ],
+        "installedManifest": false
+      },
+      "install": {
+        "status": "failed",
+        "exitCode": 1,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 515,
+        "command": "/tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-union-search",
+        "allowBuilds": [],
+        "attemptedVersion": "0.41.4",
+        "blockedBuildScripts": [],
+        "error": "dsh: installation rejected: Plugin dsh-union-search@0.41.4 is incompatible with dsh 0.3.0-rc.2: requirements {\"engines.dsh\":\">=0.1.0-rc.2 <0.3.0-0\"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk explicitly, grant the exact-version exemption for dsh-union-search@0.41.4 on dsh 0.3.0-rc.2 with `dsh plugin allow-version` or the plugin manager, then retry the installation or restart dsh. Exact-version exemption: not active.\nPlugin dsh-union-search@0.41.4 is incompatible with dsh 0.3.0-rc.2: requirements {\"engines.dsh\":\">=0.1.0-rc.2 <0.3.0-0\"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk explicitly, grant the exact-version exemption for dsh-union-search@0.41.4 on dsh 0.3.0-rc.2 with `dsh plugin allow-version` or the plugin manager, then retry the installation or restart dsh. Exact-version exemption: not active.\ndsh: plugin command failed; diagnostics: /tmp/hcb030-6NYYxZ/rows/control-union-search-unpinned/dsh-home/profiles/hcb/.plugin-manager/logs/operation-UBzS3j/pnpm.log"
+      },
+      "dump": {
+        "status": "skipped",
+        "reason": "install failed"
+      },
+      "boot": {
+        "status": "skipped",
+        "reason": "install failed"
+      },
+      "status": "fail",
+      "errors": [
+        "install: dsh: installation rejected: Plugin dsh-union-search@0.41.4 is incompatible with dsh 0.3.0-rc.2: requirements {\"engines.dsh\":\">=0.1.0-rc.2 <0.3.0-0\"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk explicitly, grant the exact-version exemption for dsh-union-search@0.41.4 on dsh 0.3.0-rc.2 with `dsh plugin allow-version` or the plugin manager, then retry the installation or restart dsh. Exact-version exemption: not active.\nPlugin dsh-union-search@0.41.4 is incompatible with dsh 0.3.0-rc.2: requirements {\"engines.dsh\":\">=0.1.0-rc.2 <0.3.0-0\"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk explicitly, grant the exact-version exemption for dsh-union-search@0.41.4 on dsh 0.3.0-rc.2 with `dsh plugin allow-version` or the plugin manager, then retry the installation or restart dsh. Exact-version exemption: not active.\ndsh: plugin command failed; diagnostics: /tmp/hcb030-6NYYxZ/rows/control-union-search-unpinned/dsh-home/profiles/hcb/.plugin-manager/logs/operation-UBzS3j/pnpm.log"
+      ],
+      "warnings": [
+        "install: [WARN] 1 deprecated subdependencies found: whatwg-encoding@3.1.1"
+      ],
+      "evidence": {
+        "installLog": {
+          "file": "evidence/control-union-search-unpinned/install.log",
+          "sha256": "d6be258d158a5e122685fb4626bef49eccc2d43176444ddec7b76feb36fe00fe",
+          "bytes": 2177
+        },
+        "profilePackageJson": {
+          "file": "evidence/control-union-search-unpinned/profile-package.json",
+          "sha256": "f00a1f98dcf587ed50225f0dfe1ff7d3188d0ec96ea0484197ae4800287b8d2c",
+          "bytes": 207
+        },
+        "profilePnpmWorkspace": {
+          "file": "evidence/control-union-search-unpinned/pnpm-workspace.yaml",
+          "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+          "bytes": 61
+        },
+        "rowJson": {
+          "file": "evidence/control-union-search-unpinned/row.json",
+          "sha256": "d7b7068c41579554c46b02d9099e8167e7b277155c5c63a4674af13582425d13"
+        }
+      },
+      "setup": {
+        "profileInit": {
+          "exitCode": 0,
+          "timedOut": false,
+          "durationMs": 164,
+          "error": null
+        }
+      },
+      "finishedAt": "2026-12-14T15:33:19.645Z",
+      "evidenceDigest": "bae894a51364e92f9afe4b016e302b2bc551d4379c49a851eee069e3374d7628"
+    },
+    {
+      "id": "control-manage-session-unpinned",
+      "role": "control",
+      "class": "control-release-age-resolution",
+      "spec": "dsh-manage-session",
+      "name": "dsh-manage-session",
+      "requestedVersion": null,
+      "selection": "Control: bare-name install of dsh-manage-session. On 2026-12-14 pnpm's release-age policy resolved an older release whose engines.dsh rejects 0.3.0-rc.2, while pinned 2.1.8 (core row) passes.",
+      "note": null,
+      "sourceUrl": "https://www.npmjs.com/package/dsh-manage-session",
+      "buildPolicy": {
+        "allowBuilds": []
+      },
+      "startedAt": "2026-12-14T15:33:19.658Z",
+      "resolved": {
+        "name": "dsh-manage-session",
+        "version": null,
+        "bundleDeclared": null,
+        "dependencySpec": null,
+        "enabled": false,
+        "profileBundles": [
+          "@deepseek-ai/dsh-base",
+          "@deepseek-ai/dsh-web-app"
+        ],
+        "installedManifest": false
+      },
+      "install": {
+        "status": "failed",
+        "exitCode": 1,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 473,
+        "command": "/tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-manage-session",
+        "allowBuilds": [],
+        "attemptedVersion": "2.1.4",
+        "blockedBuildScripts": [],
+        "error": "dsh: installation rejected: Plugin dsh-manage-session@2.1.4 is incompatible with dsh 0.3.0-rc.2: requirements {\"engines.dsh\":\">=0.1.0-rc.2 <0.3.0-0\"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk explicitly, grant the exact-version exemption for dsh-manage-session@2.1.4 on dsh 0.3.0-rc.2 with `dsh plugin allow-version` or the plugin manager, then retry the installation or restart dsh. Exact-version exemption: not active.\nPlugin dsh-manage-session@2.1.4 is incompatible with dsh 0.3.0-rc.2: requirements {\"engines.dsh\":\">=0.1.0-rc.2 <0.3.0-0\"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk explicitly, grant the exact-version exemption for dsh-manage-session@2.1.4 on dsh 0.3.0-rc.2 with `dsh plugin allow-version` or the plugin manager, then retry the installation or restart dsh. Exact-version exemption: not active.\ndsh: plugin command failed; diagnostics: /tmp/hcb030-6NYYxZ/rows/control-manage-session-unpinned/dsh-home/profiles/hcb/.plugin-manager/logs/operation-dhl1T0/pnpm.log"
+      },
+      "dump": {
+        "status": "skipped",
+        "reason": "install failed"
+      },
+      "boot": {
+        "status": "skipped",
+        "reason": "install failed"
+      },
+      "status": "fail",
+      "errors": [
+        "install: dsh: installation rejected: Plugin dsh-manage-session@2.1.4 is incompatible with dsh 0.3.0-rc.2: requirements {\"engines.dsh\":\">=0.1.0-rc.2 <0.3.0-0\"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk explicitly, grant the exact-version exemption for dsh-manage-session@2.1.4 on dsh 0.3.0-rc.2 with `dsh plugin allow-version` or the plugin manager, then retry the installation or restart dsh. Exact-version exemption: not active.\nPlugin dsh-manage-session@2.1.4 is incompatible with dsh 0.3.0-rc.2: requirements {\"engines.dsh\":\">=0.1.0-rc.2 <0.3.0-0\"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk explicitly, grant the exact-version exemption for dsh-manage-session@2.1.4 on dsh 0.3.0-rc.2 with `dsh plugin allow-version` or the plugin manager, then retry the installation or restart dsh. Exact-version exemption: not active.\ndsh: plugin command failed; diagnostics: /tmp/hcb030-6NYYxZ/rows/control-manage-session-unpinned/dsh-home/profiles/hcb/.plugin-manager/logs/operation-dhl1T0/pnpm.log"
+      ],
+      "warnings": [
+        "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+      ],
+      "evidence": {
+        "installLog": {
+          "file": "evidence/control-manage-session-unpinned/install.log",
+          "sha256": "2a6c2f2c21f060db93f711af2c02ea2996960c5d41ea8718fcdafbdd87cd859f",
+          "bytes": 2170
+        },
+        "profilePackageJson": {
+          "file": "evidence/control-manage-session-unpinned/profile-package.json",
+          "sha256": "f00a1f98dcf587ed50225f0dfe1ff7d3188d0ec96ea0484197ae4800287b8d2c",
+          "bytes": 207
+        },
+        "profilePnpmWorkspace": {
+          "file": "evidence/control-manage-session-unpinned/pnpm-workspace.yaml",
+          "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+          "bytes": 61
+        },
+        "rowJson": {
+          "file": "evidence/control-manage-session-unpinned/row.json",
+          "sha256": "04c7dd53e325a6f84fcb3258a7904676464075478e8dae93867354e4e2521cc0"
+        }
+      },
+      "setup": {
+        "profileInit": {
+          "exitCode": 0,
+          "timedOut": false,
+          "durationMs": 150,
+          "error": null
+        }
+      },
+      "finishedAt": "2026-12-14T15:33:20.304Z",
+      "evidenceDigest": "0fa1e1c94eb331eeea3dd6b0ef0a861aaa2deaaa95e65470dd9f09fa25e3bc35"
+    },
+    {
+      "id": "control-cost-meter-unpinned",
+      "role": "control",
+      "class": "control-release-age-resolution",
+      "spec": "dsh-cost-meter",
+      "name": "dsh-cost-meter",
+      "requestedVersion": null,
+      "selection": "Control: bare-name install of dsh-cost-meter. On 2026-12-14 pnpm's release-age policy resolved an older release whose engines.dsh rejects 0.3.0-rc.2, while pinned 1.9.115 (core row) passes.",
+      "note": null,
+      "sourceUrl": "https://www.npmjs.com/package/dsh-cost-meter",
+      "buildPolicy": {
+        "allowBuilds": []
+      },
+      "startedAt": "2026-12-14T15:33:20.320Z",
+      "resolved": {
+        "name": "dsh-cost-meter",
+        "version": null,
+        "bundleDeclared": null,
+        "dependencySpec": null,
+        "enabled": false,
+        "profileBundles": [
+          "@deepseek-ai/dsh-base",
+          "@deepseek-ai/dsh-web-app"
+        ],
+        "installedManifest": false
+      },
+      "install": {
+        "status": "failed",
+        "exitCode": 1,
+        "signal": null,
+        "timedOut": false,
+        "durationMs": 514,
+        "command": "/tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-cost-meter",
+        "allowBuilds": [],
+        "attemptedVersion": "1.9.112",
+        "blockedBuildScripts": [],
+        "error": "dsh: installation rejected: Plugin dsh-cost-meter@1.9.112 is incompatible with dsh 0.3.0-rc.2: requirements {\"engines.dsh\":\">=0.2.0-rc.1 <0.3.0-0 || 0.3.0-alpha.1 || 0.3.0-rc.1\"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk explicitly, grant the exact-version exemption for dsh-cost-meter@1.9.112 on dsh 0.3.0-rc.2 with `dsh plugin allow-version` or the plugin manager, then retry the installation or restart dsh. Exact-version exemption: not active.\nPlugin dsh-cost-meter@1.9.112 is incompatible with dsh 0.3.0-rc.2: requirements {\"engines.dsh\":\">=0.2.0-rc.1 <0.3.0-0 || 0.3.0-alpha.1 || 0.3.0-rc.1\"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk explicitly, grant the exact-version exemption for dsh-cost-meter@1.9.112 on dsh 0.3.0-rc.2 with `dsh plugin allow-version` or the plugin manager, then retry the installation or restart dsh. Exact-version exemption: not active.\ndsh: plugin command failed; diagnostics: /tmp/hcb030-6NYYxZ/rows/control-cost-meter-unpinned/dsh-home/profiles/hcb/.plugin-manager/logs/operation-pVwdFs/pnpm.log"
+      },
+      "dump": {
+        "status": "skipped",
+        "reason": "install failed"
+      },
+      "boot": {
+        "status": "skipped",
+        "reason": "install failed"
+      },
+      "status": "fail",
+      "errors": [
+        "install: dsh: installation rejected: Plugin dsh-cost-meter@1.9.112 is incompatible with dsh 0.3.0-rc.2: requirements {\"engines.dsh\":\">=0.2.0-rc.1 <0.3.0-0 || 0.3.0-alpha.1 || 0.3.0-rc.1\"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk explicitly, grant the exact-version exemption for dsh-cost-meter@1.9.112 on dsh 0.3.0-rc.2 with `dsh plugin allow-version` or the plugin manager, then retry the installation or restart dsh. Exact-version exemption: not active.\nPlugin dsh-cost-meter@1.9.112 is incompatible with dsh 0.3.0-rc.2: requirements {\"engines.dsh\":\">=0.2.0-rc.1 <0.3.0-0 || 0.3.0-alpha.1 || 0.3.0-rc.1\"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk explicitly, grant the exact-version exemption for dsh-cost-meter@1.9.112 on dsh 0.3.0-rc.2 with `dsh plugin allow-version` or the plugin manager, then retry the installation or restart dsh. Exact-version exemption: not active.\ndsh: plugin command failed; diagnostics: /tmp/hcb030-6NYYxZ/rows/control-cost-meter-unpinned/dsh-home/profiles/hcb/.plugin-manager/logs/operation-pVwdFs/pnpm.log"
+      ],
+      "warnings": [
+        "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+      ],
+      "evidence": {
+        "installLog": {
+          "file": "evidence/control-cost-meter-unpinned/install.log",
+          "sha256": "56b9dc40442f09428d3742496d8e1e0dd4fda69d32b66bf494efab59ff391fdc",
+          "bytes": 2211
+        },
+        "profilePackageJson": {
+          "file": "evidence/control-cost-meter-unpinned/profile-package.json",
+          "sha256": "f00a1f98dcf587ed50225f0dfe1ff7d3188d0ec96ea0484197ae4800287b8d2c",
+          "bytes": 207
+        },
+        "profilePnpmWorkspace": {
+          "file": "evidence/control-cost-meter-unpinned/pnpm-workspace.yaml",
+          "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+          "bytes": 61
+        },
+        "rowJson": {
+          "file": "evidence/control-cost-meter-unpinned/row.json",
+          "sha256": "e4fa420cebf74b822d8aaa29fce95950082ede76fe5b707703e8d1dbe35316ef"
+        }
+      },
+      "setup": {
+        "profileInit": {
+          "exitCode": 0,
+          "timedOut": false,
+          "durationMs": 165,
+          "error": null
+        }
+      },
+      "finishedAt": "2026-12-14T15:33:21.019Z",
+      "evidenceDigest": "51560da2d8ed89a1cc7c7a589b485267e03c817845b6eb51456c29a6fc8d0837"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+$ /tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-mobile-plugin@0.5.187
+exit=0 timedOut=false durationMs=827
+--- stdout ---
+Progress: resolved 0, reused 1, downloaded 0, added 0
+Added 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):
+  dsh-mobile-plugin@0.5.187
+Packages are hard linked from the content-addressable store to the virtual store.
+  Content-addressable store is at: /home/yy/.local/share/pnpm/store/v11
+  Virtual store is at:             node_modules/.pnpm
+Packages: +39
++++++++++++++++++++++++++++++++++++++++
+Progress: resolved 39, reused 39, downloaded 0, added 39, done
+Agent skills awaiting approval: dsh-mobile-plugin.
+Run "pnpm approve" to review them.
+[WARN] Issues with peer dependencies found. Run "pnpm peers check" to list them.
+
+dependencies:
++ dsh-mobile-plugin 0.5.187
+
+Done in 137ms using pnpm v12.21.0
+
+--- stderr ---

@@ -1,0 +1,16 @@
+{
+  "name": "dsh-profile-hcb",
+  "private": true,
+  "dependencies": {
+    "dsh-remote": "1.6.10"
+  },
+  "dsh": {
+    "profile": {
+      "bundles": [
+        "@deepseek-ai/dsh-base",
+        "@deepseek-ai/dsh-web-app",
+        "dsh-remote"
+      ]
+    }
+  }
+}

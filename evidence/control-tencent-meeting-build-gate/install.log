@@ -1,0 +1,30 @@
+$ /tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh plugin --profile hcb add @deepseek-ai/dsh-tencent-meeting@0.3.0-rc.2
+exit=1 timedOut=false durationMs=476
+--- stdout ---
+Progress: resolved 0, reused 1, downloaded 0, added 0
+Added 2 entries to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):
+  @deepseek-ai/dsh-tencent-meeting@0.3.0-rc.2
+  @deepseek-ai/dsh-util-values@0.3.0-rc.2
+Packages are hard linked from the content-addressable store to the virtual store.
+  Content-addressable store is at: /home/yy/.local/share/pnpm/store/v11
+  Virtual store is at:             node_modules/.pnpm
+Packages: +6
+++++++
+Progress: resolved 6, reused 6, downloaded 0, added 6, done
+Agent skills awaiting approval: @deepseek-ai/dsh-tencent-meeting.
+Run "pnpm approve" to review them.
+[WARN] Issues with peer dependencies found. Run "pnpm peers check" to list them.
+
+dependencies:
++ @deepseek-ai/dsh-tencent-meeting 0.3.0-rc.2
+
+
+--- stderr ---
+Error: ERR_PNPM_IGNORED_BUILDS
+
+  × adding a new package
+  ╰─▶ Ignored build scripts: @tencentcloud/tmeet@1.1.3
+  help: Run "pnpm approve-builds" to pick which dependencies should be allowed
+        to run scripts.
+
+Command failed with exit code 1: pnpm add '@deepseek-ai/dsh-tencent-meeting@0.3.0-rc.2'dsh: plugin command failed; diagnostics: /tmp/hcb030-6NYYxZ/rows/control-tencent-meeting-build-gate/dsh-home/profiles/hcb/.plugin-manager/logs/operation-SndBr3/pnpm.log

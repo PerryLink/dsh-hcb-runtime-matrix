@@ -1,0 +1,81 @@
+{
+  "id": "control-cost-meter-unpinned",
+  "role": "control",
+  "class": "control-release-age-resolution",
+  "spec": "dsh-cost-meter",
+  "name": "dsh-cost-meter",
+  "requestedVersion": null,
+  "selection": "Control: bare-name install of dsh-cost-meter. On 2026-12-14 pnpm's release-age policy resolved an older release whose engines.dsh rejects 0.3.0-rc.2, while pinned 1.9.115 (core row) passes.",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/dsh-cost-meter",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-14T15:33:20.320Z",
+  "resolved": {
+    "name": "dsh-cost-meter",
+    "version": null,
+    "bundleDeclared": null,
+    "dependencySpec": null,
+    "enabled": false,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app"
+    ],
+    "installedManifest": false
+  },
+  "install": {
+    "status": "failed",
+    "exitCode": 1,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 514,
+    "command": "/tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-cost-meter",
+    "allowBuilds": [],
+    "attemptedVersion": "1.9.112",
+    "blockedBuildScripts": [],
+    "error": "dsh: installation rejected: Plugin dsh-cost-meter@1.9.112 is incompatible with dsh 0.3.0-rc.2: requirements {\"engines.dsh\":\">=0.2.0-rc.1 <0.3.0-0 || 0.3.0-alpha.1 || 0.3.0-rc.1\"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk explicitly, grant the exact-version exemption for dsh-cost-meter@1.9.112 on dsh 0.3.0-rc.2 with `dsh plugin allow-version` or the plugin manager, then retry the installation or restart dsh. Exact-version exemption: not active.\nPlugin dsh-cost-meter@1.9.112 is incompatible with dsh 0.3.0-rc.2: requirements {\"engines.dsh\":\">=0.2.0-rc.1 <0.3.0-0 || 0.3.0-alpha.1 || 0.3.0-rc.1\"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk explicitly, grant the exact-version exemption for dsh-cost-meter@1.9.112 on dsh 0.3.0-rc.2 with `dsh plugin allow-version` or the plugin manager, then retry the installation or restart dsh. Exact-version exemption: not active.\ndsh: plugin command failed; diagnostics: /tmp/hcb030-6NYYxZ/rows/control-cost-meter-unpinned/dsh-home/profiles/hcb/.plugin-manager/logs/operation-pVwdFs/pnpm.log"
+  },
+  "dump": {
+    "status": "skipped",
+    "reason": "install failed"
+  },
+  "boot": {
+    "status": "skipped",
+    "reason": "install failed"
+  },
+  "status": "fail",
+  "errors": [
+    "install: dsh: installation rejected: Plugin dsh-cost-meter@1.9.112 is incompatible with dsh 0.3.0-rc.2: requirements {\"engines.dsh\":\">=0.2.0-rc.1 <0.3.0-0 || 0.3.0-alpha.1 || 0.3.0-rc.1\"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk explicitly, grant the exact-version exemption for dsh-cost-meter@1.9.112 on dsh 0.3.0-rc.2 with `dsh plugin allow-version` or the plugin manager, then retry the installation or restart dsh. Exact-version exemption: not active.\nPlugin dsh-cost-meter@1.9.112 is incompatible with dsh 0.3.0-rc.2: requirements {\"engines.dsh\":\">=0.2.0-rc.1 <0.3.0-0 || 0.3.0-alpha.1 || 0.3.0-rc.1\"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk explicitly, grant the exact-version exemption for dsh-cost-meter@1.9.112 on dsh 0.3.0-rc.2 with `dsh plugin allow-version` or the plugin manager, then retry the installation or restart dsh. Exact-version exemption: not active.\ndsh: plugin command failed; diagnostics: /tmp/hcb030-6NYYxZ/rows/control-cost-meter-unpinned/dsh-home/profiles/hcb/.plugin-manager/logs/operation-pVwdFs/pnpm.log"
+  ],
+  "warnings": [
+    "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/control-cost-meter-unpinned/install.log",
+      "sha256": "56b9dc40442f09428d3742496d8e1e0dd4fda69d32b66bf494efab59ff391fdc",
+      "bytes": 2211
+    },
+    "profilePackageJson": {
+      "file": "evidence/control-cost-meter-unpinned/profile-package.json",
+      "sha256": "f00a1f98dcf587ed50225f0dfe1ff7d3188d0ec96ea0484197ae4800287b8d2c",
+      "bytes": 207
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/control-cost-meter-unpinned/pnpm-workspace.yaml",
+      "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+      "bytes": 61
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 165,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-14T15:33:21.019Z",
+  "evidenceDigest": "6ed1ff9ee242346a425179fbf73761d72e443b454c8d02fa44e8ce92869402b3"
+}

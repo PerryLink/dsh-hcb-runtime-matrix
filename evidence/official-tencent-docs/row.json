@@ -1,0 +1,117 @@
+{
+  "id": "official-tencent-docs",
+  "role": "core",
+  "class": "official-connector",
+  "spec": "@deepseek-ai/dsh-tencent-docs@0.3.0-rc.2",
+  "name": "@deepseek-ai/dsh-tencent-docs",
+  "requestedVersion": "0.3.0-rc.2",
+  "selection": "Official Tencent Docs connector; pinned to 0.3.0-rc.2 because npm latest is 0.2.3-alpha.1.",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-tencent-docs",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-14T15:31:49.605Z",
+  "resolved": {
+    "name": "@deepseek-ai/dsh-tencent-docs",
+    "version": "0.3.0-rc.2",
+    "description": "Tencent Docs plugin: Tencent Docs' hosted MCP server, authorized through the shared MCP manager",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {},
+    "dshPeers": {},
+    "dependencySpec": "0.3.0-rc.2",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "@deepseek-ai/dsh-tencent-docs"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 471,
+    "command": "/tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh plugin --profile hcb add @deepseek-ai/dsh-tencent-docs@0.3.0-rc.2",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 236,
+    "layerPresent": true,
+    "layerLine": 1420,
+    "layerHeader": "# == @deepseek-ai/dsh-tencent-docs",
+    "pluginRowMatches": 1,
+    "bundleDeclared": true,
+    "sha256": "1220f9234c47a92147bdeafd940d9b5f62480ff322e9e90089fca9fe7612ec01",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 2811,
+    "durationMs": 4501,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:46181/?token=[REDACTED]",
+    "sha256": "da84f9aa3ebd82ebdd599e2f12d3e27b281aed68993900d6a24d4a5b5c42c455",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [
+    "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/official-tencent-docs/install.log",
+      "sha256": "244320b9b0cce340974d7a0f468dbe57b78f8598b2467c64b785306e977874b6",
+      "bytes": 881
+    },
+    "profilePackageJson": {
+      "file": "evidence/official-tencent-docs/profile-package.json",
+      "sha256": "c3c11e6e9ef782737f6d41154655099e30cf976dacd123ec4c42cb34ab2e2846",
+      "bytes": 301
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/official-tencent-docs/pnpm-workspace.yaml",
+      "sha256": "bc13641e31e1e92bd35efb049511ddae79c624dd2a7ba50e8e53108bf4f9fd36",
+      "bytes": 134
+    },
+    "pluginPackageJson": {
+      "file": "evidence/official-tencent-docs/plugin-package.json",
+      "sha256": "b112bae2f2d57f90af2c986d3c020ebde3592aacc55b36819e75cb882d436abf",
+      "bytes": 1840
+    },
+    "dumpConfig": {
+      "file": "evidence/official-tencent-docs/dump-config.yml",
+      "sha256": "1220f9234c47a92147bdeafd940d9b5f62480ff322e9e90089fca9fe7612ec01",
+      "bytes": 51016
+    },
+    "bootLog": {
+      "file": "evidence/official-tencent-docs/boot.log",
+      "sha256": "da84f9aa3ebd82ebdd599e2f12d3e27b281aed68993900d6a24d4a5b5c42c455",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 165,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-14T15:31:55.055Z",
+  "evidenceDigest": "8229ca305c4b3a9f0590c43f28e5fd8b57e3662e1e87689a83544fc1906ee91b"
+}

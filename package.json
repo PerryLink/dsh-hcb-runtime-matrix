@@ -1,0 +1,45 @@
+{
+  "name": "dsh-hcb-runtime-matrix",
+  "version": "0.1.0",
+  "private": false,
+  "description": "HCB 0.3.0-rc.2 runtime-tested MVP slice for DeepSeek Harness plugins (isolated install + dump-config + web boot).",
+  "type": "module",
+  "scripts": {
+    "dry-run": "node run.mjs --dry-run",
+    "test": "node --test run.test.mjs",
+    "matrix": "node run.mjs --bootstrap-runtime",
+    "verify": "node verify.mjs"
+  },
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/PerryLink/dsh-hcb-runtime-matrix.git"
+  },
+  "homepage": "https://github.com/PerryLink/dsh-hcb-runtime-matrix#readme",
+  "bugs": {
+    "url": "https://github.com/PerryLink/dsh-hcb-runtime-matrix/issues"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "hcb",
+    "compatibility",
+    "runtime-matrix"
+  ],
+  "files": [
+    "run.mjs",
+    "verify.mjs",
+    "run.test.mjs",
+    "plugins.json",
+    "matrix.json",
+    "evidence",
+    "README.md",
+    "LICENSE"
+  ],
+  "bin": {
+    "dsh-hcb-runtime": "run.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

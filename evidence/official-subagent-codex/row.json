@@ -1,0 +1,124 @@
+{
+  "id": "official-subagent-codex",
+  "role": "core",
+  "class": "official-on-demand",
+  "spec": "@deepseek-ai/dsh-subagent-codex@0.3.0-rc.2",
+  "name": "@deepseek-ai/dsh-subagent-codex",
+  "requestedVersion": "0.3.0-rc.2",
+  "selection": "Official on-demand Codex subagent provider bundle; pinned to 0.3.0-rc.2 (npm latest tag is 0.0.1-rc.1).",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-subagent-codex",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-14T15:31:55.078Z",
+  "resolved": {
+    "name": "@deepseek-ai/dsh-subagent-codex",
+    "version": "0.3.0-rc.2",
+    "description": "One-shot Codex subagent provider over the official app-server protocol",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {},
+    "dshPeers": {
+      "@deepseek-ai/dsh-error": "0.3.0-rc.2",
+      "@deepseek-ai/dsh-llm": "0.3.0-rc.2",
+      "@deepseek-ai/dsh-session": "0.3.0-rc.2",
+      "@deepseek-ai/dsh-subagent": "0.3.0-rc.2",
+      "@deepseek-ai/dsh-subprocess": "0.3.0-rc.2",
+      "@deepseek-ai/dsh-timeout": "0.3.0-rc.2"
+    },
+    "dependencySpec": "0.3.0-rc.2",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "@deepseek-ai/dsh-subagent-codex"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 494,
+    "command": "/tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh plugin --profile hcb add @deepseek-ai/dsh-subagent-codex@0.3.0-rc.2",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 185,
+    "layerPresent": true,
+    "layerLine": 1420,
+    "layerHeader": "# == @deepseek-ai/dsh-subagent-codex",
+    "pluginRowMatches": 1,
+    "bundleDeclared": true,
+    "sha256": "0a9fe0e1c9635121b2af8b1afbc56e9447880e7ad7bfb8d2c74aaa447c6c95b1",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 2214,
+    "durationMs": 3889,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:45571/?token=[REDACTED]",
+    "sha256": "dcff8c006805a4219e3001bb7a693a39e8cc8b9e6d4746615e890c44dd244c34",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [
+    "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/official-subagent-codex/install.log",
+      "sha256": "bd4a6145902727fa553ae6ccf33b3d21c9380ced02cb02f5c915d498316abfca",
+      "bytes": 1017
+    },
+    "profilePackageJson": {
+      "file": "evidence/official-subagent-codex/profile-package.json",
+      "sha256": "2c907c17fc18158c184fba6231117aee7259fd8137edf611d36bc62bbcf322c3",
+      "bytes": 305
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/official-subagent-codex/pnpm-workspace.yaml",
+      "sha256": "3642d7258f5ce9e69587ed1a8b951bf680d9700e629972cad3bbfbcc650226b6",
+      "bytes": 271
+    },
+    "pluginPackageJson": {
+      "file": "evidence/official-subagent-codex/plugin-package.json",
+      "sha256": "e7ad6c45d2952bbd52d02f69715d2bbd6270e79d7b5c93f8f81d424eb13f6c7f",
+      "bytes": 2596
+    },
+    "dumpConfig": {
+      "file": "evidence/official-subagent-codex/dump-config.yml",
+      "sha256": "0a9fe0e1c9635121b2af8b1afbc56e9447880e7ad7bfb8d2c74aaa447c6c95b1",
+      "bytes": 51179
+    },
+    "bootLog": {
+      "file": "evidence/official-subagent-codex/boot.log",
+      "sha256": "dcff8c006805a4219e3001bb7a693a39e8cc8b9e6d4746615e890c44dd244c34",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 161,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-14T15:31:59.885Z",
+  "evidenceDigest": "06f2cb542e0005c2bf53dd1c88da07592572cf0d6158eab75e0f07693e38aec1"
+}

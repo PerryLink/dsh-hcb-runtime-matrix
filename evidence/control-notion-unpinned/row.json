@@ -1,0 +1,117 @@
+{
+  "id": "control-notion-unpinned",
+  "role": "control",
+  "class": "control-stale-dist-tag",
+  "spec": "@deepseek-ai/dsh-notion",
+  "name": "@deepseek-ai/dsh-notion",
+  "requestedVersion": null,
+  "selection": "Control: official Notion connector installed by bare name. npm dist-tag latest is stale 0.2.3-alpha.1 (no DSH peers), so it installs and boots but is not the 0.3.0-rc.2 build; demonstrates why official rows are pinned.",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-notion",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-14T15:33:14.030Z",
+  "resolved": {
+    "name": "@deepseek-ai/dsh-notion",
+    "version": "0.2.3-alpha.1",
+    "description": "Notion plugin: Notion's hosted MCP server, authorized through the shared MCP manager",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {},
+    "dshPeers": {},
+    "dependencySpec": "0.2.3-alpha.1",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "@deepseek-ai/dsh-notion"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 445,
+    "command": "/tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh plugin --profile hcb add @deepseek-ai/dsh-notion",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 147,
+    "layerPresent": true,
+    "layerLine": 1420,
+    "layerHeader": "# == @deepseek-ai/dsh-notion",
+    "pluginRowMatches": 1,
+    "bundleDeclared": true,
+    "sha256": "90bed2bc2cd0cf3070d99657a88c75ff9a8ad0a0f50ad10ff96bd42c02ce4d0f",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 1786,
+    "durationMs": 3440,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:44927/?token=[REDACTED]",
+    "sha256": "7a972cb8bc87f2e0c51cd9012b037381d8e08ad6c9d23c49dd7037447a31e458",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [
+    "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/control-notion-unpinned/install.log",
+      "sha256": "3bb1e2acb0bcefea90000b5f1ef4655e3a722568774e08786743335c24df7b20",
+      "bytes": 678
+    },
+    "profilePackageJson": {
+      "file": "evidence/control-notion-unpinned/profile-package.json",
+      "sha256": "8c38573d7c4bb14771990057c32e388d72a0fb80bcdfacdb5c143eb8e181d5db",
+      "bytes": 292
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/control-notion-unpinned/pnpm-workspace.yaml",
+      "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+      "bytes": 61
+    },
+    "pluginPackageJson": {
+      "file": "evidence/control-notion-unpinned/plugin-package.json",
+      "sha256": "6895f4121d5becfcbe88ea4e573468148ee742f349e8e7a7b18e41031f91646b",
+      "bytes": 1850
+    },
+    "dumpConfig": {
+      "file": "evidence/control-notion-unpinned/dump-config.yml",
+      "sha256": "90bed2bc2cd0cf3070d99657a88c75ff9a8ad0a0f50ad10ff96bd42c02ce4d0f",
+      "bytes": 50998
+    },
+    "bootLog": {
+      "file": "evidence/control-notion-unpinned/boot.log",
+      "sha256": "7a972cb8bc87f2e0c51cd9012b037381d8e08ad6c9d23c49dd7037447a31e458",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 158,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-14T15:33:18.261Z",
+  "evidenceDigest": "7a645a166de2eb7ba348c251b32106f10bb2a0ee3ac8cca6f4f55de0848cba7a"
+}

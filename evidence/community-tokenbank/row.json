@@ -1,0 +1,118 @@
+{
+  "id": "community-tokenbank",
+  "role": "core",
+  "class": "community-high-download",
+  "spec": "dsh-tokenbank@0.3.21",
+  "name": "dsh-tokenbank",
+  "requestedVersion": "0.3.21",
+  "selection": "~417k weekly downloads observed 2026-12-14; free-model provider bundle. Only install/dump/boot are exercised (no model request); pinned to observed latest.",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/dsh-tokenbank",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-14T15:32:20.942Z",
+  "resolved": {
+    "name": "dsh-tokenbank",
+    "version": "0.3.21",
+    "description": "DSH 免费模型插件：一键使用免费模型，自动更新无须配置；注册领免费 APIKey 送 $5 体验金，TOKEN「炒股」、每日签到、分享领TOKEN、凭证托管（闲置临时额度转永久余额）。TokenBank官网：https://bank.skillpie.cn。",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {
+      "node": ">=22.13",
+      "dsh": ">=0.2.1-rc.3"
+    },
+    "dshPeers": {},
+    "dependencySpec": "0.3.21",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "dsh-tokenbank"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 543,
+    "command": "/tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-tokenbank@0.3.21",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 195,
+    "layerPresent": true,
+    "layerLine": 1420,
+    "layerHeader": "# == dsh-tokenbank",
+    "pluginRowMatches": 1,
+    "bundleDeclared": true,
+    "sha256": "1feeaa5882ee062e9dfb966fc32e0bb4914a0b127c5074737eacdde2524e7ccc",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 2670,
+    "durationMs": 4335,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:46251/?token=[REDACTED]",
+    "sha256": "3f08d82633f84604da1d74faa28ee1a2f8a78dd95249591daf4a08abe4761566",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/community-tokenbank/install.log",
+      "sha256": "8e297cedf672d53c0b12f7a30204e7054003435e77f594909fa7d61011b4002a",
+      "bytes": 737
+    },
+    "profilePackageJson": {
+      "file": "evidence/community-tokenbank/profile-package.json",
+      "sha256": "4d489f121268e8b3315b0bc62a48eb5f713dbc246d500e50ad21132579c86ea9",
+      "bytes": 265
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/community-tokenbank/pnpm-workspace.yaml",
+      "sha256": "776e01fe69a987f93301c0d76f5e323976a4cea36ed2976637267a7d0a86044b",
+      "bytes": 112
+    },
+    "pluginPackageJson": {
+      "file": "evidence/community-tokenbank/plugin-package.json",
+      "sha256": "28d3bcda948c6230df8c672bdc3e9f76f743b63749665eeddc7fdb427b186748",
+      "bytes": 1404
+    },
+    "dumpConfig": {
+      "file": "evidence/community-tokenbank/dump-config.yml",
+      "sha256": "1feeaa5882ee062e9dfb966fc32e0bb4914a0b127c5074737eacdde2524e7ccc",
+      "bytes": 50996
+    },
+    "bootLog": {
+      "file": "evidence/community-tokenbank/boot.log",
+      "sha256": "3f08d82633f84604da1d74faa28ee1a2f8a78dd95249591daf4a08abe4761566",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 190,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-14T15:32:26.301Z",
+  "evidenceDigest": "258efe178f40399eff239eefcd313bc08c32689ddbdce639cf0ae15125850be6"
+}

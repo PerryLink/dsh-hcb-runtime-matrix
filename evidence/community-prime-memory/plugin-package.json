@@ -1,0 +1,178 @@
+{
+  "name": "dsh-prime-memory",
+  "version": "0.32.2",
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org",
+    "access": "public",
+    "tag": "latest"
+  },
+  "description": "L0~L3 分层蒸馏记忆插件 for DeepSeek Harness：自动捕获对话（L0）、抽取原子记忆（L1）、整合场景块（L2）、蒸馏核心画像/团队方法论（L3），并在模型步骤前自动召回注入。移植自 MemoryCore (TencentDB Agent Memory) 的管线设计。",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./client": "./dist/client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-primitives"
+      ],
+      "platform": "web"
+    },
+    "pluginDependencies": [
+      "dsh-reference-session-collector"
+    ]
+  },
+  "files": [
+    "dist",
+    "assets",
+    "locale",
+    "cordis.patch.yml",
+    "dsh.plugin.json",
+    "README.md",
+    "README.en.md",
+    "README.ja.md",
+    "README.ko.md",
+    "README.de.md",
+    "README.es.md",
+    "README.fr.md",
+    "README.it.md",
+    "README.ru.md",
+    "README.pt.md",
+    "INSTALL.md",
+    "INSTALL.en.md",
+    "INSTALL.ja.md",
+    "INSTALL.ko.md",
+    "INSTALL.de.md",
+    "INSTALL.es.md",
+    "INSTALL.fr.md",
+    "INSTALL.it.md",
+    "INSTALL.ru.md",
+    "INSTALL.pt.md",
+    "CHANGELOG.md",
+    "CHANGELOG.en.md",
+    "CHANGELOG.ja.md",
+    "CHANGELOG.ko.md",
+    "CHANGELOG.de.md",
+    "CHANGELOG.es.md",
+    "CHANGELOG.fr.md",
+    "CHANGELOG.it.md",
+    "CHANGELOG.ru.md",
+    "CHANGELOG.pt.md",
+    "LICENSE",
+    "ENGINEERING-NOTES.md"
+  ],
+  "scripts": {
+    "build": "node -e \"fs.rmSync('dist',{recursive:true,force:true})\" && tsc -p tsconfig.json && node scripts/build-client.mjs && node scripts/copy-client.mjs",
+    "smoke": "npm run build:smoke && node dist-smoke/smoke.js",
+    "verify-catalog": "npm run build && node scripts/verify-catalog.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.client.json --noEmit && tsc -p tsconfig.test.json",
+    "build:smoke": "tsc src/smoke.ts --outDir dist-smoke --module nodenext --moduleResolution nodenext --target es2022 --strict --skipLibCheck --esModuleInterop",
+    "lint": "eslint src client/src scripts tests",
+    "test": "vitest run",
+    "wing-migrate": "npm run build && node scripts/wing-migrate.mjs",
+    "prepack": "npm run build",
+    "check:version": "node scripts/star-version.mjs --check",
+    "prebuild": "node scripts/star-version.mjs"
+  },
+  "engines": {
+    "node": ">=22.16.0",
+    "dsh": ">=0.1.0-rc.2 <0.4.0-0"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "memory",
+    "agent-memory",
+    "cordis-plugin"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/drscrewdriver/dsh-prime-memory.git"
+  },
+  "author": "drscrewdriver <597093681@qq.com>",
+  "license": "MIT",
+  "dependencies": {
+    "@deepseek-ai/schemastery": "^3.18.4",
+    "@node-rs/jieba": "^2.0.2",
+    "dsh-reference-session-collector": ">=0.2.13 <0.3.0",
+    "sqlite-vec": "0.1.9",
+    "undici": "^7.29.0"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.1",
+    "@deepseek-ai/dsh-agent": ">=0.1.0-rc.2 <0.4.0-0",
+    "@deepseek-ai/dsh-client-connection": ">=0.1.0-rc.2 <0.4.0-0",
+    "@deepseek-ai/dsh-client-ui-primitives": ">=0.1.0-rc.2 <0.4.0-0",
+    "@deepseek-ai/dsh-home-paths": ">=0.1.0-rc.2 <0.4.0-0",
+    "@deepseek-ai/dsh-llm": ">=0.1.0-rc.2 <0.4.0-0",
+    "@deepseek-ai/dsh-session": ">=0.1.0-rc.2 <0.4.0-0",
+    "@deepseek-ai/dsh-settings": ">=0.1.0-rc.2 <0.4.0-0",
+    "@deepseek-ai/dsh-system-prompt": ">=0.1.0-rc.2 <0.4.0-0",
+    "@deepseek-ai/dsh-tools": ">=0.1.0-rc.2 <0.4.0-0"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh-agent": {
+      "optional": true
+    },
+    "@deepseek-ai/dsh-client-connection": {
+      "optional": true
+    },
+    "@deepseek-ai/dsh-client-ui-primitives": {
+      "optional": true
+    },
+    "@deepseek-ai/dsh-home-paths": {
+      "optional": true
+    },
+    "@deepseek-ai/dsh-llm": {
+      "optional": true
+    },
+    "@deepseek-ai/dsh-session": {
+      "optional": true
+    },
+    "@deepseek-ai/dsh-settings": {
+      "optional": true
+    },
+    "@deepseek-ai/dsh-system-prompt": {
+      "optional": true
+    },
+    "@deepseek-ai/dsh-tools": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@antv/g6": "5.1.1",
+    "@deepseek-ai/cordis": "^4.0.4",
+    "@deepseek-ai/cordis-plugin-loader": "^1.0.5",
+    "@deepseek-ai/cosmokit": "1.8.5",
+    "@deepseek-ai/dsh-agent": "0.2.1-rc.3",
+    "@deepseek-ai/dsh-agent-default-model": "0.2.1-rc.3",
+    "@deepseek-ai/dsh-client-connection": "0.2.1-rc.3",
+    "@deepseek-ai/dsh-compaction": "0.2.1-rc.3",
+    "@deepseek-ai/dsh-home-paths": "0.2.1-rc.3",
+    "@deepseek-ai/dsh-llm": "0.2.1-rc.3",
+    "@deepseek-ai/dsh-session": "0.2.1-rc.3",
+    "@deepseek-ai/dsh-settings": "0.2.1-rc.3",
+    "@deepseek-ai/dsh-system-prompt": "0.2.1-rc.3",
+    "@deepseek-ai/dsh-tools": "0.2.1-rc.3",
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.2.18",
+    "esbuild": "^0.28.2",
+    "eslint": "^10.9.1",
+    "globals": "^17.12.0",
+    "typescript": "^5.6.0",
+    "typescript-eslint": "^8.69.0",
+    "vitest": "^4.1.11"
+  }
+}

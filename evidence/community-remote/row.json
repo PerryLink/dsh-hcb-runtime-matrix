@@ -1,0 +1,127 @@
+{
+  "id": "community-remote",
+  "role": "core",
+  "class": "community-high-download",
+  "spec": "dsh-remote@1.6.10",
+  "name": "dsh-remote",
+  "requestedVersion": "1.6.10",
+  "selection": "~99k weekly downloads observed 2026-12-14; SSH remote workspaces bundle; pinned to observed latest 1.6.10, whose engines.dsh includes 0.3.0-rc.2 (bare-name resolution is a control row).",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/dsh-remote",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-14T15:32:59.337Z",
+  "resolved": {
+    "name": "dsh-remote",
+    "version": "1.6.10",
+    "description": "SSH remote workspaces for DeepSeek Harness: parallel projects across hosts, remote file browsing and editing, recursive search, terminals, Git diffs, and workspace-bound Agent tools to edit, build and test remotely. Optional IDE layout.",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {
+      "dsh": ">=0.1.0-rc.6 <0.2.3-0 || >=0.1.5-0 <0.1.6 || >=0.1.7-0 <0.1.8 || >=0.2.0-0 <0.2.1 || >=0.2.1-0 <0.2.2 || >=0.2.2-0 <0.2.3-0 || 0.2.3-alpha.4 || 0.3.0-rc.1 || 0.3.0-rc.2"
+    },
+    "dshPeers": {
+      "@deepseek-ai/dsh-client-connection": ">=0.1.2-rc.1 <0.2.3-0 || >=0.1.5-0 <0.1.6 || >=0.1.7-0 <0.1.8 || >=0.2.0-0 <0.2.1 || >=0.2.1-0 <0.2.2 || >=0.2.2-0 <0.2.3-0 || 0.2.3-alpha.4 || 0.3.0-rc.1 || 0.3.0-rc.2",
+      "@deepseek-ai/dsh-client-locale": ">=0.1.2-rc.1 <0.2.3-0 || >=0.1.5-0 <0.1.6 || >=0.1.7-0 <0.1.8 || >=0.2.0-0 <0.2.1 || >=0.2.1-0 <0.2.2 || >=0.2.2-0 <0.2.3-0 || 0.2.3-alpha.4 || 0.3.0-rc.1 || 0.3.0-rc.2",
+      "@deepseek-ai/dsh-client-ui-renderer": ">=0.1.2-rc.1 <0.2.3-0 || >=0.1.5-0 <0.1.6 || >=0.1.7-0 <0.1.8 || >=0.2.0-0 <0.2.1 || >=0.2.1-0 <0.2.2 || >=0.2.2-0 <0.2.3-0 || 0.2.3-alpha.4 || 0.3.0-rc.1 || 0.3.0-rc.2",
+      "@deepseek-ai/dsh-commands": ">=0.1.0-rc.6 <0.2.3-0 || >=0.1.5-0 <0.1.6 || >=0.1.7-0 <0.1.8 || >=0.2.0-0 <0.2.1 || >=0.2.1-0 <0.2.2 || >=0.2.2-0 <0.2.3-0 || 0.2.3-alpha.4 || 0.3.0-rc.1 || 0.3.0-rc.2",
+      "@deepseek-ai/dsh-host-webserver": ">=0.1.0-rc.6 <0.2.3-0 || >=0.1.5-0 <0.1.6 || >=0.1.7-0 <0.1.8 || >=0.2.0-0 <0.2.1 || >=0.2.1-0 <0.2.2 || >=0.2.2-0 <0.2.3-0 || 0.2.3-alpha.4 || 0.3.0-rc.1 || 0.3.0-rc.2",
+      "@deepseek-ai/dsh-system-prompt": ">=0.1.0-rc.6 <0.2.3-0 || >=0.1.5-0 <0.1.6 || >=0.1.7-0 <0.1.8 || >=0.2.0-0 <0.2.1 || >=0.2.1-0 <0.2.2 || >=0.2.2-0 <0.2.3-0 || 0.2.3-alpha.4 || 0.3.0-rc.1 || 0.3.0-rc.2",
+      "@deepseek-ai/dsh-tools": ">=0.1.0-rc.6 <0.2.3-0 || >=0.1.5-0 <0.1.6 || >=0.1.7-0 <0.1.8 || >=0.2.0-0 <0.2.1 || >=0.2.1-0 <0.2.2 || >=0.2.2-0 <0.2.3-0 || 0.2.3-alpha.4 || 0.3.0-rc.1 || 0.3.0-rc.2"
+    },
+    "dependencySpec": "1.6.10",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "dsh-remote"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 447,
+    "command": "/tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-remote@1.6.10",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 160,
+    "layerPresent": true,
+    "layerLine": 1420,
+    "layerHeader": "# == dsh-remote",
+    "pluginRowMatches": 1,
+    "bundleDeclared": true,
+    "sha256": "cd4cee84ad74c0a16181a9b3fc5168f03188330c95ab2f1fc0103c7790df735b",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 1954,
+    "durationMs": 3619,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:46177/?token=[REDACTED]",
+    "sha256": "f0c9e72d4b72ca58f63c17b38805d7779e32a39b245f1b6b85cdc4517230e6b6",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [
+    "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/community-remote/install.log",
+      "sha256": "5c85fa97a500b8ed4530e5e086807c75fc632e3afec42efa057303b94524be6c",
+      "bytes": 815
+    },
+    "profilePackageJson": {
+      "file": "evidence/community-remote/profile-package.json",
+      "sha256": "8f7142c08859372a7a9b6236e2e893f060eb701166a76ea1043deb18b503fa6d",
+      "bytes": 259
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/community-remote/pnpm-workspace.yaml",
+      "sha256": "6db47954f0dfdae4ce8d6ac28ff39466d37fb00164c6d683d87b19544ee61740",
+      "bytes": 109
+    },
+    "pluginPackageJson": {
+      "file": "evidence/community-remote/plugin-package.json",
+      "sha256": "b2855e2dfe1c0f41d3f8c6fe9aaf51cc1296d1cc7cffbd16589dfc0b540b845a",
+      "bytes": 20520
+    },
+    "dumpConfig": {
+      "file": "evidence/community-remote/dump-config.yml",
+      "sha256": "cd4cee84ad74c0a16181a9b3fc5168f03188330c95ab2f1fc0103c7790df735b",
+      "bytes": 50974
+    },
+    "bootLog": {
+      "file": "evidence/community-remote/boot.log",
+      "sha256": "f0c9e72d4b72ca58f63c17b38805d7779e32a39b245f1b6b85cdc4517230e6b6",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 159,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-14T15:33:03.776Z",
+  "evidenceDigest": "28655fff87ab4eb03350611f1a853212672fcca85efb548e9a7ca8bdc37a117b"
+}

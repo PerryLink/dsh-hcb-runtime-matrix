@@ -1,0 +1,122 @@
+{
+  "id": "official-timeline",
+  "role": "core",
+  "class": "official-optional-bundle",
+  "spec": "@deepseek-ai/dsh-timeline@0.3.0-rc.2",
+  "name": "@deepseek-ai/dsh-timeline",
+  "requestedVersion": "0.3.0-rc.2",
+  "selection": "Official optional timeline bundle; pinned to 0.3.0-rc.2 because npm latest is 0.2.3-alpha.1.",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-timeline",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-14T15:31:59.913Z",
+  "resolved": {
+    "name": "@deepseek-ai/dsh-timeline",
+    "version": "0.3.0-rc.2",
+    "description": "Replace Todo in long-running sessions with task trees, a live progress bar, and timed reports",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {},
+    "dshPeers": {
+      "@deepseek-ai/dsh-error": "0.3.0-rc.2",
+      "@deepseek-ai/dsh-scope": "0.3.0-rc.2",
+      "@deepseek-ai/dsh-session-store": "0.3.0-rc.2",
+      "@deepseek-ai/dsh-tools": "0.3.0-rc.2"
+    },
+    "dependencySpec": "0.3.0-rc.2",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "@deepseek-ai/dsh-timeline"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 615,
+    "command": "/tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh plugin --profile hcb add @deepseek-ai/dsh-timeline@0.3.0-rc.2",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 252,
+    "layerPresent": true,
+    "layerLine": 1420,
+    "layerHeader": "# == @deepseek-ai/dsh-timeline",
+    "pluginRowMatches": 1,
+    "bundleDeclared": true,
+    "sha256": "e1b74996c5ce91433c52e6f29d87ed75a8f1d8cad9d89e87f69a6ce105edac31",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 2460,
+    "durationMs": 4135,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:45161/?token=[REDACTED]",
+    "sha256": "607cf5369f10e08df21201d6353e87845de83af1bb9d4dd7b992cdd82072f974",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [
+    "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/official-timeline/install.log",
+      "sha256": "cbed56c27968d03333454e1119de5a60f1185b7816f90555a421538d0d157d00",
+      "bytes": 1120
+    },
+    "profilePackageJson": {
+      "file": "evidence/official-timeline/profile-package.json",
+      "sha256": "f3e0551068eab5b65c081952b3ce10ccc815660e9bb98c33db5a3ff1a41c1acd",
+      "bytes": 293
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/official-timeline/pnpm-workspace.yaml",
+      "sha256": "9bff81354949d01c54b79034a5c13668ce8b53bd785689c5466acd4e2d54e56c",
+      "bytes": 392
+    },
+    "pluginPackageJson": {
+      "file": "evidence/official-timeline/plugin-package.json",
+      "sha256": "a77716b69d9e64102d49a0c0c91a2fdb1ed9093036f5a3bbcef1cf7be356abfd",
+      "bytes": 4255
+    },
+    "dumpConfig": {
+      "file": "evidence/official-timeline/dump-config.yml",
+      "sha256": "e1b74996c5ce91433c52e6f29d87ed75a8f1d8cad9d89e87f69a6ce105edac31",
+      "bytes": 51017
+    },
+    "bootLog": {
+      "file": "evidence/official-timeline/boot.log",
+      "sha256": "607cf5369f10e08df21201d6353e87845de83af1bb9d4dd7b992cdd82072f974",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 201,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-14T15:32:05.193Z",
+  "evidenceDigest": "4b6c3eccc36df21f1af8e739bc56058ec1e0895482a058a83767172b354cd75a"
+}
