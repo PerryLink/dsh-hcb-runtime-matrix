@@ -11,7 +11,7 @@
   "buildPolicy": {
     "allowBuilds": []
   },
-  "startedAt": "2026-12-14T15:32:05.214Z",
+  "startedAt": "2026-12-15T10:19:53.692Z",
   "resolved": {
     "name": "@deepseek-ai/dsh-wecom",
     "version": "0.3.0-rc.2",
@@ -36,8 +36,8 @@
     "exitCode": 0,
     "signal": null,
     "timedOut": false,
-    "durationMs": 704,
-    "command": "/tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh plugin --profile hcb add @deepseek-ai/dsh-wecom@0.3.0-rc.2",
+    "durationMs": 586,
+    "command": "/tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add @deepseek-ai/dsh-wecom@0.3.0-rc.2",
     "allowBuilds": [],
     "attemptedVersion": null,
     "blockedBuildScripts": [],
@@ -48,7 +48,7 @@
     "exitCode": 0,
     "signal": null,
     "timedOut": false,
-    "durationMs": 178,
+    "durationMs": 184,
     "layerPresent": true,
     "layerLine": 1420,
     "layerHeader": "# == @deepseek-ai/dsh-wecom",
@@ -60,13 +60,13 @@
   "boot": {
     "status": "ok",
     "phase": "settled",
-    "startupMs": 2133,
-    "durationMs": 3820,
+    "startupMs": 1787,
+    "durationMs": 3518,
     "exitCode": 0,
     "exitSignal": null,
     "forcedKill": false,
-    "startupUrl": "http://127.0.0.1:46555/?token=[REDACTED]",
-    "sha256": "c3d70f6fcebe2c15a7052714daeb58424b0749c3c34d0332aee4a45d0ab4e059",
+    "startupUrl": "http://127.0.0.1:46157/?token=[REDACTED]",
+    "sha256": "be222981b58c775db696b6ad3881aa88259ecb48c6d7468e93aa4f811d661bcf",
     "diagnostics": null,
     "error": null
   },
@@ -79,8 +79,8 @@
   "evidence": {
     "installLog": {
       "file": "evidence/official-wecom/install.log",
-      "sha256": "32fca56e5e4ee323e65797dfa1f2c4ac8120683e99232b0238ec49ed9892ec7d",
-      "bytes": 993
+      "sha256": "93d0eb096375692936a8c7614b8dbb8874396814a8ae0a4f161d703fe708002a",
+      "bytes": 778
     },
     "profilePackageJson": {
       "file": "evidence/official-wecom/profile-package.json",
@@ -89,8 +89,8 @@
     },
     "profilePnpmWorkspace": {
       "file": "evidence/official-wecom/pnpm-workspace.yaml",
-      "sha256": "21b6b46759b7ff2a12417c7d851d222ac7a4d350a005711dc359fc02bd8b274f",
-      "bytes": 173
+      "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+      "bytes": 61
     },
     "pluginPackageJson": {
       "file": "evidence/official-wecom/plugin-package.json",
@@ -104,7 +104,7 @@
     },
     "bootLog": {
       "file": "evidence/official-wecom/boot.log",
-      "sha256": "c3d70f6fcebe2c15a7052714daeb58424b0749c3c34d0332aee4a45d0ab4e059",
+      "sha256": "be222981b58c775db696b6ad3881aa88259ecb48c6d7468e93aa4f811d661bcf",
       "bytes": 219
     }
   },
@@ -112,10 +112,10 @@
     "profileInit": {
       "exitCode": 0,
       "timedOut": false,
-      "durationMs": 205,
+      "durationMs": 175,
       "error": null
     }
   },
-  "finishedAt": "2026-12-14T15:32:10.181Z",
-  "evidenceDigest": "87b24de45d12aca8d0a31a5b167e9b80d5795535a0a09fec28080be85084e564"
+  "finishedAt": "2026-12-15T10:19:58.194Z",
+  "evidenceDigest": "3f56986284f846779c437712029fdec1dbe775a2c06592aa158041bd589ce2a4"
 }

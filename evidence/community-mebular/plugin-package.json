@@ -1,0 +1,63 @@
+{
+  "name": "@mebular/dsh-plugin",
+  "version": "0.3.9",
+  "description": "Mebular memory, task graph, and shared Console for DeepSeek Harness. | Mebular 为 DeepSeek Harness 提供记忆、任务图与共享 Console。",
+  "license": "MIT",
+  "author": {
+    "name": "Sobert Li (Windsander)",
+    "email": "Windsander@users.noreply.github.com",
+    "url": "https://github.com/Windsander"
+  },
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*": "./locale/*"
+  },
+  "files": [
+    "index.js",
+    "memory-runtime.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale",
+    "README.md",
+    "LICENSE",
+    "icon.svg",
+    "screenshots.json",
+    "assets"
+  ],
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "mebular",
+    "mcp",
+    "agent-memory",
+    "console"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Windsander/Mebular.git",
+    "directory": "packages/dsh-plugin"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": []
+    }
+  },
+  "engines": {
+    "node": ">=22.19",
+    "dsh": ">=0.2.1-rc.2 <0.3.0"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-mcp-client": ">=0.2.1-rc.2 <0.2.2-0 || >=0.2.2-rc.1 <0.3.0-0"
+  }
+}

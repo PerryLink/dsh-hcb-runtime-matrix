@@ -1,0 +1,117 @@
+{
+  "id": "official-office-frame-forwarding-bundle",
+  "role": "core",
+  "class": "official-experimental-bundle",
+  "spec": "@deepseek-ai/dsh-office-frame-forwarding-bundle@0.3.0-rc.2",
+  "name": "@deepseek-ai/dsh-office-frame-forwarding-bundle",
+  "requestedVersion": "0.3.0-rc.2",
+  "selection": "Official DSH 0.3.0-rc.2 official experimental feature bundle (Experimental native read-only Office preview; disabled by default, renders only in Desktop). Shipped in the 0.3.0-rc.2 bundle set; npm dist-tag latest is stale (0.2.3-alpha.3), so pinned to @0.3.0-rc.2. Weekly downloads snapshot: 51340.",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-office-frame-forwarding-bundle",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-15T10:23:24.671Z",
+  "resolved": {
+    "name": "@deepseek-ai/dsh-office-frame-forwarding-bundle",
+    "version": "0.3.0-rc.2",
+    "description": "Experimental native read-only Office preview; disabled by default, renders only in Desktop",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {},
+    "dshPeers": {},
+    "dependencySpec": "0.3.0-rc.2",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "@deepseek-ai/dsh-office-frame-forwarding-bundle"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 993,
+    "command": "/tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add @deepseek-ai/dsh-office-frame-forwarding-bundle@0.3.0-rc.2",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 134,
+    "layerPresent": true,
+    "layerLine": 1421,
+    "layerHeader": "# == @deepseek-ai/dsh-office-frame-forwarding-bundle",
+    "pluginRowMatches": 0,
+    "bundleDeclared": true,
+    "sha256": "cc5f9035046519f343b890783fd82c07933dd454154da04574ce1263a613eaca",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 1484,
+    "durationMs": 3107,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:46183/?token=[REDACTED]",
+    "sha256": "9d53aa40231f78886c7845d028a2b6f873ad9cc48d1d13aeb3c65bbcc17be8c4",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [
+    "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/official-office-frame-forwarding-bundle/install.log",
+      "sha256": "06c789fc67392cb3bef3caa565aaa04ff2f2a9768a99d53fb06b088650de8c73",
+      "bytes": 744
+    },
+    "profilePackageJson": {
+      "file": "evidence/official-office-frame-forwarding-bundle/profile-package.json",
+      "sha256": "a9f68de54e06ada8357373c9afe2904af3b2bc2d33f854d8012b1da540b79312",
+      "bytes": 337
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/official-office-frame-forwarding-bundle/pnpm-workspace.yaml",
+      "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+      "bytes": 61
+    },
+    "pluginPackageJson": {
+      "file": "evidence/official-office-frame-forwarding-bundle/plugin-package.json",
+      "sha256": "4a4a8f89b2fd5f4eb2cd809da78ea7b3126a908c31e29ba7fc7d08c0b25f854b",
+      "bytes": 1371
+    },
+    "dumpConfig": {
+      "file": "evidence/official-office-frame-forwarding-bundle/dump-config.yml",
+      "sha256": "cc5f9035046519f343b890783fd82c07933dd454154da04574ce1263a613eaca",
+      "bytes": 51159
+    },
+    "bootLog": {
+      "file": "evidence/official-office-frame-forwarding-bundle/boot.log",
+      "sha256": "9d53aa40231f78886c7845d028a2b6f873ad9cc48d1d13aeb3c65bbcc17be8c4",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 127,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-15T10:23:29.085Z",
+  "evidenceDigest": "bc1a87f36cb7e1b148401844a4479b59d3ff5d43776389e9e725a98b5b3d68cd"
+}

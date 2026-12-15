@@ -1,0 +1,16 @@
+{
+  "name": "dsh-profile-hcb",
+  "private": true,
+  "dependencies": {
+    "@deepseek-ai/dsh-experimental-session-search": "0.3.0-rc.2"
+  },
+  "dsh": {
+    "profile": {
+      "bundles": [
+        "@deepseek-ai/dsh-base",
+        "@deepseek-ai/dsh-web-app",
+        "@deepseek-ai/dsh-experimental-session-search"
+      ]
+    }
+  }
+}

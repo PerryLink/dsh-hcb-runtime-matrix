@@ -1,0 +1,117 @@
+{
+  "id": "official-experimental-forge-bundle",
+  "role": "core",
+  "class": "official-experimental-bundle",
+  "spec": "@deepseek-ai/dsh-experimental-forge-bundle@0.3.0-rc.2",
+  "name": "@deepseek-ai/dsh-experimental-forge-bundle",
+  "requestedVersion": "0.3.0-rc.2",
+  "selection": "Official DSH 0.3.0-rc.2 official experimental feature bundle (Experimental change request panel and worktree option for Sessions in Git repositories). Shipped in the 0.3.0-rc.2 bundle set; npm dist-tag latest is stale (0.2.2-alpha.2), so pinned to @0.3.0-rc.2. Weekly downloads snapshot: 287574.",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-experimental-forge-bundle",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-15T10:22:27.876Z",
+  "resolved": {
+    "name": "@deepseek-ai/dsh-experimental-forge-bundle",
+    "version": "0.3.0-rc.2",
+    "description": "Experimental change request panel and worktree option for Sessions in Git repositories",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {},
+    "dshPeers": {},
+    "dependencySpec": "0.3.0-rc.2",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "@deepseek-ai/dsh-experimental-forge-bundle"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 2326,
+    "command": "/tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add @deepseek-ai/dsh-experimental-forge-bundle@0.3.0-rc.2",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 248,
+    "layerPresent": true,
+    "layerLine": 1420,
+    "layerHeader": "# == @deepseek-ai/dsh-experimental-forge-bundle",
+    "pluginRowMatches": 0,
+    "bundleDeclared": true,
+    "sha256": "1bbf91fdc28d92fc2690d96fb50a02c10ca46a4ba569c3e48378ddeeedb9f644",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 2148,
+    "durationMs": 3897,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:45899/?token=[REDACTED]",
+    "sha256": "0d0f5264c16e83e693df5c932966bda5afcbc5e313dea156183fcf732bb0f30b",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [
+    "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/official-experimental-forge-bundle/install.log",
+      "sha256": "54559b8f179f39fcb4091c830c4120c696c4e826f61bd572617e2271271fd662",
+      "bytes": 766
+    },
+    "profilePackageJson": {
+      "file": "evidence/official-experimental-forge-bundle/profile-package.json",
+      "sha256": "fac99cb0216e88ac5df27bd7723d7dfe2053b7baa0d9b27a1aef9832507caeff",
+      "bytes": 327
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/official-experimental-forge-bundle/pnpm-workspace.yaml",
+      "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+      "bytes": 61
+    },
+    "pluginPackageJson": {
+      "file": "evidence/official-experimental-forge-bundle/plugin-package.json",
+      "sha256": "4e5b19a7c0734136f191962715275808f53d5701acb040beaef4def2b4aa3d81",
+      "bytes": 1658
+    },
+    "dumpConfig": {
+      "file": "evidence/official-experimental-forge-bundle/dump-config.yml",
+      "sha256": "1bbf91fdc28d92fc2690d96fb50a02c10ca46a4ba569c3e48378ddeeedb9f644",
+      "bytes": 51445
+    },
+    "bootLog": {
+      "file": "evidence/official-experimental-forge-bundle/boot.log",
+      "sha256": "0d0f5264c16e83e693df5c932966bda5afcbc5e313dea156183fcf732bb0f30b",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 163,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-15T10:22:34.566Z",
+  "evidenceDigest": "f9934207fc8e44608df08c27ecb71e70fbccc65483544db9546a6e7c8c83c336"
+}

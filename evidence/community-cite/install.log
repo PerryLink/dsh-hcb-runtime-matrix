@@ -1,0 +1,17 @@
+$ /tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-cite@0.15.0
+exit=0 timedOut=false durationMs=1452
+--- stdout ---
+Progress: resolved 0, reused 1, downloaded 0, added 0
+Packages are hard linked from the content-addressable store to the virtual store.
+  Content-addressable store is at: /home/yy/.local/share/pnpm/store/v11
+  Virtual store is at:             node_modules/.pnpm
+Packages: +15
++++++++++++++++
+Progress: resolved 15, reused 7, downloaded 8, added 15, done
+
+dependencies:
++ dsh-cite 0.15.0
+
+Done in 938ms using pnpm v12.21.0
+
+--- stderr ---

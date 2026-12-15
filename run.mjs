@@ -125,6 +125,18 @@ function extractWarnings(text) {
   return [...new Set(picked)].slice(0, 8);
 }
 
+/** Collect every package listed after pnpm's `Ignored build scripts:` (may wrap lines). */
+function extractIgnoredBuilds(text) {
+  const clean = String(text ?? '').replace(/\x1b\[[0-9;]*m/g, '');
+  const match = clean.match(/Ignored build scripts:\s*([\s\S]*?)(?:\n\s*\n|\n\s*help:|\n\s*Run "pnpm approve-builds"|$)/);
+  if (!match) return [];
+  return [...new Set(match[1]
+    .replace(/\r?\n\s*/g, ' ')
+    .split(/,\s*/)
+    .map((value) => value.trim().replace(/[.\s]+$/, ''))
+    .filter(Boolean))];
+}
+
 function derivedRowStatus(install, dump, boot, noBoot) {
   if (install !== 'ok') return 'fail';
   if (dump !== 'ok') return 'partial';
@@ -164,6 +176,8 @@ Options:
   --dump-timeout-ms <ms>       default 60000
   --boot-timeout-ms <ms>       default 60000
   --boot-settle-ms <ms>        default 1500
+  --checkpoint                 write matrix.json after each completed row so a
+                               timeout/interrupt keeps finished rows
   --strict                     exit 1 if any non-control row is not "pass"
   --json                       print machine-readable summary to stdout
   --help                       show this help
@@ -191,6 +205,7 @@ function parseArgs(argv) {
     dumpTimeoutMs: 60000,
     bootTimeoutMs: 60000,
     bootSettleMs: 1500,
+    checkpoint: false,
   };
   const value = (i, flag) => {
     if (i + 1 >= argv.length) throw new Error(`missing value for ${flag}`);
@@ -225,6 +240,9 @@ function parseArgs(argv) {
         break;
       case '--strict':
         opts.strict = true;
+        break;
+      case '--checkpoint':
+        opts.checkpoint = true;
         break;
       case '--plugins':
         opts.plugins = path.resolve(value(i, arg));
@@ -794,10 +812,7 @@ async function runRow(plugin, ctx) {
   const installErrors = summarizeError(installCombined);
   const installWarnings = extractWarnings(installCombined);
   const attemptedVersionMatch = installCombined.match(new RegExp(`Plugin\\s+${escapeRegExp(plugin.name)}@([^\\s]+)\\s+is incompatible`));
-  const ignoredBuildsMatch = installCombined.match(/Ignored build scripts:\s*([^\n]+)/);
-  const blockedBuildScripts = ignoredBuildsMatch
-    ? ignoredBuildsMatch[1].split(/,\s*/).map((value) => value.trim().replace(/[.\s]+$/, '')).filter(Boolean)
-    : [];
+  const blockedBuildScripts = extractIgnoredBuilds(installCombined);
   warnings.push(...installWarnings.map((line) => `install: ${line}`));
   row.install = {
     status: install.exitCode === 0 && !install.timedOut && !install.spawnError ? 'ok' : (install.timedOut ? 'timeout' : 'failed'),
@@ -1006,6 +1021,7 @@ function buildDryRunPlan(opts, plugins, meta) {
     runtime: runtimePlan(opts),
     template: opts.template,
     bootEnabled: !opts.noBoot,
+    checkpoint: opts.checkpoint,
     modelCalls: false,
     isolation: 'one fresh DSH_HOME per row under a mkdtemp work root; system ~/.dsh is not written',
     timeouts: {
@@ -1221,6 +1237,46 @@ async function main(argv = process.argv.slice(2)) {
 
   const rows = [];
   let fatalError = null;
+  const matrixPath = path.join(outDir, 'matrix.json');
+  const buildMatrix = (currentRows, inProgress) => ({
+    schema: 'hcb-runtime-matrix/0.3.0-mvp/1',
+    task: 'HCB 0.3.0-rc.2 runtime-tested MVP slice',
+    generatedAt: new Date().toISOString(),
+    runDurationMs: Date.now() - runStarted,
+    ...(inProgress ? { inProgress: true } : {}),
+    environment,
+    method: {
+      isolation: 'fresh DSH_HOME per row; fresh web-template profile per row; empty temp cwd per row',
+      steps: [
+        'profile-init: dsh --profile hcb --from-default-profile web --dump-config',
+        'install: dsh plugin --profile hcb add <spec> [--allow-build=...]',
+        'dump: dsh --profile hcb --dump-config (assert # == <package> layer present)',
+        'boot: dsh --profile hcb --no-open --port 0; wait for "dsh web: http://..." after the Loader tree mounts, settle, then SIGTERM',
+      ],
+      bootAssertion: 'web startup line observed and process still alive after settle window; startup line is documented as printed after the complete Loader tree mounts',
+      modelCalls: 'none; model API key environment variables are removed from child processes; no task or provider request is issued',
+      buildScripts: 'pnpm blocks dependency build scripts by default. Plugins that need it declare allowBuilds in plugins.json and the exact pnpm --allow-build flags are recorded per row. Controls without allowBuilds document the default refusal.',
+      redaction: 'web startup token, Bearer tokens and common API-key shapes are redacted before evidence is written',
+      limitation: 'A passing boot proves install + layer composition + Loader-tree mount on the tested Linux host; it does not exercise plugin features, credentials, connectors against real SaaS services, or model-backed behavior.',
+    },
+    runtime: {
+      ...environment.runtime,
+      workDir: opts.keepWork || opts.workDir ? workDir : '<auto mkdtemp; cleaned after run>',
+      workDirCleaned: !(opts.keepWork || opts.workDir),
+    },
+    selection: {
+      file: path.relative(outDir, opts.plugins) || path.basename(opts.plugins),
+      notes: loaded.meta.notes || null,
+      observedAt: loaded.meta.observedAt || null,
+    },
+    summary: summarizeMatrix(currentRows),
+    rows: currentRows,
+    ...(fatalError ? { fatalError: fatalError.message } : {}),
+  });
+  const checkpoint = () => {
+    if (!opts.checkpoint) return;
+    fs.writeFileSync(matrixPath, `${JSON.stringify(buildMatrix(rows, true), null, 2)}\n`);
+  };
   for (let i = 0; i < plugins.length; i++) {
     const plugin = plugins[i];
     process.stderr.write(`[${i + 1}/${plugins.length}] ${plugin.id} (${plugin.spec}) ...\n`);
@@ -1245,46 +1301,11 @@ async function main(argv = process.argv.slice(2)) {
         evidence: {},
       });
     }
+    checkpoint();
   }
 
-  const summary = summarizeMatrix(rows);
-  const matrix = {
-    schema: 'hcb-runtime-matrix/0.3.0-mvp/1',
-    task: 'HCB 0.3.0-rc.2 runtime-tested MVP slice',
-    generatedAt: new Date().toISOString(),
-    runDurationMs: Date.now() - runStarted,
-    environment,
-    method: {
-      isolation: 'fresh DSH_HOME per row; fresh web-template profile per row; empty temp cwd per row',
-      steps: [
-        'profile-init: dsh --profile hcb --from-default-profile web --dump-config',
-        'install: dsh plugin --profile hcb add <spec> [--allow-build=...]',
-        'dump: dsh --profile hcb --dump-config (assert # == <package> layer present)',
-        'boot: dsh --profile hcb --no-open --port 0; wait for "dsh web: http://..." after the Loader tree mounts, settle, then SIGTERM',
-      ],
-      bootAssertion: 'web startup line observed and process still alive after settle window; startup line is documented as printed after the complete Loader tree mounts',
-      modelCalls: 'none; model API key environment variables are removed from child processes; no task or provider request is issued',
-      buildScripts: 'pnpm blocks dependency build scripts by default. Plugins that need it declare allowBuilds in plugins.json and the exact pnpm --allow-build flags are recorded per row. Controls without allowBuilds document the default refusal.',
-      redaction: 'web startup token, Bearer tokens and common API-key shapes are redacted before evidence is written',
-      limitation: 'A passing boot proves install + layer composition + Loader-tree mount on the tested Linux host; it does not exercise plugin features, credentials, connectors against real SaaS services, or model-backed behavior.',
-    },
-    runtime: {
-      ...environment.runtime,
-      workDir: opts.keepWork || opts.workDir ? workDir : '<auto mkdtemp; cleaned after run>',
-      workDirCleaned: !(opts.keepWork || opts.workDir),
-    },
-    environment,
-    selection: {
-      file: path.relative(outDir, opts.plugins) || path.basename(opts.plugins),
-      notes: loaded.meta.notes || null,
-      observedAt: loaded.meta.observedAt || null,
-    },
-    summary,
-    rows,
-    ...(fatalError ? { fatalError: fatalError.message } : {}),
-  };
-
-  fs.writeFileSync(path.join(outDir, 'matrix.json'), `${JSON.stringify(matrix, null, 2)}\n`);
+  const matrix = buildMatrix(rows, false);
+  fs.writeFileSync(matrixPath, `${JSON.stringify(matrix, null, 2)}\n`);
 
   if (!opts.keepWork && !opts.workDir) safeRemoveTempWork(workDir);
   else process.stderr.write(`[run] kept work dir: ${workDir}\n`);
@@ -1292,7 +1313,7 @@ async function main(argv = process.argv.slice(2)) {
   if (opts.json) process.stdout.write(`${JSON.stringify(matrix, null, 2)}\n`);
   else {
     printSummary(matrix);
-    process.stdout.write(`\nmatrix written to ${path.join(outDir, 'matrix.json')}\n`);
+    process.stdout.write(`\nmatrix written to ${matrixPath}\n`);
     process.stdout.write(`evidence written under ${evidenceRoot}\n`);
   }
 
@@ -1321,6 +1342,7 @@ export {
   derivedRowStatus,
   detectLayer,
   evidenceDigest,
+  extractIgnoredBuilds,
   filterPlugins,
   loadPlugins,
   normalizePlugins,

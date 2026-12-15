@@ -1,0 +1,120 @@
+{
+  "id": "perrylink-plugin-guide",
+  "role": "core",
+  "class": "perrylink-hcb-roster",
+  "spec": "dsh-plugin-guide@0.5.12",
+  "name": "dsh-plugin-guide",
+  "requestedVersion": "0.5.12",
+  "selection": "HCB/PerryLink roster evaluated on 0.3.0-rc.2 (A practical guide to DSH plugin quality: ENTRY checks, FLOW checks, and BOOST guidance. Community guide; not official, not a certification, not a r...). Pinned to observed latest 0.5.12 (published 2026-11-23); weekly downloads snapshot 1257.",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/dsh-plugin-guide",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-15T10:25:53.408Z",
+  "resolved": {
+    "name": "dsh-plugin-guide",
+    "version": "0.5.12",
+    "description": "A practical guide to DSH plugin quality: ENTRY checks, FLOW checks, and BOOST guidance. Community guide; not official, not a certification, not a ranking.",
+    "license": "Apache-2.0",
+    "bundleDeclared": true,
+    "engines": {
+      "node": ">=24.9.0",
+      "dsh": ">=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+    },
+    "dshPeers": {
+      "@deepseek-ai/dsh": ">=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+    },
+    "dependencySpec": "0.5.12",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "dsh-plugin-guide"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 1381,
+    "command": "/tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-plugin-guide@0.5.12",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 144,
+    "layerPresent": true,
+    "layerLine": 1420,
+    "layerHeader": "# == dsh-plugin-guide",
+    "pluginRowMatches": 1,
+    "bundleDeclared": true,
+    "sha256": "9e9c2f2870ca3e2075ca4384caa5fa8eb070d00c750adf42ad2ba569d2bdf848",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 1648,
+    "durationMs": 3295,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:45311/?token=[REDACTED]",
+    "sha256": "f530dee0d714eb57b05acbcf5014af19aefaa3d933e226763860225dbef8bfd7",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/perrylink-plugin-guide/install.log",
+      "sha256": "673f828be2616aa1f70d43ec8f4e4a47da9efe643d82cf143f1cff9a0c6d911b",
+      "bytes": 582
+    },
+    "profilePackageJson": {
+      "file": "evidence/perrylink-plugin-guide/profile-package.json",
+      "sha256": "d5a37120692e42cafbe271095726b26c35fa2a8589eeb74fb3dd7bfe80835661",
+      "bytes": 271
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/perrylink-plugin-guide/pnpm-workspace.yaml",
+      "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+      "bytes": 61
+    },
+    "pluginPackageJson": {
+      "file": "evidence/perrylink-plugin-guide/plugin-package.json",
+      "sha256": "7ae3faa9f2599f45e74c1e559f2ef9412be20f92182f137245a6d89cd2ec6839",
+      "bytes": 3130
+    },
+    "dumpConfig": {
+      "file": "evidence/perrylink-plugin-guide/dump-config.yml",
+      "sha256": "9e9c2f2870ca3e2075ca4384caa5fa8eb070d00c750adf42ad2ba569d2bdf848",
+      "bytes": 50992
+    },
+    "bootLog": {
+      "file": "evidence/perrylink-plugin-guide/boot.log",
+      "sha256": "f530dee0d714eb57b05acbcf5014af19aefaa3d933e226763860225dbef8bfd7",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 151,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-15T10:25:58.415Z",
+  "evidenceDigest": "5bbcafa3dd4a8dd20faf2c04a804b076980653e09797a25d5d925586ed773d88"
+}

@@ -1,0 +1,132 @@
+{
+  "id": "perrylink-session-sync",
+  "role": "core",
+  "class": "perrylink-hcb-roster",
+  "spec": "dsh-session-sync@0.3.18",
+  "name": "dsh-session-sync",
+  "requestedVersion": "0.3.18",
+  "selection": "HCB/PerryLink roster evaluated on 0.3.0-rc.2 (Cross-device sync for DeepSeek Harness sessions: a dedicated git mirror of the session store, append-only three-way merge with keep-both + fork con...). Pinned to observed latest 0.3.18 (published 2026-12-15); weekly downloads snapshot 1427.",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/dsh-session-sync",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-15T10:26:13.171Z",
+  "resolved": {
+    "name": "dsh-session-sync",
+    "version": "0.3.18",
+    "description": "Cross-device sync for DeepSeek Harness sessions: a dedicated git mirror of the session store, append-only three-way merge with keep-both + fork conflict resolution, /sync command, sync_pull/sync_push/sync_status tools, and configurable auto push/pull",
+    "license": "Apache-2.0",
+    "bundleDeclared": true,
+    "engines": {
+      "node": "^22.19.0 || >=24.9.0",
+      "dsh": ">=0.2.0-0 <0.4.0-0 || >=0.2.3-0 <0.3.0-0"
+    },
+    "dshPeers": {
+      "@deepseek-ai/dsh-commands": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.4.0-0 || >=0.2.1-0 <0.4.0-0 || >=0.2.2-0 <0.4.0-0 || >=0.2.3-0 <0.4.0-0 || >=0.3.0-0 <0.4.0-0",
+      "@deepseek-ai/dsh-llm": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.4.0-0 || >=0.2.1-0 <0.4.0-0 || >=0.2.2-0 <0.4.0-0 || >=0.2.3-0 <0.4.0-0 || >=0.3.0-0 <0.4.0-0",
+      "@deepseek-ai/dsh-session": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.4.0-0 || >=0.2.1-0 <0.4.0-0 || >=0.2.2-0 <0.4.0-0 || >=0.2.3-0 <0.4.0-0 || >=0.3.0-0 <0.4.0-0",
+      "@deepseek-ai/dsh-session-data": ">=0.2.3-0 <0.3.0-0 || >=0.3.0-0 <0.4.0-0",
+      "@deepseek-ai/dsh-session-store": ">=0.2.3-0 <0.3.0-0 || >=0.3.0-0 <0.4.0-0",
+      "@deepseek-ai/dsh-session-projection": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.4.0-0 || >=0.2.1-0 <0.4.0-0 || >=0.2.2-0 <0.4.0-0 || >=0.2.3-0 <0.4.0-0 || >=0.3.0-0 <0.4.0-0",
+      "@deepseek-ai/dsh-storage": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.4.0-0 || >=0.2.1-0 <0.4.0-0 || >=0.2.2-0 <0.4.0-0 || >=0.2.3-0 <0.4.0-0 || >=0.3.0-0 <0.4.0-0",
+      "@deepseek-ai/dsh-storage-domain": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.4.0-0 || >=0.2.1-0 <0.4.0-0 || >=0.2.2-0 <0.4.0-0 || >=0.2.3-0 <0.4.0-0 || >=0.3.0-0 <0.4.0-0",
+      "@deepseek-ai/dsh-storage-json": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.4.0-0 || >=0.2.1-0 <0.4.0-0 || >=0.2.2-0 <0.4.0-0 || >=0.2.3-0 <0.4.0-0 || >=0.3.0-0 <0.4.0-0",
+      "@deepseek-ai/dsh-subprocess": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.4.0-0 || >=0.2.1-0 <0.4.0-0 || >=0.2.2-0 <0.4.0-0 || >=0.2.3-0 <0.4.0-0 || >=0.3.0-0 <0.4.0-0",
+      "@deepseek-ai/dsh-tools": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.4.0-0 || >=0.2.1-0 <0.4.0-0 || >=0.2.2-0 <0.4.0-0 || >=0.2.3-0 <0.4.0-0 || >=0.3.0-0 <0.4.0-0"
+    },
+    "dependencySpec": "0.3.18",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "dsh-session-sync"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 1414,
+    "command": "/tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-session-sync@0.3.18",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 137,
+    "layerPresent": true,
+    "layerLine": 1420,
+    "layerHeader": "# == dsh-session-sync",
+    "pluginRowMatches": 1,
+    "bundleDeclared": true,
+    "sha256": "48fb3b2ef66657ffd74fcecc109c93fe449f7a1975e801f22117488af8511b2e",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 1596,
+    "durationMs": 3286,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:45057/?token=[REDACTED]",
+    "sha256": "ed363cc8f152417219c13350d4e79dd2a8815296dd88e4c9191cc80a9392fc7f",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [
+    "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/perrylink-session-sync/install.log",
+      "sha256": "ecdbbff9afa926ded7dfead271f3d152d8961724a40485f59eef79d11f183061",
+      "bytes": 830
+    },
+    "profilePackageJson": {
+      "file": "evidence/perrylink-session-sync/profile-package.json",
+      "sha256": "8488f14d9da110131e7416cd9f8771008b973a1c59d67401b70f51551d11ce96",
+      "bytes": 271
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/perrylink-session-sync/pnpm-workspace.yaml",
+      "sha256": "7dee79c3736f5de97b5b6e2e57f3b3e6ca4262bbaa813097545cc312b93a3f3d",
+      "bytes": 115
+    },
+    "pluginPackageJson": {
+      "file": "evidence/perrylink-session-sync/plugin-package.json",
+      "sha256": "650bbff6f3d6d465b77106a3ad2c61aaa279da99fd88bfb69d75b96d52f9cbae",
+      "bytes": 8052
+    },
+    "dumpConfig": {
+      "file": "evidence/perrylink-session-sync/dump-config.yml",
+      "sha256": "48fb3b2ef66657ffd74fcecc109c93fe449f7a1975e801f22117488af8511b2e",
+      "bytes": 51629
+    },
+    "bootLog": {
+      "file": "evidence/perrylink-session-sync/boot.log",
+      "sha256": "ed363cc8f152417219c13350d4e79dd2a8815296dd88e4c9191cc80a9392fc7f",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 148,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-15T10:26:18.190Z",
+  "evidenceDigest": "071635cb628238c8d81e8b8b5d664a49022a12031b53b3ba9c76bb7a79147ccf"
+}

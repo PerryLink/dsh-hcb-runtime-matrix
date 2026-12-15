@@ -1,0 +1,19 @@
+$ /tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-plugin-wallpaper-engine@1.5.4
+exit=0 timedOut=false durationMs=2240
+--- stdout ---
+Downloading dsh-plugin-wallpaper-engine@1.5.4: 0.00 B/5.75 MB
+Downloading dsh-plugin-wallpaper-engine-pet-link@1.5.4: 0.00 B/20.96 MB
+Packages are hard linked from the content-addressable store to the virtual store.
+  Content-addressable store is at: /home/yy/.local/share/pnpm/store/v11
+  Virtual store is at:             node_modules/.pnpm
+Packages: +14
+++++++++++++++
+Progress: resolved 14, reused 0, downloaded 15, added 14, done
+[WARN] Issues with peer dependencies found. Run "pnpm peers check" to list them.
+
+dependencies:
++ dsh-plugin-wallpaper-engine 1.5.4
+
+Done in 1.7s using pnpm v12.21.0
+
+--- stderr ---

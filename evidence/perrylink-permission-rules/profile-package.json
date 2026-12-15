@@ -1,0 +1,16 @@
+{
+  "name": "dsh-profile-hcb",
+  "private": true,
+  "dependencies": {
+    "dsh-permission-rules": "0.8.17"
+  },
+  "dsh": {
+    "profile": {
+      "bundles": [
+        "@deepseek-ai/dsh-base",
+        "@deepseek-ai/dsh-web-app",
+        "dsh-permission-rules"
+      ]
+    }
+  }
+}

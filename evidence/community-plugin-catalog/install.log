@@ -1,0 +1,21 @@
+$ /tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-plugin-catalog@2026.1215.35449
+exit=0 timedOut=false durationMs=2758
+--- stdout ---
+Added 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):
+  dsh-plugin-catalog@2026.1215.35449
+Downloading dsh-plugin-catalog@2026.1215.35449: 0.00 B/7.59 MB
+Downloading dsh-plugin-catalog@2026.1215.35449: 5.79 MB/7.59 MB
+Packages are hard linked from the content-addressable store to the virtual store.
+  Content-addressable store is at: /home/yy/.local/share/pnpm/store/v11
+  Virtual store is at:             node_modules/.pnpm
+Packages: +1
++
+Progress: resolved 1, reused 0, downloaded 1, added 1, done
+
+dependencies:
++ dsh-plugin-catalog 2026.1215.35449
+
+Done in 2.2s using pnpm v12.21.0
+
+--- stderr ---
+dsh: warning: dsh-plugin-catalog declares no dsh.bundle — installed as a plain dependency, not a profile layer

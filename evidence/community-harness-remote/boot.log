@@ -1,0 +1,18 @@
+$ /tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh --profile hcb --no-open --port 0
+status=ok phase=settled startupMs=1614 exit=0 signal=
+--- stdout ---
+dsh web: http://127.0.0.1:45281/?token=[REDACTED]
+[ds-harness-remote] host identity ready {"deviceId":"01a2793c…97b8","fingerprint":"4943 C897 F597","server":"https://dsh.r2049.cn"}
+[ds-harness-remote] client remote-mode identity ready {"deviceId":"01a2793c…1cdb","fingerprint":"7183 9935 13E1"}
+[ds-harness-remote] host runtime stopped
+
+--- stderr ---
+[ds-harness-remote] Codex App Server communication failed {"code":"CODEX_BINARY_UNAVAILABLE"}
+[ds-harness-remote] Codex Remote domain unavailable {"code":"CODEX_BINARY_UNAVAILABLE"}
+[ds-harness-remote] Pi ACP communication failed {"code":"PI_BINARY_UNAVAILABLE"}
+[ds-harness-remote] Claude ACP communication failed {"code":"CLAUDE_BINARY_UNAVAILABLE"}
+[ds-harness-remote] Antigravity binary error {"message":"spawn /home/yy/.local/bin/agy ENOENT"}
+[ds-harness-remote] Antigravity binary error {"message":"spawn agy ENOENT"}
+[ds-harness-remote] ACP Remote domain unavailable {"code":"ANTIGRAVITY_BINARY_UNAVAILABLE"}
+[ds-harness-remote] server control connection failed {"code":"ACCOUNT_AUTH_REQUIRED","retryable":false,"phase":"credential_lookup","reason":"credentials_missing"}
+[ds-harness-remote] Host authorization failed. Authorize this Host again from a Remote client or in Remote settings.

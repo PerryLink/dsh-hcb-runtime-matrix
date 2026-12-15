@@ -1,0 +1,123 @@
+{
+  "id": "official-subagent-claude-code",
+  "role": "core",
+  "class": "official-on-demand",
+  "spec": "@deepseek-ai/dsh-subagent-claude-code@0.3.0-rc.2",
+  "name": "@deepseek-ai/dsh-subagent-claude-code",
+  "requestedVersion": "0.3.0-rc.2",
+  "selection": "Official DSH 0.3.0-rc.2 official on-demand provider bundle (One-shot Claude Code subagent provider over the official Agent SDK). Shipped in the 0.3.0-rc.2 bundle set; npm dist-tag latest is stale (0.0.1-rc.1), so pinned to @0.3.0-rc.2. Weekly downloads snapshot: 21666.",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-subagent-claude-code",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-15T10:21:38.458Z",
+  "resolved": {
+    "name": "@deepseek-ai/dsh-subagent-claude-code",
+    "version": "0.3.0-rc.2",
+    "description": "One-shot Claude Code subagent provider over the official Agent SDK",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {},
+    "dshPeers": {
+      "@deepseek-ai/dsh-llm": "0.3.0-rc.2",
+      "@deepseek-ai/dsh-session": "0.3.0-rc.2",
+      "@deepseek-ai/dsh-subagent": "0.3.0-rc.2",
+      "@deepseek-ai/dsh-subprocess": "0.3.0-rc.2",
+      "@deepseek-ai/dsh-timeout": "0.3.0-rc.2"
+    },
+    "dependencySpec": "0.3.0-rc.2",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "@deepseek-ai/dsh-subagent-claude-code"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 2280,
+    "command": "/tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add @deepseek-ai/dsh-subagent-claude-code@0.3.0-rc.2",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 184,
+    "layerPresent": true,
+    "layerLine": 1420,
+    "layerHeader": "# == @deepseek-ai/dsh-subagent-claude-code",
+    "pluginRowMatches": 1,
+    "bundleDeclared": true,
+    "sha256": "32dc6eda96b249d12851915b9e6b63b45b85bfff1dbf2c073fbd2e4304b616e9",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 1763,
+    "durationMs": 3469,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:46615/?token=[REDACTED]",
+    "sha256": "b12dfdb8ee4e766099edf5cafb138d9bb1ba753e3165a1bf9f0f45bf3b41073a",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [
+    "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/official-subagent-claude-code/install.log",
+      "sha256": "2930842c9092e523b8091170b7d2c0378d0cee0cfa788bc30e6bfe47f6d498b9",
+      "bytes": 798
+    },
+    "profilePackageJson": {
+      "file": "evidence/official-subagent-claude-code/profile-package.json",
+      "sha256": "aba9fc8a547f2b43454bcb36de1202d416614825909bd4be06ea4947c3a30bd0",
+      "bytes": 317
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/official-subagent-claude-code/pnpm-workspace.yaml",
+      "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+      "bytes": 61
+    },
+    "pluginPackageJson": {
+      "file": "evidence/official-subagent-claude-code/plugin-package.json",
+      "sha256": "a89ebc9770b8c1995af259fc143b5e63383b2cb57c939256383335100345ca3b",
+      "bytes": 2640
+    },
+    "dumpConfig": {
+      "file": "evidence/official-subagent-claude-code/dump-config.yml",
+      "sha256": "32dc6eda96b249d12851915b9e6b63b45b85bfff1dbf2c073fbd2e4304b616e9",
+      "bytes": 51215
+    },
+    "bootLog": {
+      "file": "evidence/official-subagent-claude-code/boot.log",
+      "sha256": "b12dfdb8ee4e766099edf5cafb138d9bb1ba753e3165a1bf9f0f45bf3b41073a",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 157,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-15T10:21:44.578Z",
+  "evidenceDigest": "8f77d4e01213f0f5d4ab2354681682476299da025e33d9c3a991d42b8d8d6c79"
+}

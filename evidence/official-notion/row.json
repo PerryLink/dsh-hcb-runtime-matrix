@@ -11,7 +11,7 @@
   "buildPolicy": {
     "allowBuilds": []
   },
-  "startedAt": "2026-12-14T15:31:44.633Z",
+  "startedAt": "2026-12-15T10:19:34.691Z",
   "resolved": {
     "name": "@deepseek-ai/dsh-notion",
     "version": "0.3.0-rc.2",
@@ -33,8 +33,8 @@
     "exitCode": 0,
     "signal": null,
     "timedOut": false,
-    "durationMs": 505,
-    "command": "/tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh plugin --profile hcb add @deepseek-ai/dsh-notion@0.3.0-rc.2",
+    "durationMs": 660,
+    "command": "/tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add @deepseek-ai/dsh-notion@0.3.0-rc.2",
     "allowBuilds": [],
     "attemptedVersion": null,
     "blockedBuildScripts": [],
@@ -45,7 +45,7 @@
     "exitCode": 0,
     "signal": null,
     "timedOut": false,
-    "durationMs": 196,
+    "durationMs": 197,
     "layerPresent": true,
     "layerLine": 1420,
     "layerHeader": "# == @deepseek-ai/dsh-notion",
@@ -57,13 +57,13 @@
   "boot": {
     "status": "ok",
     "phase": "settled",
-    "startupMs": 2285,
-    "durationMs": 3934,
+    "startupMs": 2286,
+    "durationMs": 3952,
     "exitCode": 0,
     "exitSignal": null,
     "forcedKill": false,
-    "startupUrl": "http://127.0.0.1:45287/?token=[REDACTED]",
-    "sha256": "4accdcbf8c67811175abb798d93a43472ebecf9963ba7522b16db9dadcd98e4d",
+    "startupUrl": "http://127.0.0.1:45343/?token=[REDACTED]",
+    "sha256": "006e9dcbf19deaa25a419deb2f194a3d69e30d1e14c3911237eded8483ea2914",
     "diagnostics": null,
     "error": null
   },
@@ -75,8 +75,8 @@
   "evidence": {
     "installLog": {
       "file": "evidence/official-notion/install.log",
-      "sha256": "6b151768d323839c27ce37c4a323e742407359e41dd2d4ae43646ba704e19aa2",
-      "bytes": 863
+      "sha256": "a7d546238edb8d15120b14e5282c2603e3d91d1daa04b104d72c16f3dedac6ca",
+      "bytes": 686
     },
     "profilePackageJson": {
       "file": "evidence/official-notion/profile-package.json",
@@ -85,8 +85,8 @@
     },
     "profilePnpmWorkspace": {
       "file": "evidence/official-notion/pnpm-workspace.yaml",
-      "sha256": "9b2f2956cc777ee359d5bd9e823d117b939f8e6c0f79df122d2389d993a9c40f",
-      "bytes": 128
+      "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+      "bytes": 61
     },
     "pluginPackageJson": {
       "file": "evidence/official-notion/plugin-package.json",
@@ -100,7 +100,7 @@
     },
     "bootLog": {
       "file": "evidence/official-notion/boot.log",
-      "sha256": "4accdcbf8c67811175abb798d93a43472ebecf9963ba7522b16db9dadcd98e4d",
+      "sha256": "006e9dcbf19deaa25a419deb2f194a3d69e30d1e14c3911237eded8483ea2914",
       "bytes": 219
     }
   },
@@ -108,10 +108,10 @@
     "profileInit": {
       "exitCode": 0,
       "timedOut": false,
-      "durationMs": 218,
+      "durationMs": 199,
       "error": null
     }
   },
-  "finishedAt": "2026-12-14T15:31:49.583Z",
-  "evidenceDigest": "e98cdc45ba24bc677332bd04fbbdcd359344e8c21f1be49a8c026d1dba1851d5"
+  "finishedAt": "2026-12-15T10:19:39.742Z",
+  "evidenceDigest": "14fbf1ce8a75b8e0d362c287d4ae6e8375d5c5b73168d617fe986d8baec199fb"
 }

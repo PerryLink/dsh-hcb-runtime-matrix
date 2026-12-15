@@ -1,0 +1,121 @@
+{
+  "id": "community-deep-view",
+  "role": "core",
+  "class": "community-high-download",
+  "spec": "deep-view@0.1.2",
+  "name": "deep-view",
+  "requestedVersion": "0.1.2",
+  "selection": "Top-26 community bundle by weekly downloads (19814 weekly, npm search API keywords:dsh-plugin, observed 2026-12-15): Deep View: interactive views (charts, tables, inputs, answers) in any DeepSeek Harness chat. Pinned to observed latest 0.1.2 (published 2026-11-05).",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/deep-view",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-15T10:25:43.041Z",
+  "resolved": {
+    "name": "deep-view",
+    "version": "0.1.2",
+    "description": "Deep View: interactive views (charts, tables, inputs, answers) in any DeepSeek Harness chat",
+    "license": "Apache-2.0",
+    "bundleDeclared": true,
+    "engines": {},
+    "dshPeers": {
+      "@deepseek-ai/dsh-llm": "*",
+      "@deepseek-ai/dsh-tools": "*",
+      "@deepseek-ai/dsh-web": "*"
+    },
+    "dependencySpec": "0.1.2",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "deep-view"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 949,
+    "command": "/tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add deep-view@0.1.2",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 134,
+    "layerPresent": true,
+    "layerLine": 1420,
+    "layerHeader": "# == deep-view",
+    "pluginRowMatches": 1,
+    "bundleDeclared": true,
+    "sha256": "4e281d7840ed06a92a293f61f09f9baeaa03c68be3d3351914d706e1e99950e4",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 1533,
+    "durationMs": 3191,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:45447/?token=[REDACTED]",
+    "sha256": "b0741f36d3742640e7b32ca1f7075c1f56f7495cbb285ba723bb913f5df15bf4",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [
+    "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/community-deep-view/install.log",
+      "sha256": "227114e1a99b9a3f221d5ac9ed179754e1e9502bcbd014d74889583ce7e385a6",
+      "bytes": 646
+    },
+    "profilePackageJson": {
+      "file": "evidence/community-deep-view/profile-package.json",
+      "sha256": "320236b5fb99b5b7fef87a635f699baa714ad8ae2e7144fb747ca010ae60013b",
+      "bytes": 256
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/community-deep-view/pnpm-workspace.yaml",
+      "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+      "bytes": 61
+    },
+    "pluginPackageJson": {
+      "file": "evidence/community-deep-view/plugin-package.json",
+      "sha256": "b92009cd707600704570389005c9a528d0bf227410b96764a8fd9276008c9215",
+      "bytes": 1578
+    },
+    "dumpConfig": {
+      "file": "evidence/community-deep-view/dump-config.yml",
+      "sha256": "4e281d7840ed06a92a293f61f09f9baeaa03c68be3d3351914d706e1e99950e4",
+      "bytes": 50971
+    },
+    "bootLog": {
+      "file": "evidence/community-deep-view/boot.log",
+      "sha256": "b0741f36d3742640e7b32ca1f7075c1f56f7495cbb285ba723bb913f5df15bf4",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 159,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-15T10:25:47.503Z",
+  "evidenceDigest": "0cff140a910be03520fd8f51eb24c775196226d64813d837c46a02e5c3963027"
+}

@@ -1,0 +1,115 @@
+{
+  "id": "community-whale-widget",
+  "role": "core",
+  "class": "community-high-download",
+  "spec": "dsh-whale-widget@0.4.3",
+  "name": "dsh-whale-widget",
+  "requestedVersion": "0.4.3",
+  "selection": "Top-23 community bundle by weekly downloads (21311 weekly, npm search API keywords:dsh-plugin, observed 2026-12-15): DSH Web 界面右下角的 DeepSeek 余额小鲸鱼挂件:余额/今日已用/峰谷定价、自定义泡泡点击序列(文本/余额/今日/峰谷/图片/随机语句与并列加权选择)、逐行样式与字体、悬浮快捷编辑、音效与每轮消耗、自定义角色/动图/音效、吸附与翻转自定义. Pinned to observed latest 0.4.3 (published 2026-12-15).",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/dsh-whale-widget",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-15T10:25:26.552Z",
+  "resolved": {
+    "name": "dsh-whale-widget",
+    "version": "0.4.3",
+    "description": "DSH Web 界面右下角的 DeepSeek 余额小鲸鱼挂件:余额/今日已用/峰谷定价、自定义泡泡点击序列(文本/余额/今日/峰谷/图片/随机语句与并列加权选择)、逐行样式与字体、悬浮快捷编辑、音效与每轮消耗、自定义角色/动图/音效、吸附与翻转自定义",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {},
+    "dshPeers": {},
+    "dependencySpec": "0.4.3",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "dsh-whale-widget"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 1284,
+    "command": "/tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-whale-widget@0.4.3",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 180,
+    "layerPresent": true,
+    "layerLine": 1420,
+    "layerHeader": "# == dsh-whale-widget",
+    "pluginRowMatches": 1,
+    "bundleDeclared": true,
+    "sha256": "c8b5eeab8b2a549ca7f11ba2cde2d32512af7044ebc3e8920700c6cd726eb299",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 1981,
+    "durationMs": 3655,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:46355/?token=[REDACTED]",
+    "sha256": "90f24bbd552d1de78de44b5ea20d2273d78d54112c300d7db8433553dc93c0c3",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/community-whale-widget/install.log",
+      "sha256": "b460ca1c2eb6794ae8d7bda58fdba891363766aab4fe79b2d28364575c41e5e2",
+      "bytes": 742
+    },
+    "profilePackageJson": {
+      "file": "evidence/community-whale-widget/profile-package.json",
+      "sha256": "08c321111f5ee34253764429349316eab0a29e26f251e4ea541fc12a823bdb0c",
+      "bytes": 270
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/community-whale-widget/pnpm-workspace.yaml",
+      "sha256": "37ef6be0e97134605c91e98d9da94ac06e1fe9a797c3b5fec1bebd3c4a504ffc",
+      "bytes": 114
+    },
+    "pluginPackageJson": {
+      "file": "evidence/community-whale-widget/plugin-package.json",
+      "sha256": "83ce392bb84d89153020c288452d987e2b19266c89dd8deaa4c8fada0abd9720",
+      "bytes": 1081
+    },
+    "dumpConfig": {
+      "file": "evidence/community-whale-widget/dump-config.yml",
+      "sha256": "c8b5eeab8b2a549ca7f11ba2cde2d32512af7044ebc3e8920700c6cd726eb299",
+      "bytes": 50992
+    },
+    "bootLog": {
+      "file": "evidence/community-whale-widget/boot.log",
+      "sha256": "90f24bbd552d1de78de44b5ea20d2273d78d54112c300d7db8433553dc93c0c3",
+      "bytes": 557
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 153,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-15T10:25:32.446Z",
+  "evidenceDigest": "a760e74bb12acf2fb65c567013645b4b3c524c7731b8e99c5f2a9548fdcb77f7"
+}

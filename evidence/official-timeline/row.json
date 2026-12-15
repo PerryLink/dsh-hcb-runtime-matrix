@@ -11,7 +11,7 @@
   "buildPolicy": {
     "allowBuilds": []
   },
-  "startedAt": "2026-12-14T15:31:59.913Z",
+  "startedAt": "2026-12-15T10:19:49.186Z",
   "resolved": {
     "name": "@deepseek-ai/dsh-timeline",
     "version": "0.3.0-rc.2",
@@ -38,8 +38,8 @@
     "exitCode": 0,
     "signal": null,
     "timedOut": false,
-    "durationMs": 615,
-    "command": "/tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh plugin --profile hcb add @deepseek-ai/dsh-timeline@0.3.0-rc.2",
+    "durationMs": 530,
+    "command": "/tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add @deepseek-ai/dsh-timeline@0.3.0-rc.2",
     "allowBuilds": [],
     "attemptedVersion": null,
     "blockedBuildScripts": [],
@@ -50,7 +50,7 @@
     "exitCode": 0,
     "signal": null,
     "timedOut": false,
-    "durationMs": 252,
+    "durationMs": 147,
     "layerPresent": true,
     "layerLine": 1420,
     "layerHeader": "# == @deepseek-ai/dsh-timeline",
@@ -62,13 +62,13 @@
   "boot": {
     "status": "ok",
     "phase": "settled",
-    "startupMs": 2460,
-    "durationMs": 4135,
+    "startupMs": 1926,
+    "durationMs": 3644,
     "exitCode": 0,
     "exitSignal": null,
     "forcedKill": false,
-    "startupUrl": "http://127.0.0.1:45161/?token=[REDACTED]",
-    "sha256": "607cf5369f10e08df21201d6353e87845de83af1bb9d4dd7b992cdd82072f974",
+    "startupUrl": "http://127.0.0.1:44777/?token=[REDACTED]",
+    "sha256": "4ce24781e26962e322c3bd4492908fb5418fecd21bc3971eb24a5263e652db8f",
     "diagnostics": null,
     "error": null
   },
@@ -80,8 +80,8 @@
   "evidence": {
     "installLog": {
       "file": "evidence/official-timeline/install.log",
-      "sha256": "cbed56c27968d03333454e1119de5a60f1185b7816f90555a421538d0d157d00",
-      "bytes": 1120
+      "sha256": "bdc0601a1b53fa06d7393528c6afa8c0edad9e8bd11af71dfed45a22302074fa",
+      "bytes": 701
     },
     "profilePackageJson": {
       "file": "evidence/official-timeline/profile-package.json",
@@ -90,8 +90,8 @@
     },
     "profilePnpmWorkspace": {
       "file": "evidence/official-timeline/pnpm-workspace.yaml",
-      "sha256": "9bff81354949d01c54b79034a5c13668ce8b53bd785689c5466acd4e2d54e56c",
-      "bytes": 392
+      "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+      "bytes": 61
     },
     "pluginPackageJson": {
       "file": "evidence/official-timeline/plugin-package.json",
@@ -105,7 +105,7 @@
     },
     "bootLog": {
       "file": "evidence/official-timeline/boot.log",
-      "sha256": "607cf5369f10e08df21201d6353e87845de83af1bb9d4dd7b992cdd82072f974",
+      "sha256": "4ce24781e26962e322c3bd4492908fb5418fecd21bc3971eb24a5263e652db8f",
       "bytes": 219
     }
   },
@@ -113,10 +113,10 @@
     "profileInit": {
       "exitCode": 0,
       "timedOut": false,
-      "durationMs": 201,
+      "durationMs": 146,
       "error": null
     }
   },
-  "finishedAt": "2026-12-14T15:32:05.193Z",
-  "evidenceDigest": "4b6c3eccc36df21f1af8e739bc56058ec1e0895482a058a83767172b354cd75a"
+  "finishedAt": "2026-12-15T10:19:53.680Z",
+  "evidenceDigest": "2fd6438c72fe754ce03e2a16cff8a5d1791bb9214d87b5ab13cf6108329664a0"
 }

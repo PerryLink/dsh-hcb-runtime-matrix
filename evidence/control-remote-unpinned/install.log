@@ -1,5 +1,5 @@
-$ /tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-remote
-exit=1 timedOut=false durationMs=518
+$ /tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-remote
+exit=1 timedOut=false durationMs=1287
 --- stdout ---
 Progress: resolved 0, reused 1, downloaded 0, added 0
 Packages are hard linked from the content-addressable store to the virtual store.
@@ -7,19 +7,19 @@ Packages are hard linked from the content-addressable store to the virtual store
   Virtual store is at:             node_modules/.pnpm
 Packages: +7
 +++++++
-Progress: resolved 7, reused 7, downloaded 0, added 7, done
+Progress: resolved 7, reused 6, downloaded 1, added 7, done
 [WARN] Issues with peer dependencies found. Run "pnpm peers check" to list them.
 
 dependencies:
-+ dsh-remote 1.6.8
++ dsh-remote 1.6.9
 
-Done in 57ms using pnpm v12.21.0
+Done in 680ms using pnpm v12.21.0
 
 --- stderr ---
 
-dsh: installation rejected: Plugin dsh-remote@1.6.8 is incompatible with dsh 0.3.0-rc.2: requirements {"engines.dsh":">=0.1.0-rc.6 <0.2.3-0 || >=0.1.5-0 <0.1.6 || >=0.1.7-0 <0.1.8 || >=0.2.0-0 <0.2.1 || >=0.2.1-0 <0.2.2 || >=0.2.2-0 <0.2.3-0 || 0.2.3-alpha.4"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk explicitly, grant the exact-version exemption for dsh-remote@1.6.8 on dsh 0.3.0-rc.2 with `dsh plugin allow-version` or the plugin manager, then retry the installation or restart dsh. Exact-version exemption: not active.
-Plugin dsh-remote@1.6.8 is incompatible with dsh 0.3.0-rc.2: requirements {"engines.dsh":">=0.1.0-rc.6 <0.2.3-0 || >=0.1.5-0 <0.1.6 || >=0.1.7-0 <0.1.8 || >=0.2.0-0 <0.2.1 || >=0.2.1-0 <0.2.2 || >=0.2.2-0 <0.2.3-0 || 0.2.3-alpha.4"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk explicitly, grant the exact-version exemption for dsh-remote@1.6.8 on dsh 0.3.0-rc.2 with `dsh plugin allow-version` or the plugin manager, then retry the installation or restart dsh. Exact-version exemption: not active.
+dsh: installation rejected: Plugin dsh-remote@1.6.9 is incompatible with dsh 0.3.0-rc.2: requirements {"engines.dsh":">=0.1.0-rc.6 <0.2.3-0 || >=0.1.5-0 <0.1.6 || >=0.1.7-0 <0.1.8 || >=0.2.0-0 <0.2.1 || >=0.2.1-0 <0.2.2 || >=0.2.2-0 <0.2.3-0 || 0.2.3-alpha.4 || 0.3.0-rc.1"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk explicitly, grant the exact-version exemption for dsh-remote@1.6.9 on dsh 0.3.0-rc.2 with `dsh plugin allow-version` or the plugin manager, then retry the installation or restart dsh. Exact-version exemption: not active.
+Plugin dsh-remote@1.6.9 is incompatible with dsh 0.3.0-rc.2: requirements {"engines.dsh":">=0.1.0-rc.6 <0.2.3-0 || >=0.1.5-0 <0.1.6 || >=0.1.7-0 <0.1.8 || >=0.2.0-0 <0.2.1 || >=0.2.1-0 <0.2.2 || >=0.2.2-0 <0.2.3-0 || 0.2.3-alpha.4 || 0.3.0-rc.1"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk explicitly, grant the exact-version exemption for dsh-remote@1.6.9 on dsh 0.3.0-rc.2 with `dsh plugin allow-version` or the plugin manager, then retry the installation or restart dsh. Exact-version exemption: not active.
 dsh: restored package.json, pnpm-lock.yaml, and node_modules.
-dsh: to accept the risk, run: dsh plugin --profile hcb allow-version dsh-remote@1.6.8 --dsh-version 0.3.0-rc.2 --accept-risk
-dsh: to accept the risk, run: dsh plugin --profile hcb allow-version dsh-remote@1.6.8 --dsh-version 0.3.0-rc.2 --accept-risk
-dsh: plugin command failed; diagnostics: /tmp/hcb030-6NYYxZ/rows/control-remote-unpinned/dsh-home/profiles/hcb/.plugin-manager/logs/operation-rMhSPb/pnpm.log
+dsh: to accept the risk, run: dsh plugin --profile hcb allow-version dsh-remote@1.6.9 --dsh-version 0.3.0-rc.2 --accept-risk
+dsh: to accept the risk, run: dsh plugin --profile hcb allow-version dsh-remote@1.6.9 --dsh-version 0.3.0-rc.2 --accept-risk
+dsh: plugin command failed; diagnostics: /tmp/hcb030-GAL39q/rows/control-remote-unpinned/dsh-home/profiles/hcb/.plugin-manager/logs/operation-U402JU/pnpm.log

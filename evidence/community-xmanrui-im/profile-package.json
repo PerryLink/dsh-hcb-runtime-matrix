@@ -1,0 +1,16 @@
+{
+  "name": "dsh-profile-hcb",
+  "private": true,
+  "dependencies": {
+    "@xmanrui/dsh-im": "5.14.1"
+  },
+  "dsh": {
+    "profile": {
+      "bundles": [
+        "@deepseek-ai/dsh-base",
+        "@deepseek-ai/dsh-web-app",
+        "@xmanrui/dsh-im"
+      ]
+    }
+  }
+}

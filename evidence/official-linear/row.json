@@ -1,0 +1,117 @@
+{
+  "id": "official-linear",
+  "role": "core",
+  "class": "official-connector",
+  "spec": "@deepseek-ai/dsh-linear@0.3.0-rc.2",
+  "name": "@deepseek-ai/dsh-linear",
+  "requestedVersion": "0.3.0-rc.2",
+  "selection": "Official DSH 0.3.0-rc.2 official connector (Linear plugin: Linear's hosted MCP server, authorized through the shared MCP manager). Shipped in the 0.3.0-rc.2 bundle set; npm dist-tag latest is stale (0.2.3-alpha.1), so pinned to @0.3.0-rc.2. Weekly downloads snapshot: 850. Install uses --registry=https://registry.npmjs.org because the configured npmmirror registry did not have 0.3.0-rc.2 at run time.",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-linear",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-15T10:21:33.302Z",
+  "resolved": {
+    "name": "@deepseek-ai/dsh-linear",
+    "version": "0.3.0-rc.2",
+    "description": "Linear plugin: Linear's hosted MCP server, authorized through the shared MCP manager",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {},
+    "dshPeers": {},
+    "dependencySpec": "0.3.0-rc.2",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "@deepseek-ai/dsh-linear"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 1480,
+    "command": "/tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add @deepseek-ai/dsh-linear@0.3.0-rc.2 --registry=https://registry.npmjs.org",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 150,
+    "layerPresent": true,
+    "layerLine": 1420,
+    "layerHeader": "# == @deepseek-ai/dsh-linear",
+    "pluginRowMatches": 1,
+    "bundleDeclared": true,
+    "sha256": "0db7016e2bfc0c0938d9c8ca10c727d06b7837d46527409c9893e47099519704",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 1663,
+    "durationMs": 3334,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:46115/?token=[REDACTED]",
+    "sha256": "47b384b282481a2308c1798d94453cf689e193e3c3d561c09868bb658179f8c1",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [
+    "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/official-linear/install.log",
+      "sha256": "d5d7f82383ba8c2d3912437541bf34adcf0ba4951676f7d07879dc49570eb8d6",
+      "bytes": 725
+    },
+    "profilePackageJson": {
+      "file": "evidence/official-linear/profile-package.json",
+      "sha256": "1dab75a5eb9f81b3e837df02b84e5e1f6091ac820218e6bd5ea7ed965f99ffe0",
+      "bytes": 289
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/official-linear/pnpm-workspace.yaml",
+      "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+      "bytes": 61
+    },
+    "pluginPackageJson": {
+      "file": "evidence/official-linear/plugin-package.json",
+      "sha256": "1bf634056ff64ec52060d177954365d9432634601b55adb02ec4ae4b55bb1773",
+      "bytes": 1817
+    },
+    "dumpConfig": {
+      "file": "evidence/official-linear/dump-config.yml",
+      "sha256": "0db7016e2bfc0c0938d9c8ca10c727d06b7837d46527409c9893e47099519704",
+      "bytes": 50998
+    },
+    "bootLog": {
+      "file": "evidence/official-linear/boot.log",
+      "sha256": "47b384b282481a2308c1798d94453cf689e193e3c3d561c09868bb658179f8c1",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 145,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-15T10:21:38.445Z",
+  "evidenceDigest": "b8c1c7fd66823bbee38ddab496170d0bdaf2bab418a6f5ce5b0b3a3f75036d81"
+}

@@ -11,7 +11,7 @@
   "buildPolicy": {
     "allowBuilds": []
   },
-  "startedAt": "2026-12-14T15:33:12.644Z",
+  "startedAt": "2026-12-15T10:21:11.845Z",
   "resolved": {
     "name": "dsh-remote",
     "version": null,
@@ -29,12 +29,12 @@
     "exitCode": 1,
     "signal": null,
     "timedOut": false,
-    "durationMs": 518,
-    "command": "/tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-remote",
+    "durationMs": 1287,
+    "command": "/tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-remote",
     "allowBuilds": [],
-    "attemptedVersion": "1.6.8",
+    "attemptedVersion": "1.6.9",
     "blockedBuildScripts": [],
-    "error": "dsh: installation rejected: Plugin dsh-remote@1.6.8 is incompatible with dsh 0.3.0-rc.2: requirements {\"engines.dsh\":\">=0.1.0-rc.6 <0.2.3-0 || >=0.1.5-0 <0.1.6 || >=0.1.7-0 <0.1.8 || >=0.2.0-0 <0.2.1 || >=0.2.1-0 <0.2.2 || >=0.2.2-0 <0.2.3-0 || 0.2.3-alpha.4\"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk explicitly, grant the exact-version exemption for dsh-remote@1.6.8 on dsh 0.3.0-rc.2 with `dsh plugin allow-version` or the plugin manager, then retry the installation or restart dsh. Exact-version exemption: not active.\nPlugin dsh-remote@1.6.8 is incompatible with dsh 0.3.0-rc.2: requirements {\"engines.dsh\":\">=0.1.0-rc.6 <0.2.3-0 || >=0.1.5-0 <0.1.6 || >=0.1.7-0 <0.1.8 || >=0.2.0-0 <0.2.1 || >=0.2.1-0 <0.2.2 || >=0.2.2-0 <0.2.3-0 || 0.2.3-alpha.4\"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk explicitly, grant the exact-version exemption for dsh-remote@1.6.8 on dsh 0.3.0-rc.2 with `dsh plugin allow-version` or the plugin manager, then retry the installation or restart dsh. Exact-version exemption: not active.\ndsh: plugin command failed; diagnostics: /tmp/hcb030-6NYYxZ/rows/control-remote-unpinned/dsh-home/profiles/hcb/.plugin-manager/logs/operation-rMhSPb/pnpm.log"
+    "error": "dsh: installation rejected: Plugin dsh-remote@1.6.9 is incompatible with dsh 0.3.0-rc.2: requirements {\"engines.dsh\":\">=0.1.0-rc.6 <0.2.3-0 || >=0.1.5-0 <0.1.6 || >=0.1.7-0 <0.1.8 || >=0.2.0-0 <0.2.1 || >=0.2.1-0 <0.2.2 || >=0.2.2-0 <0.2.3-0 || 0.2.3-alpha.4 || 0.3.0-rc.1\"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk explicitly, grant the exact-version exemption for dsh-remote@1.6.9 on dsh 0.3.0-rc.2 with `dsh plugin allow-version` or the plugin manager, then retry the installation or restart dsh. Exact-version exemption: not active.\nPlugin dsh-remote@1.6.9 is incompatible with dsh 0.3.0-rc.2: requirements {\"engines.dsh\":\">=0.1.0-rc.6 <0.2.3-0 || >=0.1.5-0 <0.1.6 || >=0.1.7-0 <0.1.8 || >=0.2.0-0 <0.2.1 || >=0.2.1-0 <0.2.2 || >=0.2.2-0 <0.2.3-0 || 0.2.3-alpha.4 || 0.3.0-rc.1\"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk explicitly, grant the exact-version exemption for dsh-remote@1.6.9 on dsh 0.3.0-rc.2 with `dsh plugin allow-version` or the plugin manager, then retry the installation or restart dsh. Exact-version exemption: not active.\ndsh: plugin command failed; diagnostics: /tmp/hcb030-GAL39q/rows/control-remote-unpinned/dsh-home/profiles/hcb/.plugin-manager/logs/operation-U402JU/pnpm.log"
   },
   "dump": {
     "status": "skipped",
@@ -46,7 +46,7 @@
   },
   "status": "fail",
   "errors": [
-    "install: dsh: installation rejected: Plugin dsh-remote@1.6.8 is incompatible with dsh 0.3.0-rc.2: requirements {\"engines.dsh\":\">=0.1.0-rc.6 <0.2.3-0 || >=0.1.5-0 <0.1.6 || >=0.1.7-0 <0.1.8 || >=0.2.0-0 <0.2.1 || >=0.2.1-0 <0.2.2 || >=0.2.2-0 <0.2.3-0 || 0.2.3-alpha.4\"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk explicitly, grant the exact-version exemption for dsh-remote@1.6.8 on dsh 0.3.0-rc.2 with `dsh plugin allow-version` or the plugin manager, then retry the installation or restart dsh. Exact-version exemption: not active.\nPlugin dsh-remote@1.6.8 is incompatible with dsh 0.3.0-rc.2: requirements {\"engines.dsh\":\">=0.1.0-rc.6 <0.2.3-0 || >=0.1.5-0 <0.1.6 || >=0.1.7-0 <0.1.8 || >=0.2.0-0 <0.2.1 || >=0.2.1-0 <0.2.2 || >=0.2.2-0 <0.2.3-0 || 0.2.3-alpha.4\"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk explicitly, grant the exact-version exemption for dsh-remote@1.6.8 on dsh 0.3.0-rc.2 with `dsh plugin allow-version` or the plugin manager, then retry the installation or restart dsh. Exact-version exemption: not active.\ndsh: plugin command failed; diagnostics: /tmp/hcb030-6NYYxZ/rows/control-remote-unpinned/dsh-home/profiles/hcb/.plugin-manager/logs/operation-rMhSPb/pnpm.log"
+    "install: dsh: installation rejected: Plugin dsh-remote@1.6.9 is incompatible with dsh 0.3.0-rc.2: requirements {\"engines.dsh\":\">=0.1.0-rc.6 <0.2.3-0 || >=0.1.5-0 <0.1.6 || >=0.1.7-0 <0.1.8 || >=0.2.0-0 <0.2.1 || >=0.2.1-0 <0.2.2 || >=0.2.2-0 <0.2.3-0 || 0.2.3-alpha.4 || 0.3.0-rc.1\"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk explicitly, grant the exact-version exemption for dsh-remote@1.6.9 on dsh 0.3.0-rc.2 with `dsh plugin allow-version` or the plugin manager, then retry the installation or restart dsh. Exact-version exemption: not active.\nPlugin dsh-remote@1.6.9 is incompatible with dsh 0.3.0-rc.2: requirements {\"engines.dsh\":\">=0.1.0-rc.6 <0.2.3-0 || >=0.1.5-0 <0.1.6 || >=0.1.7-0 <0.1.8 || >=0.2.0-0 <0.2.1 || >=0.2.1-0 <0.2.2 || >=0.2.2-0 <0.2.3-0 || 0.2.3-alpha.4 || 0.3.0-rc.1\"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk explicitly, grant the exact-version exemption for dsh-remote@1.6.9 on dsh 0.3.0-rc.2 with `dsh plugin allow-version` or the plugin manager, then retry the installation or restart dsh. Exact-version exemption: not active.\ndsh: plugin command failed; diagnostics: /tmp/hcb030-GAL39q/rows/control-remote-unpinned/dsh-home/profiles/hcb/.plugin-manager/logs/operation-U402JU/pnpm.log"
   ],
   "warnings": [
     "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
@@ -54,8 +54,8 @@
   "evidence": {
     "installLog": {
       "file": "evidence/control-remote-unpinned/install.log",
-      "sha256": "a8d606e88a78f0f7e5ebf2371068f4028e042a849262ab9a7674a0963955a32f",
-      "bytes": 2342
+      "sha256": "16c46b5a5b994adcb08b53db807f540f34edc28c73d6d63542b4f9e41e94fb07",
+      "bytes": 2372
     },
     "profilePackageJson": {
       "file": "evidence/control-remote-unpinned/profile-package.json",
@@ -72,10 +72,10 @@
     "profileInit": {
       "exitCode": 0,
       "timedOut": false,
-      "durationMs": 146,
+      "durationMs": 147,
       "error": null
     }
   },
-  "finishedAt": "2026-12-14T15:33:13.331Z",
-  "evidenceDigest": "5ebed3894baf8ebf67fff7dec9012f32a737854d974817c98ae94f10b3a497f1"
+  "finishedAt": "2026-12-15T10:21:13.294Z",
+  "evidenceDigest": "426a39f9b5a9eb91586589fea81761e0c817d333b74db750c132d97a12e1559b"
 }

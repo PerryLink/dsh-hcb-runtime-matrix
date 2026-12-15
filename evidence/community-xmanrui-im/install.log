@@ -1,0 +1,20 @@
+$ /tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add @xmanrui/dsh-im@5.14.1
+exit=0 timedOut=false durationMs=1792
+--- stdout ---
+Progress: resolved 0, reused 1, downloaded 0, added 0
+Downloading @xmanrui/dsh-im@5.14.1: 0.00 B/10.95 MB
+Added 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):
+  @xmanrui/dsh-im@5.14.1
+Packages are hard linked from the content-addressable store to the virtual store.
+  Content-addressable store is at: /home/yy/.local/share/pnpm/store/v11
+  Virtual store is at:             node_modules/.pnpm
+Packages: +124
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Progress: resolved 124, reused 102, downloaded 25, added 124, done
+
+dependencies:
++ @xmanrui/dsh-im 5.14.1
+
+Done in 1.2s using pnpm v12.21.0
+
+--- stderr ---

@@ -1,0 +1,118 @@
+{
+  "id": "community-cite",
+  "role": "core",
+  "class": "community-high-download",
+  "spec": "dsh-cite@0.15.0",
+  "name": "dsh-cite",
+  "requestedVersion": "0.15.0",
+  "selection": "Top-22 community bundle by weekly downloads (21456 weekly, npm search API keywords:dsh-plugin, observed 2026-12-15): DeepSeek Harness 学术引文工作台与 6 个 AI 智能体工具：默认「文献引力星图」支持拖拽/指针锚点滚轮缩放、悬停关系提示、500 篇无重叠排布与悬浮 Zettelkasten 索引卡（1 键切排序列表），支持离线 DOI/BibTeX 拖放去重预览、Crossref 核查补全.... Pinned to observed latest 0.15.0 (published 2026-12-13).",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/dsh-cite",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-15T10:25:21.285Z",
+  "resolved": {
+    "name": "dsh-cite",
+    "version": "0.15.0",
+    "description": "DeepSeek Harness 学术引文工作台与 6 个 AI 智能体工具：默认「文献引力星图」支持拖拽/指针锚点滚轮缩放、悬停关系提示、500 篇无重叠排布与悬浮 Zettelkasten 索引卡（1 键切排序列表），支持离线 DOI/BibTeX 拖放去重预览、Crossref 核查补全与双视图 1 键差异采用、全字段原子编辑、5 格式 14 类文献导出与 1 键复制，内置 13 套明亮风格 × 8 套字体。",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {
+      "node": "^22.19.0 || >=24.0.0",
+      "dsh": ">=0.2.2-rc.3"
+    },
+    "dshPeers": {},
+    "dependencySpec": "0.15.0",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "dsh-cite"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 1452,
+    "command": "/tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-cite@0.15.0",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 168,
+    "layerPresent": true,
+    "layerLine": 1420,
+    "layerHeader": "# == dsh-cite",
+    "pluginRowMatches": 1,
+    "bundleDeclared": true,
+    "sha256": "bfa8727aa9913dede862c190d26aedad4b9747e66e2672f3e61801ac48dcbd31",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 1771,
+    "durationMs": 3426,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:46231/?token=[REDACTED]",
+    "sha256": "98e91829f8daa2cbeac531f3994479c176f1b2b7600339a374dfb2f0b581d7f2",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/community-cite/install.log",
+      "sha256": "8dfaefd0f6bfefec966b10d3aed359614948596b950c07ac8773715ccd7ba1b6",
+      "bytes": 583
+    },
+    "profilePackageJson": {
+      "file": "evidence/community-cite/profile-package.json",
+      "sha256": "81abc1d881cf21122c255c408a4fbdb3b3820cb1b6f2c9600b05adb5fd274013",
+      "bytes": 255
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/community-cite/pnpm-workspace.yaml",
+      "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+      "bytes": 61
+    },
+    "pluginPackageJson": {
+      "file": "evidence/community-cite/plugin-package.json",
+      "sha256": "ffda46c2242b7f440ce1153b2151ee98518e4c084d7cf6b3991c8780e5e9aa63",
+      "bytes": 2663
+    },
+    "dumpConfig": {
+      "file": "evidence/community-cite/dump-config.yml",
+      "sha256": "bfa8727aa9913dede862c190d26aedad4b9747e66e2672f3e61801ac48dcbd31",
+      "bytes": 50995
+    },
+    "bootLog": {
+      "file": "evidence/community-cite/boot.log",
+      "sha256": "98e91829f8daa2cbeac531f3994479c176f1b2b7600339a374dfb2f0b581d7f2",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 156,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-15T10:25:26.533Z",
+  "evidenceDigest": "cfc4d8044587e443b871b82e77fee2e53360f92b8695afbc8db83a127bc0c63c"
+}

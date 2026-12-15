@@ -3,5 +3,3 @@ packages:
 
 nodeLinker: hoisted
 autoInstallPeers: false
-minimumReleaseAgeExclude:
-  - '@deepseek-ai/dsh-tencent-docs@0.3.0-rc.2'

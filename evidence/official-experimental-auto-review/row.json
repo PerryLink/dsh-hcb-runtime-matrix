@@ -1,0 +1,125 @@
+{
+  "id": "official-experimental-auto-review",
+  "role": "core",
+  "class": "official-experimental-bundle",
+  "spec": "@deepseek-ai/dsh-experimental-auto-review@0.3.0-rc.2",
+  "name": "@deepseek-ai/dsh-experimental-auto-review",
+  "requestedVersion": "0.3.0-rc.2",
+  "selection": "Official DSH 0.3.0-rc.2 official experimental feature bundle (Per-tool LLM authorization review for the DeepSeek Harness Auto permission preset). Shipped in the 0.3.0-rc.2 bundle set; npm dist-tag latest is stale (0.1.6-alpha.1), so pinned to @0.3.0-rc.2. Weekly downloads snapshot: 628234.",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-experimental-auto-review",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-15T10:22:51.951Z",
+  "resolved": {
+    "name": "@deepseek-ai/dsh-experimental-auto-review",
+    "version": "0.3.0-rc.2",
+    "description": "Per-tool LLM authorization review for the DeepSeek Harness Auto permission preset",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {},
+    "dshPeers": {
+      "@deepseek-ai/dsh-agent": "0.3.0-rc.2",
+      "@deepseek-ai/dsh-agent-instructions": "0.3.0-rc.2",
+      "@deepseek-ai/dsh-llm": "0.3.0-rc.2",
+      "@deepseek-ai/dsh-permission-presets": "0.3.0-rc.2",
+      "@deepseek-ai/dsh-session": "0.3.0-rc.2",
+      "@deepseek-ai/dsh-tools": "0.3.0-rc.2",
+      "@deepseek-ai/dsh-working-directory": "0.3.0-rc.2"
+    },
+    "dependencySpec": "0.3.0-rc.2",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "@deepseek-ai/dsh-experimental-auto-review"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 479,
+    "command": "/tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add @deepseek-ai/dsh-experimental-auto-review@0.3.0-rc.2",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 134,
+    "layerPresent": true,
+    "layerLine": 1420,
+    "layerHeader": "# == @deepseek-ai/dsh-experimental-auto-review",
+    "pluginRowMatches": 1,
+    "bundleDeclared": true,
+    "sha256": "36e66825e82755602503bfb29924f12009e0b3921ff787e503337e41a4a3798e",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 1447,
+    "durationMs": 3090,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:46631/?token=[REDACTED]",
+    "sha256": "0ba86e3d0eb1bcf25d67e20b58077766b3e08fc4d97bcfc25784e86dc30e880b",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [
+    "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/official-experimental-auto-review/install.log",
+      "sha256": "83edb853179dfaddac28e4f83ae75f07f1e4545c67089abcf67806e4698621c6",
+      "bytes": 720
+    },
+    "profilePackageJson": {
+      "file": "evidence/official-experimental-auto-review/profile-package.json",
+      "sha256": "0ac73a309cf8209ef13affd986a01df1013f0d7c1757929e679a53a64aa48d35",
+      "bytes": 325
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/official-experimental-auto-review/pnpm-workspace.yaml",
+      "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+      "bytes": 61
+    },
+    "pluginPackageJson": {
+      "file": "evidence/official-experimental-auto-review/plugin-package.json",
+      "sha256": "95040a74818cac39b97ead97934fd4410bccaded9fddcacdc83edd36eb9e49b7",
+      "bytes": 3466
+    },
+    "dumpConfig": {
+      "file": "evidence/official-experimental-auto-review/dump-config.yml",
+      "sha256": "36e66825e82755602503bfb29924f12009e0b3921ff787e503337e41a4a3798e",
+      "bytes": 51039
+    },
+    "bootLog": {
+      "file": "evidence/official-experimental-auto-review/boot.log",
+      "sha256": "0ba86e3d0eb1bcf25d67e20b58077766b3e08fc4d97bcfc25784e86dc30e880b",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 136,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-15T10:22:55.817Z",
+  "evidenceDigest": "d16027688fa8d1beb36cbe370339916e8b05bde99b85b9dcb65eb516ef3e6a74"
+}

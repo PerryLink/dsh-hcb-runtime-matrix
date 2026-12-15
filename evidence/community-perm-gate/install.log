@@ -1,5 +1,5 @@
-$ /tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-perm-gate@5.10.83
-exit=0 timedOut=false durationMs=509
+$ /tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-perm-gate@5.10.83
+exit=0 timedOut=false durationMs=1740
 --- stdout ---
 Progress: resolved 0, reused 1, downloaded 0, added 0
 Added 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):
@@ -15,6 +15,6 @@ Progress: resolved 7, reused 7, downloaded 0, added 7, done
 dependencies:
 + dsh-perm-gate 5.10.83
 
-Done in 52ms using pnpm v12.21.0
+Done in 60ms using pnpm v12.21.0
 
 --- stderr ---

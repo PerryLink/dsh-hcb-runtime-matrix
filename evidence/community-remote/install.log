@@ -1,5 +1,5 @@
-$ /tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-remote@1.6.10
-exit=0 timedOut=false durationMs=447
+$ /tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-remote@1.6.10
+exit=0 timedOut=false durationMs=650
 --- stdout ---
 Progress: resolved 0, reused 1, downloaded 0, added 0
 Added 1 entry to minimumReleaseAgeExclude in pnpm-workspace.yaml (set minimumReleaseAgeStrict to true to gate these updates with a prompt):
@@ -15,6 +15,6 @@ Progress: resolved 7, reused 7, downloaded 0, added 7, done
 dependencies:
 + dsh-remote 1.6.10
 
-Done in 63ms using pnpm v12.21.0
+Done in 72ms using pnpm v12.21.0
 
 --- stderr ---

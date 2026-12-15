@@ -1,0 +1,124 @@
+{
+  "id": "community-qqbot",
+  "role": "core",
+  "class": "community-vendor-connector",
+  "spec": "@tencent-connect/dsh-qqbot@0.5.6",
+  "name": "@tencent-connect/dsh-qqbot",
+  "requestedVersion": "0.5.6",
+  "selection": "Vendor-maintained connector (在 QQ 私聊和群聊里直接对话 DeepSeek Harness。 Chat with DeepSeek Harness in QQ private and group chats.); ranked by weekly downloads among community candidates. Pinned to observed latest 0.5.6 (published 2026-12-07).",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/@tencent-connect/dsh-qqbot",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-15T10:25:47.519Z",
+  "resolved": {
+    "name": "@tencent-connect/dsh-qqbot",
+    "version": "0.5.6",
+    "description": "在 QQ 私聊和群聊里直接对话 DeepSeek Harness。 Chat with DeepSeek Harness in QQ private and group chats.",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {
+      "node": ">=20.3.0"
+    },
+    "dshPeers": {
+      "@deepseek-ai/dsh-agent": ">=0.2.0-rc.2",
+      "@deepseek-ai/dsh-llm": ">=0.2.0-rc.2",
+      "@deepseek-ai/dsh-session": ">=0.2.0-rc.2",
+      "@deepseek-ai/dsh-user-approval": ">=0.2.0-rc.2"
+    },
+    "dependencySpec": "0.5.6",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "@tencent-connect/dsh-qqbot"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 998,
+    "command": "/tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add @tencent-connect/dsh-qqbot@0.5.6",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 145,
+    "layerPresent": true,
+    "layerLine": 1420,
+    "layerHeader": "# == @tencent-connect/dsh-qqbot",
+    "pluginRowMatches": 1,
+    "bundleDeclared": true,
+    "sha256": "68e1e38af68646a053bb06d65f26c9ba074d321a58fd764a6a437103994c7d14",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 1897,
+    "durationMs": 3600,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:46081/?token=[REDACTED]",
+    "sha256": "b3c2e22e30c4948bdf09abca50ed342b2543b1adc10dec9d811540ee09e3c409",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [
+    "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/community-qqbot/install.log",
+      "sha256": "d32b240c534530d8f1f9b63ae8c6b37205a73c2e8604d43568253c34c85c92af",
+      "bytes": 720
+    },
+    "profilePackageJson": {
+      "file": "evidence/community-qqbot/profile-package.json",
+      "sha256": "ee646b1860fa4ce8926452ce9f50ce6bf5e2445d3cd22c07cd5754411b40d14e",
+      "bytes": 290
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/community-qqbot/pnpm-workspace.yaml",
+      "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+      "bytes": 61
+    },
+    "pluginPackageJson": {
+      "file": "evidence/community-qqbot/plugin-package.json",
+      "sha256": "9ebb3fa4d5a5af92e9b76bbd59b31e4b6d1e9b0be1eae4afb9e40533650f9a4f",
+      "bytes": 4751
+    },
+    "dumpConfig": {
+      "file": "evidence/community-qqbot/dump-config.yml",
+      "sha256": "68e1e38af68646a053bb06d65f26c9ba074d321a58fd764a6a437103994c7d14",
+      "bytes": 51238
+    },
+    "bootLog": {
+      "file": "evidence/community-qqbot/boot.log",
+      "sha256": "b3c2e22e30c4948bdf09abca50ed342b2543b1adc10dec9d811540ee09e3c409",
+      "bytes": 3080
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 141,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-15T10:25:52.463Z",
+  "evidenceDigest": "5a9c1002998eb9e6881d053730266db5cad502ab57ead57c74fe258953b64a99"
+}

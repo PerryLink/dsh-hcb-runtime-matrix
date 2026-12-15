@@ -1,0 +1,122 @@
+{
+  "id": "community-mebular",
+  "role": "core",
+  "class": "community-high-download",
+  "spec": "@mebular/dsh-plugin@0.3.9",
+  "name": "@mebular/dsh-plugin",
+  "requestedVersion": "0.3.9",
+  "selection": "Top-7 community bundle by weekly downloads (45959 weekly, npm search API keywords:dsh-plugin, observed 2026-12-15): Mebular memory, task graph, and shared Console for DeepSeek Harness. | Mebular 为 DeepSeek Harness 提供记忆、任务图与共享 Console。. Pinned to observed latest 0.3.9 (published 2026-12-08).",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/@mebular/dsh-plugin",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-15T10:24:00.065Z",
+  "resolved": {
+    "name": "@mebular/dsh-plugin",
+    "version": "0.3.9",
+    "description": "Mebular memory, task graph, and shared Console for DeepSeek Harness. | Mebular 为 DeepSeek Harness 提供记忆、任务图与共享 Console。",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {
+      "node": ">=22.19",
+      "dsh": ">=0.2.1-rc.2 <0.3.0"
+    },
+    "dshPeers": {
+      "@deepseek-ai/dsh-mcp-client": ">=0.2.1-rc.2 <0.2.2-0 || >=0.2.2-rc.1 <0.3.0-0"
+    },
+    "dependencySpec": "0.3.9",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "@mebular/dsh-plugin"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 1051,
+    "command": "/tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add @mebular/dsh-plugin@0.3.9",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 131,
+    "layerPresent": true,
+    "layerLine": 1420,
+    "layerHeader": "# == @mebular/dsh-plugin",
+    "pluginRowMatches": 1,
+    "bundleDeclared": true,
+    "sha256": "f5f111ff7d3eeb8dc2d4899f9980d2ddfaf19cc9521f4941dedccd8e10883680",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 1774,
+    "durationMs": 3417,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:45913/?token=[REDACTED]",
+    "sha256": "05087bd85058e944f86aa5b64853696f79339a4f0d43a8ef52105c032761ded2",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [
+    "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/community-mebular/install.log",
+      "sha256": "05f0f48bd216729dc29102e668a3f6ce43de4b706e5c4733ebdbb5df8967466b",
+      "bytes": 667
+    },
+    "profilePackageJson": {
+      "file": "evidence/community-mebular/profile-package.json",
+      "sha256": "d6939420f90532aa8c369eafeda2dc75de3ead83fe1e16af722d0b4296dfe74e",
+      "bytes": 276
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/community-mebular/pnpm-workspace.yaml",
+      "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+      "bytes": 61
+    },
+    "pluginPackageJson": {
+      "file": "evidence/community-mebular/plugin-package.json",
+      "sha256": "0a7c5bff945abde6cc141341a8dbd427a5545ccad001dea6fe95af6a5889896f",
+      "bytes": 1424
+    },
+    "dumpConfig": {
+      "file": "evidence/community-mebular/dump-config.yml",
+      "sha256": "f5f111ff7d3eeb8dc2d4899f9980d2ddfaf19cc9521f4941dedccd8e10883680",
+      "bytes": 51059
+    },
+    "bootLog": {
+      "file": "evidence/community-mebular/boot.log",
+      "sha256": "05087bd85058e944f86aa5b64853696f79339a4f0d43a8ef52105c032761ded2",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 137,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-15T10:24:04.825Z",
+  "evidenceDigest": "30314f01f8317bbbfb252adc07e69f29336d64cc6e94e5bbb2946a653aa70869"
+}

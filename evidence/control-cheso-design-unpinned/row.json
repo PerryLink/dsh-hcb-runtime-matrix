@@ -11,71 +11,111 @@
   "buildPolicy": {
     "allowBuilds": []
   },
-  "startedAt": "2026-12-14T15:33:18.282Z",
+  "startedAt": "2026-12-15T10:21:18.137Z",
   "resolved": {
     "name": "dsh-cheso-design",
-    "version": null,
-    "bundleDeclared": null,
-    "dependencySpec": null,
-    "enabled": false,
+    "version": "0.1.9",
+    "description": "Turn your ideas, files, and research into presentations (PPT), images, posters, videos and motion with Cheso",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {
+      "dsh": ">=0.2.1-rc.1"
+    },
+    "dshPeers": {
+      "@deepseek-ai/dsh-tools": ">=0.2.1-rc.1 || >=0.2.2-rc.1 || >=0.3.0-rc.1"
+    },
+    "dependencySpec": "^0.1.9",
+    "enabled": true,
     "profileBundles": [
       "@deepseek-ai/dsh-base",
-      "@deepseek-ai/dsh-web-app"
-    ],
-    "installedManifest": false
+      "@deepseek-ai/dsh-web-app",
+      "dsh-cheso-design"
+    ]
   },
   "install": {
-    "status": "failed",
-    "exitCode": 1,
+    "status": "ok",
+    "exitCode": 0,
     "signal": null,
     "timedOut": false,
-    "durationMs": 465,
-    "command": "/tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-cheso-design",
+    "durationMs": 507,
+    "command": "/tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-cheso-design",
     "allowBuilds": [],
-    "attemptedVersion": "0.1.6",
+    "attemptedVersion": null,
     "blockedBuildScripts": [],
-    "error": "dsh: installation rejected: Plugin dsh-cheso-design@0.1.6 is incompatible with dsh 0.3.0-rc.2: requirements {\"engines.dsh\":\">=0.2.1-rc.1 <0.2.2-0 || >=0.2.2-rc.1 <0.3.0-0\"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk explicitly, grant the exact-version exemption for dsh-cheso-design@0.1.6 on dsh 0.3.0-rc.2 with `dsh plugin allow-version` or the plugin manager, then retry the installation or restart dsh. Exact-version exemption: not active.\nPlugin dsh-cheso-design@0.1.6 is incompatible with dsh 0.3.0-rc.2: requirements {\"engines.dsh\":\">=0.2.1-rc.1 <0.2.2-0 || >=0.2.2-rc.1 <0.3.0-0\"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk explicitly, grant the exact-version exemption for dsh-cheso-design@0.1.6 on dsh 0.3.0-rc.2 with `dsh plugin allow-version` or the plugin manager, then retry the installation or restart dsh. Exact-version exemption: not active.\ndsh: plugin command failed; diagnostics: /tmp/hcb030-6NYYxZ/rows/control-cheso-design-unpinned/dsh-home/profiles/hcb/.plugin-manager/logs/operation-Z4yoqW/pnpm.log"
+    "error": null
   },
   "dump": {
-    "status": "skipped",
-    "reason": "install failed"
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 142,
+    "layerPresent": true,
+    "layerLine": 1420,
+    "layerHeader": "# == dsh-cheso-design",
+    "pluginRowMatches": 1,
+    "bundleDeclared": true,
+    "sha256": "7ffea50cc45c2157dfe97d70209cd69e2cd76c3e2834701bfba0355cced4001c",
+    "error": null
   },
   "boot": {
-    "status": "skipped",
-    "reason": "install failed"
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 1690,
+    "durationMs": 3333,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:45323/?token=[REDACTED]",
+    "sha256": "0294350f315832a9128cbee9f36d32291459552c4b55f9bc88c27b5e5aa66b11",
+    "diagnostics": null,
+    "error": null
   },
-  "status": "fail",
-  "errors": [
-    "install: dsh: installation rejected: Plugin dsh-cheso-design@0.1.6 is incompatible with dsh 0.3.0-rc.2: requirements {\"engines.dsh\":\">=0.2.1-rc.1 <0.2.2-0 || >=0.2.2-rc.1 <0.3.0-0\"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk explicitly, grant the exact-version exemption for dsh-cheso-design@0.1.6 on dsh 0.3.0-rc.2 with `dsh plugin allow-version` or the plugin manager, then retry the installation or restart dsh. Exact-version exemption: not active.\nPlugin dsh-cheso-design@0.1.6 is incompatible with dsh 0.3.0-rc.2: requirements {\"engines.dsh\":\">=0.2.1-rc.1 <0.2.2-0 || >=0.2.2-rc.1 <0.3.0-0\"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk explicitly, grant the exact-version exemption for dsh-cheso-design@0.1.6 on dsh 0.3.0-rc.2 with `dsh plugin allow-version` or the plugin manager, then retry the installation or restart dsh. Exact-version exemption: not active.\ndsh: plugin command failed; diagnostics: /tmp/hcb030-6NYYxZ/rows/control-cheso-design-unpinned/dsh-home/profiles/hcb/.plugin-manager/logs/operation-Z4yoqW/pnpm.log"
-  ],
+  "status": "pass",
+  "errors": [],
   "warnings": [
     "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
   ],
   "evidence": {
     "installLog": {
       "file": "evidence/control-cheso-design-unpinned/install.log",
-      "sha256": "fd88383be510bc5279e954ab85133743526f780796ea45006e6ec8f7526e35a0",
-      "bytes": 2202
+      "sha256": "af5b745d64b54f53ab70fd1e767d26b9ddbca6454782cfa6ef4ed309bd49af87",
+      "bytes": 653
     },
     "profilePackageJson": {
       "file": "evidence/control-cheso-design-unpinned/profile-package.json",
-      "sha256": "f00a1f98dcf587ed50225f0dfe1ff7d3188d0ec96ea0484197ae4800287b8d2c",
-      "bytes": 207
+      "sha256": "9cdc2f2d0a72ed46770248aafb555e6f234ff737827c3932eded72a5a6e31238",
+      "bytes": 271
     },
     "profilePnpmWorkspace": {
       "file": "evidence/control-cheso-design-unpinned/pnpm-workspace.yaml",
       "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
       "bytes": 61
+    },
+    "pluginPackageJson": {
+      "file": "evidence/control-cheso-design-unpinned/plugin-package.json",
+      "sha256": "43d96677c41f688b172087224c2c775a0888d72defd0f3bbfa7ca7821d9ade0d",
+      "bytes": 2137
+    },
+    "dumpConfig": {
+      "file": "evidence/control-cheso-design-unpinned/dump-config.yml",
+      "sha256": "7ffea50cc45c2157dfe97d70209cd69e2cd76c3e2834701bfba0355cced4001c",
+      "bytes": 50981
+    },
+    "bootLog": {
+      "file": "evidence/control-cheso-design-unpinned/boot.log",
+      "sha256": "0294350f315832a9128cbee9f36d32291459552c4b55f9bc88c27b5e5aa66b11",
+      "bytes": 219
     }
   },
   "setup": {
     "profileInit": {
       "exitCode": 0,
       "timedOut": false,
-      "durationMs": 158,
+      "durationMs": 144,
       "error": null
     }
   },
-  "finishedAt": "2026-12-14T15:33:18.929Z",
-  "evidenceDigest": "54adead789abf870cb0194247dd7057a4a790eb9ab79674898fdf3d5bdf57f37"
+  "finishedAt": "2026-12-15T10:21:22.290Z",
+  "evidenceDigest": "adf84a729d7f5831d0b4a4994ba3945e1b76f9a7218890af38e855433620432c"
 }

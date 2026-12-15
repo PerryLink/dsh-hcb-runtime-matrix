@@ -1,0 +1,129 @@
+{
+  "id": "community-agent-compare",
+  "role": "core",
+  "class": "community-high-download",
+  "spec": "dsh-agent-compare@4.0.0",
+  "name": "dsh-agent-compare",
+  "requestedVersion": "4.0.0",
+  "selection": "Top-3 community bundle by weekly downloads (82874 weekly, npm search API keywords:dsh-plugin, observed 2026-12-15): 让同一想法，长出更多实现方案！在 DSH 主对话里比较回答、文件与网页，选风格，盲选或公开对比，再审查采用。Compare 2–6 answers, files or live pages in DeepSeek Harness (DSH) Desktop and Web, then revi.... Pinned to observed latest 4.0.0 (published 2026-12-15).",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/dsh-agent-compare",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-15T10:23:38.435Z",
+  "resolved": {
+    "name": "dsh-agent-compare",
+    "version": "4.0.0",
+    "description": "让同一想法，长出更多实现方案！在 DSH 主对话里比较回答、文件与网页，选风格，盲选或公开对比，再审查采用。Compare 2–6 answers, files or live pages in DeepSeek Harness (DSH) Desktop and Web, then review and adopt.",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {
+      "node": "^22.22.2 || ^24.15.0 || >=26.0.0",
+      "dsh": ">=0.2.1-rc.3 <0.3.0-0 || =0.3.0-rc.1 || =0.3.0-rc.2"
+    },
+    "dshPeers": {
+      "@deepseek-ai/dsh-agent": "^0.2.1-rc.1",
+      "@deepseek-ai/dsh-client-ui-chat": "^0.2.1-rc.1",
+      "@deepseek-ai/dsh-client-ui-conversation": "^0.2.1-rc.1",
+      "@deepseek-ai/dsh-client-ui-slots": "^0.2.1-rc.1",
+      "@deepseek-ai/dsh-host-webserver": "^0.2.1-rc.1",
+      "@deepseek-ai/dsh-llm": "^0.2.1-rc.1",
+      "@deepseek-ai/dsh-tools": "^0.2.1-rc.1",
+      "@deepseek-ai/dsh-sandbox": "^0.2.1-rc.3",
+      "@deepseek-ai/dsh-subprocess": "^0.2.1-rc.3",
+      "@deepseek-ai/dsh-win32-process": "^0.2.1-rc.3"
+    },
+    "dependencySpec": "4.0.0",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "dsh-agent-compare"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 1584,
+    "command": "/tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-agent-compare@4.0.0",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 135,
+    "layerPresent": true,
+    "layerLine": 1420,
+    "layerHeader": "# == dsh-agent-compare",
+    "pluginRowMatches": 1,
+    "bundleDeclared": true,
+    "sha256": "48ce839a31b2a579ee71c4fac76c231dc06ff6f8f5f74ba06325d6ef21a3e0d7",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 1519,
+    "durationMs": 3160,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:44805/?token=[REDACTED]",
+    "sha256": "de418e8b87124c3c7f1bf92fd96b352795d652b006316ca79cab4538a1008370",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/community-agent-compare/install.log",
+      "sha256": "6f371960727d0a5ed30848aa9fcb8ad9b2ad68e3c6b98cffee7b7b45197b8386",
+      "bytes": 694
+    },
+    "profilePackageJson": {
+      "file": "evidence/community-agent-compare/profile-package.json",
+      "sha256": "a78644ea0d5ab36b3320f4eee0d8646c3a7fc0034f3d0d5ff9eb4333cc057259",
+      "bytes": 272
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/community-agent-compare/pnpm-workspace.yaml",
+      "sha256": "1ea9ada91d05fc16d58f060e666108c51a96d3030ce63ee1c13fe9d2b39a8105",
+      "bytes": 115
+    },
+    "pluginPackageJson": {
+      "file": "evidence/community-agent-compare/plugin-package.json",
+      "sha256": "4a4f7a5435244e2f05a792042ece9d1ca5422a13ab72d44f32a611f26b3adf31",
+      "bytes": 5841
+    },
+    "dumpConfig": {
+      "file": "evidence/community-agent-compare/dump-config.yml",
+      "sha256": "48ce839a31b2a579ee71c4fac76c231dc06ff6f8f5f74ba06325d6ef21a3e0d7",
+      "bytes": 50991
+    },
+    "bootLog": {
+      "file": "evidence/community-agent-compare/boot.log",
+      "sha256": "de418e8b87124c3c7f1bf92fd96b352795d652b006316ca79cab4538a1008370",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 142,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-15T10:23:43.478Z",
+  "evidenceDigest": "b7f2c992dd05fcdc6d565c8a19ccb43d68ec1528bdab261840b8eb9dd768d8a3"
+}

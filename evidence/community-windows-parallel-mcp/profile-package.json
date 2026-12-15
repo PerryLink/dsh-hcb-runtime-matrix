@@ -1,0 +1,16 @@
+{
+  "name": "dsh-profile-hcb",
+  "private": true,
+  "dependencies": {
+    "dsh-windows-parallel-mcp": "0.34.0"
+  },
+  "dsh": {
+    "profile": {
+      "bundles": [
+        "@deepseek-ai/dsh-base",
+        "@deepseek-ai/dsh-web-app",
+        "dsh-windows-parallel-mcp"
+      ]
+    }
+  }
+}

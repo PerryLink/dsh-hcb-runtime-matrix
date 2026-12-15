@@ -1,0 +1,18 @@
+$ /tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add @deepseek-ai/dsh-experimental-forge-bundle@0.3.0-rc.2
+exit=0 timedOut=false durationMs=2326
+--- stdout ---
+Progress: resolved 0, reused 1, downloaded 0, added 0
+Packages are hard linked from the content-addressable store to the virtual store.
+  Content-addressable store is at: /home/yy/.local/share/pnpm/store/v11
+  Virtual store is at:             node_modules/.pnpm
+Packages: +41
++++++++++++++++++++++++++++++++++++++++++
+Progress: resolved 41, reused 32, downloaded 9, added 41, done
+[WARN] Issues with peer dependencies found. Run "pnpm peers check" to list them.
+
+dependencies:
++ @deepseek-ai/dsh-experimental-forge-bundle 0.3.0-rc.2
+
+Done in 1.5s using pnpm v12.21.0
+
+--- stderr ---

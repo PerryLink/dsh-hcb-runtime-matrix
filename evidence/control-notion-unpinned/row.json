@@ -11,7 +11,7 @@
   "buildPolicy": {
     "allowBuilds": []
   },
-  "startedAt": "2026-12-14T15:33:14.030Z",
+  "startedAt": "2026-12-15T10:21:14.129Z",
   "resolved": {
     "name": "@deepseek-ai/dsh-notion",
     "version": "0.2.3-alpha.1",
@@ -33,8 +33,8 @@
     "exitCode": 0,
     "signal": null,
     "timedOut": false,
-    "durationMs": 445,
-    "command": "/tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh plugin --profile hcb add @deepseek-ai/dsh-notion",
+    "durationMs": 456,
+    "command": "/tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add @deepseek-ai/dsh-notion",
     "allowBuilds": [],
     "attemptedVersion": null,
     "blockedBuildScripts": [],
@@ -45,7 +45,7 @@
     "exitCode": 0,
     "signal": null,
     "timedOut": false,
-    "durationMs": 147,
+    "durationMs": 153,
     "layerPresent": true,
     "layerLine": 1420,
     "layerHeader": "# == @deepseek-ai/dsh-notion",
@@ -57,13 +57,13 @@
   "boot": {
     "status": "ok",
     "phase": "settled",
-    "startupMs": 1786,
-    "durationMs": 3440,
+    "startupMs": 1529,
+    "durationMs": 3192,
     "exitCode": 0,
     "exitSignal": null,
     "forcedKill": false,
-    "startupUrl": "http://127.0.0.1:44927/?token=[REDACTED]",
-    "sha256": "7a972cb8bc87f2e0c51cd9012b037381d8e08ad6c9d23c49dd7037447a31e458",
+    "startupUrl": "http://127.0.0.1:45953/?token=[REDACTED]",
+    "sha256": "3e3f47ea72783d7baf4508102daa0f6602d4c7bbeb0505a2e445fe60a4e5ff70",
     "diagnostics": null,
     "error": null
   },
@@ -75,7 +75,7 @@
   "evidence": {
     "installLog": {
       "file": "evidence/control-notion-unpinned/install.log",
-      "sha256": "3bb1e2acb0bcefea90000b5f1ef4655e3a722568774e08786743335c24df7b20",
+      "sha256": "ba5a850487558b2b3ed9e16bfe0e0904ef4d366aaf01862e0dc075ea5613a6c2",
       "bytes": 678
     },
     "profilePackageJson": {
@@ -100,7 +100,7 @@
     },
     "bootLog": {
       "file": "evidence/control-notion-unpinned/boot.log",
-      "sha256": "7a972cb8bc87f2e0c51cd9012b037381d8e08ad6c9d23c49dd7037447a31e458",
+      "sha256": "3e3f47ea72783d7baf4508102daa0f6602d4c7bbeb0505a2e445fe60a4e5ff70",
       "bytes": 219
     }
   },
@@ -108,10 +108,10 @@
     "profileInit": {
       "exitCode": 0,
       "timedOut": false,
-      "durationMs": 158,
+      "durationMs": 165,
       "error": null
     }
   },
-  "finishedAt": "2026-12-14T15:33:18.261Z",
-  "evidenceDigest": "7a645a166de2eb7ba348c251b32106f10bb2a0ee3ac8cca6f4f55de0848cba7a"
+  "finishedAt": "2026-12-15T10:21:18.120Z",
+  "evidenceDigest": "178e766d760ebd8cc48fcd7ba16fc0bb5c9ede6fb21ac872d78808d6cec2a9ac"
 }

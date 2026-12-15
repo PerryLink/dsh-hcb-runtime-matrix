@@ -11,7 +11,7 @@
   "buildPolicy": {
     "allowBuilds": []
   },
-  "startedAt": "2026-12-14T15:32:30.908Z",
+  "startedAt": "2026-12-15T10:20:20.517Z",
   "resolved": {
     "name": "dsh-context",
     "version": "0.95.1",
@@ -39,8 +39,8 @@
     "exitCode": 0,
     "signal": null,
     "timedOut": false,
-    "durationMs": 534,
-    "command": "/tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-context@0.95.1",
+    "durationMs": 621,
+    "command": "/tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-context@0.95.1",
     "allowBuilds": [],
     "attemptedVersion": null,
     "blockedBuildScripts": [],
@@ -51,7 +51,7 @@
     "exitCode": 0,
     "signal": null,
     "timedOut": false,
-    "durationMs": 208,
+    "durationMs": 159,
     "layerPresent": true,
     "layerLine": 1420,
     "layerHeader": "# == dsh-context",
@@ -63,13 +63,13 @@
   "boot": {
     "status": "ok",
     "phase": "settled",
-    "startupMs": 2339,
-    "durationMs": 3996,
+    "startupMs": 2006,
+    "durationMs": 3695,
     "exitCode": 0,
     "exitSignal": null,
     "forcedKill": false,
-    "startupUrl": "http://127.0.0.1:46513/?token=[REDACTED]",
-    "sha256": "1a2979ad8f6d667e5d918f9ecded7ead5552001ef2f80c5c9dcc28eb98a3afff",
+    "startupUrl": "http://127.0.0.1:46633/?token=[REDACTED]",
+    "sha256": "6db3ceb15bee76fbd362bf205fa9a75d5147ae26faa6e0d616b3da69f19ea5bd",
     "diagnostics": null,
     "error": null
   },
@@ -81,7 +81,7 @@
   "evidence": {
     "installLog": {
       "file": "evidence/community-context/install.log",
-      "sha256": "0a9dd3dd5b4fde2b3a60000226e9e9fc02408dfdac6dde02f616c5edb731dfdb",
+      "sha256": "559f0b0a4962f0108714cd2aeb879aa66f358dac32be4d3cd54525ea547151e0",
       "bytes": 813
     },
     "profilePackageJson": {
@@ -106,7 +106,7 @@
     },
     "bootLog": {
       "file": "evidence/community-context/boot.log",
-      "sha256": "1a2979ad8f6d667e5d918f9ecded7ead5552001ef2f80c5c9dcc28eb98a3afff",
+      "sha256": "6db3ceb15bee76fbd362bf205fa9a75d5147ae26faa6e0d616b3da69f19ea5bd",
       "bytes": 219
     }
   },
@@ -114,10 +114,10 @@
     "profileInit": {
       "exitCode": 0,
       "timedOut": false,
-      "durationMs": 193,
+      "durationMs": 157,
       "error": null
     }
   },
-  "finishedAt": "2026-12-14T15:32:35.945Z",
-  "evidenceDigest": "ea4a02df0668c00ffd3803960e099d8200f64fafc12157598c10ba5a80d87872"
+  "finishedAt": "2026-12-15T10:20:25.181Z",
+  "evidenceDigest": "d17979f67ff6fe22d6197d8fa1b6adb1476fe30d3bf93e41e7d6c42a66be6bbe"
 }

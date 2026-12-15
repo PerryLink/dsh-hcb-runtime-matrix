@@ -1,0 +1,124 @@
+{
+  "id": "community-wallpaper-engine",
+  "role": "core",
+  "class": "community-high-download",
+  "spec": "dsh-plugin-wallpaper-engine@1.5.4",
+  "name": "dsh-plugin-wallpaper-engine",
+  "requestedVersion": "1.5.4",
+  "selection": "Top-24 community bundle by weekly downloads (20914 weekly, npm search API keywords:dsh-plugin, observed 2026-12-15): Wallpaper Engine backgrounds for the DSH web GUI: render your local Wallpaper Engine wallpapers behind the chat — Scene and Web in real time throug.... Pinned to observed latest 1.5.4 (published 2026-12-13).",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/dsh-plugin-wallpaper-engine",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-15T10:25:32.470Z",
+  "resolved": {
+    "name": "dsh-plugin-wallpaper-engine",
+    "version": "1.5.4",
+    "description": "Wallpaper Engine backgrounds for the DSH web GUI: render your local Wallpaper Engine wallpapers behind the chat — Scene and Web in real time through the bundled WebWallGL engine, Video played directly — with iOS-style liquid glass, adjustable blur/scrim/border/opacity, custom typography and caret, and a liquid-glass makeover of the whole settings window. Prerequisite: DeepSeek Harness 0.2/0.3 kernel (including 0.2.0-rc.1+ and 0.3.0-rc.1+) and Node.js >=22.12.0. No version restriction on dsh-better-sidebar.",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {
+      "node": ">=22.12.0",
+      "dsh": "^0.2.0-rc.1 || ^0.3.0-rc.1"
+    },
+    "dshPeers": {
+      "@deepseek-ai/dsh-client-runtime": ">=0.1.5-rc.1",
+      "@deepseek-ai/dsh-client-ui-slots": ">=0.1.5-rc.1",
+      "@deepseek-ai/dsh-host-webserver": ">=0.1.5-rc.1"
+    },
+    "dependencySpec": "1.5.4",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "dsh-plugin-wallpaper-engine"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 2240,
+    "command": "/tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-plugin-wallpaper-engine@1.5.4",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 154,
+    "layerPresent": true,
+    "layerLine": 1420,
+    "layerHeader": "# == dsh-plugin-wallpaper-engine",
+    "pluginRowMatches": 1,
+    "bundleDeclared": true,
+    "sha256": "0b529e98a4f9b8070bb029cd05cf216a7768c48fe1927eba308a9587315f029b",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 1850,
+    "durationMs": 3505,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:46269/?token=[REDACTED]",
+    "sha256": "15c783f2698edca1f58e45f4076db907417bf6b59c6492090200ec40da16994b",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [
+    "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/community-wallpaper-engine/install.log",
+      "sha256": "56e40fc956c0371ed1c701a81bddb916779ac06eddeea73d94d7eec0b2de249b",
+      "bytes": 779
+    },
+    "profilePackageJson": {
+      "file": "evidence/community-wallpaper-engine/profile-package.json",
+      "sha256": "793d6484f1288dbb93b9096510ded9e3245341ff2f6ec5b8179794ce301f33f6",
+      "bytes": 292
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/community-wallpaper-engine/pnpm-workspace.yaml",
+      "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+      "bytes": 61
+    },
+    "pluginPackageJson": {
+      "file": "evidence/community-wallpaper-engine/plugin-package.json",
+      "sha256": "5d9f86b5d6d6ed9f1c85b0f1d9f1d515d5ee37939afad1bca6f28ce576a57b5f",
+      "bytes": 8588
+    },
+    "dumpConfig": {
+      "file": "evidence/community-wallpaper-engine/dump-config.yml",
+      "sha256": "0b529e98a4f9b8070bb029cd05cf216a7768c48fe1927eba308a9587315f029b",
+      "bytes": 51632
+    },
+    "bootLog": {
+      "file": "evidence/community-wallpaper-engine/boot.log",
+      "sha256": "15c783f2698edca1f58e45f4076db907417bf6b59c6492090200ec40da16994b",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 166,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-15T10:25:38.572Z",
+  "evidenceDigest": "3ecbcd6c9840e4714e751b6d56d22a7a3c030943db6ed427f50de581893c2fed"
+}

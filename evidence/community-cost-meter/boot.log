@@ -1,8 +1,8 @@
-$ /tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh --profile hcb --no-open --port 0
-status=ok phase=settled startupMs=1944 exit=0 signal=
+$ /tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh --profile hcb --no-open --port 0
+status=ok phase=settled startupMs=2176 exit=0 signal=
 --- stdout ---
-[dsh-cost-meter] 已加载,账本:/tmp/hcb030-6NYYxZ/rows/community-cost-meter/dsh-home/storages/cost-meter/ledger.json
+[dsh-cost-meter] 已加载,账本:/tmp/hcb030-GAL39q/rows/community-cost-meter/dsh-home/storages/cost-meter/ledger.json
 [dsh-cost-meter] 会话存储后端: jsonl 文件;回填/导入按 JSONL 读取
-dsh web: http://127.0.0.1:45423/?token=[REDACTED]
+dsh web: http://127.0.0.1:45065/?token=[REDACTED]
 
 --- stderr ---

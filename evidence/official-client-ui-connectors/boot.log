@@ -1,0 +1,6 @@
+$ /tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh --profile hcb --no-open --port 0
+status=ok phase=settled startupMs=1962 exit=0 signal=
+--- stdout ---
+dsh web: http://127.0.0.1:45719/?token=[REDACTED]
+
+--- stderr ---

@@ -11,7 +11,7 @@
   "buildPolicy": {
     "allowBuilds": []
   },
-  "startedAt": "2026-12-14T15:31:55.078Z",
+  "startedAt": "2026-12-15T10:19:44.367Z",
   "resolved": {
     "name": "@deepseek-ai/dsh-subagent-codex",
     "version": "0.3.0-rc.2",
@@ -40,8 +40,8 @@
     "exitCode": 0,
     "signal": null,
     "timedOut": false,
-    "durationMs": 494,
-    "command": "/tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh plugin --profile hcb add @deepseek-ai/dsh-subagent-codex@0.3.0-rc.2",
+    "durationMs": 589,
+    "command": "/tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add @deepseek-ai/dsh-subagent-codex@0.3.0-rc.2",
     "allowBuilds": [],
     "attemptedVersion": null,
     "blockedBuildScripts": [],
@@ -52,7 +52,7 @@
     "exitCode": 0,
     "signal": null,
     "timedOut": false,
-    "durationMs": 185,
+    "durationMs": 160,
     "layerPresent": true,
     "layerLine": 1420,
     "layerHeader": "# == @deepseek-ai/dsh-subagent-codex",
@@ -64,13 +64,13 @@
   "boot": {
     "status": "ok",
     "phase": "settled",
-    "startupMs": 2214,
-    "durationMs": 3889,
+    "startupMs": 2186,
+    "durationMs": 3841,
     "exitCode": 0,
     "exitSignal": null,
     "forcedKill": false,
-    "startupUrl": "http://127.0.0.1:45571/?token=[REDACTED]",
-    "sha256": "dcff8c006805a4219e3001bb7a693a39e8cc8b9e6d4746615e890c44dd244c34",
+    "startupUrl": "http://127.0.0.1:46057/?token=[REDACTED]",
+    "sha256": "e457410a7f446127feb0f3d272c65e293386176960e8ff00480fbfead56f4213",
     "diagnostics": null,
     "error": null
   },
@@ -82,8 +82,8 @@
   "evidence": {
     "installLog": {
       "file": "evidence/official-subagent-codex/install.log",
-      "sha256": "bd4a6145902727fa553ae6ccf33b3d21c9380ced02cb02f5c915d498316abfca",
-      "bytes": 1017
+      "sha256": "712d45cb4fa490bafb1681569ffff8cfd75240360753bfac2abbee37834ef4d8",
+      "bytes": 707
     },
     "profilePackageJson": {
       "file": "evidence/official-subagent-codex/profile-package.json",
@@ -92,8 +92,8 @@
     },
     "profilePnpmWorkspace": {
       "file": "evidence/official-subagent-codex/pnpm-workspace.yaml",
-      "sha256": "3642d7258f5ce9e69587ed1a8b951bf680d9700e629972cad3bbfbcc650226b6",
-      "bytes": 271
+      "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+      "bytes": 61
     },
     "pluginPackageJson": {
       "file": "evidence/official-subagent-codex/plugin-package.json",
@@ -107,7 +107,7 @@
     },
     "bootLog": {
       "file": "evidence/official-subagent-codex/boot.log",
-      "sha256": "dcff8c006805a4219e3001bb7a693a39e8cc8b9e6d4746615e890c44dd244c34",
+      "sha256": "e457410a7f446127feb0f3d272c65e293386176960e8ff00480fbfead56f4213",
       "bytes": 219
     }
   },
@@ -115,10 +115,10 @@
     "profileInit": {
       "exitCode": 0,
       "timedOut": false,
-      "durationMs": 161,
+      "durationMs": 182,
       "error": null
     }
   },
-  "finishedAt": "2026-12-14T15:31:59.885Z",
-  "evidenceDigest": "06f2cb542e0005c2bf53dd1c88da07592572cf0d6158eab75e0f07693e38aec1"
+  "finishedAt": "2026-12-15T10:19:49.169Z",
+  "evidenceDigest": "79a9d5fdb4e95e56171a1622225cc5a82937ab18e1b13a71ad7bcbd44979c196"
 }

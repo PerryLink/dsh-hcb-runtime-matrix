@@ -1,0 +1,129 @@
+{
+  "id": "community-ds-bot",
+  "role": "core",
+  "class": "community-high-download",
+  "spec": "ds-bot@0.4.12",
+  "name": "ds-bot",
+  "requestedVersion": "0.4.12",
+  "selection": "Top-15 community bundle by weekly downloads (27499 weekly, npm search API keywords:dsh-plugin, observed 2026-12-15): DS Bot: a team of long-lived Bots for DeepSeek Harness, with Main Bots, Bot-to-Bot messages and group chats. Pinned to observed latest 0.4.12 (published 2026-12-12).",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/ds-bot",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-15T10:24:41.099Z",
+  "resolved": {
+    "name": "ds-bot",
+    "version": "0.4.12",
+    "description": "DS Bot: a team of long-lived Bots for DeepSeek Harness, with Main Bots, Bot-to-Bot messages and group chats",
+    "license": "Apache-2.0",
+    "bundleDeclared": true,
+    "engines": {},
+    "dshPeers": {
+      "@deepseek-ai/dsh-fs-patch": "*",
+      "@deepseek-ai/dsh-llm": ">=0.2.2-rc.5",
+      "@deepseek-ai/dsh-ptc-runtime": "*",
+      "@deepseek-ai/dsh-sandbox": "*",
+      "@deepseek-ai/dsh-sandbox-policy": "*",
+      "@deepseek-ai/dsh-scope": "*",
+      "@deepseek-ai/dsh-tool-executor-native": "*",
+      "@deepseek-ai/dsh-tool-executor-ptc": "*",
+      "@deepseek-ai/dsh-tools": ">=0.2.2-rc.5",
+      "@deepseek-ai/dsh-typert-protocol": ">=0.2.2-rc.5",
+      "@deepseek-ai/dsh-web": "*"
+    },
+    "dependencySpec": "0.4.12",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "ds-bot"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 2326,
+    "command": "/tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add ds-bot@0.4.12",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 147,
+    "layerPresent": true,
+    "layerLine": 1426,
+    "layerHeader": "# == ds-bot",
+    "pluginRowMatches": 3,
+    "bundleDeclared": true,
+    "sha256": "015cce7e015277436a307cf1cfaa314c37fa5af2df57aa5150123c010c7d1eda",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 3692,
+    "durationMs": 5344,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:45453/?token=[REDACTED]",
+    "sha256": "235ceb14f7d123ddbffc2f08c3c58a06b2a261b82c0984bbbbf5f47c8a170937",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [
+    "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/community-ds-bot/install.log",
+      "sha256": "64428e9f8e7d995a062f39b4d0bfd5bfd971ee676f31b021b1c2ab89fb6b53b1",
+      "bytes": 763
+    },
+    "profilePackageJson": {
+      "file": "evidence/community-ds-bot/profile-package.json",
+      "sha256": "76f32bc91a0a32f2566600356cca1600775b88b8e7adddbfb23387cf8c0291d4",
+      "bytes": 251
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/community-ds-bot/pnpm-workspace.yaml",
+      "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+      "bytes": 61
+    },
+    "pluginPackageJson": {
+      "file": "evidence/community-ds-bot/plugin-package.json",
+      "sha256": "a380603bd69a1493c0b7c2861e265e5031ce2b6ccb7182b7eaae3542d6d2d0e5",
+      "bytes": 4299
+    },
+    "dumpConfig": {
+      "file": "evidence/community-ds-bot/dump-config.yml",
+      "sha256": "015cce7e015277436a307cf1cfaa314c37fa5af2df57aa5150123c010c7d1eda",
+      "bytes": 51292
+    },
+    "bootLog": {
+      "file": "evidence/community-ds-bot/boot.log",
+      "sha256": "235ceb14f7d123ddbffc2f08c3c58a06b2a261b82c0984bbbbf5f47c8a170937",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 146,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-15T10:24:49.090Z",
+  "evidenceDigest": "b272207db2c118e86b41802e75d401cb3bb4ef31788191b5fa409ca897a0e3e7"
+}

@@ -1,0 +1,21 @@
+$ /tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-pet@0.4.14
+exit=0 timedOut=false durationMs=3895
+--- stdout ---
+Progress: resolved 0, reused 1, downloaded 0, added 0
+Downloading dsh-pet@0.4.14: 0.00 B/70.48 MB
+Downloading dsh-pet@0.4.14: 29.02 MB/70.48 MB
+Downloading dsh-pet@0.4.14: 55.98 MB/70.48 MB
+Packages are hard linked from the content-addressable store to the virtual store.
+  Content-addressable store is at: /home/yy/.local/share/pnpm/store/v11
+  Virtual store is at:             node_modules/.pnpm
+Packages: +22
+++++++++++++++++++++++
+Progress: resolved 22, reused 15, downloaded 7, added 22, done
+[WARN] Issues with peer dependencies found. Run "pnpm peers check" to list them.
+
+dependencies:
++ dsh-pet 0.4.14
+
+Done in 3.4s using pnpm v12.21.0
+
+--- stderr ---

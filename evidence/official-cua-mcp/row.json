@@ -1,0 +1,97 @@
+{
+  "id": "official-cua-mcp",
+  "role": "core",
+  "class": "official-optional-bundle",
+  "spec": "@deepseek-ai/dsh-cua-mcp@0.3.0-rc.2",
+  "name": "@deepseek-ai/dsh-cua-mcp",
+  "requestedVersion": "0.3.0-rc.2",
+  "selection": "Official DSH 0.3.0-rc.2 official optional feature bundle (Computer Use as an MCP stdio server: a dsh profile bundle that exposes cua_run_code to external agent harnesses). Shipped in the 0.3.0-rc.2 bundle set; npm dist-tag latest is stale (0.2.3-alpha.1), so pinned to @0.3.0-rc.2. Weekly downloads snapshot: 56063.",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-cua-mcp",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-15T10:23:29.096Z",
+  "resolved": {
+    "name": "@deepseek-ai/dsh-cua-mcp",
+    "version": "0.3.0-rc.2",
+    "description": "Computer Use as an MCP stdio server: a dsh profile bundle that exposes cua_run_code to external agent harnesses",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {},
+    "dshPeers": {
+      "@deepseek-ai/dsh-attachment": "0.3.0-rc.2",
+      "@deepseek-ai/dsh-app-boot": "0.3.0-rc.2"
+    },
+    "dependencySpec": "0.3.0-rc.2",
+    "enabled": false,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app"
+    ]
+  },
+  "install": {
+    "status": "failed",
+    "exitCode": 1,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 719,
+    "command": "/tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add @deepseek-ai/dsh-cua-mcp@0.3.0-rc.2",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [
+      "@deepseek-ai/dsh-subprocess-local@0.3.0-rc.2",
+      "koffi@3.1.1",
+      "node-pty@1.2.0-beta.15"
+    ],
+    "error": "Error: ERR_PNPM_IGNORED_BUILDS\n  ╰─▶ Ignored build scripts: @deepseek-ai/dsh-subprocess-local@0.3.0-rc.2,\nCommand failed with exit code 1: pnpm add '@deepseek-ai/dsh-cua-mcp@0.3.0-rc.2'dsh: plugin command failed; diagnostics: /tmp/hcb030-GAL39q/rows/official-cua-mcp/dsh-home/profiles/hcb/.plugin-manager/logs/operation-zOTt4o/pnpm.log"
+  },
+  "dump": {
+    "status": "skipped",
+    "reason": "install failed"
+  },
+  "boot": {
+    "status": "skipped",
+    "reason": "install failed"
+  },
+  "status": "fail",
+  "errors": [
+    "install: Error: ERR_PNPM_IGNORED_BUILDS\n  ╰─▶ Ignored build scripts: @deepseek-ai/dsh-subprocess-local@0.3.0-rc.2,\nCommand failed with exit code 1: pnpm add '@deepseek-ai/dsh-cua-mcp@0.3.0-rc.2'dsh: plugin command failed; diagnostics: /tmp/hcb030-GAL39q/rows/official-cua-mcp/dsh-home/profiles/hcb/.plugin-manager/logs/operation-zOTt4o/pnpm.log"
+  ],
+  "warnings": [
+    "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them.",
+    "failed install left profile/plugin residue; inspect evidence"
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/official-cua-mcp/install.log",
+      "sha256": "601b47eb8a5be10b186dea815662222dc948ccd818af73ed7cf147fee563f8ad",
+      "bytes": 1250
+    },
+    "profilePackageJson": {
+      "file": "evidence/official-cua-mcp/profile-package.json",
+      "sha256": "1578d37371ce7ef81109a5dc56fe01aa655e001c7c6390001b69139c0c0f714c",
+      "bytes": 255
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/official-cua-mcp/pnpm-workspace.yaml",
+      "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+      "bytes": 61
+    },
+    "pluginPackageJson": {
+      "file": "evidence/official-cua-mcp/plugin-package.json",
+      "sha256": "6e217503e79aaee2bdf3df627a9cc09f9c8b7640792a6cafd7d695b46390178d",
+      "bytes": 3346
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 136,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-15T10:23:29.969Z",
+  "evidenceDigest": "777d66671050bba6b7f9d9eae5ad70c58455d4a7fb3cf2b5b0dda0459b4b4731"
+}

@@ -1,0 +1,117 @@
+{
+  "id": "official-experimental-inspector-profile",
+  "role": "core",
+  "class": "official-experimental-bundle",
+  "spec": "@deepseek-ai/dsh-experimental-inspector-profile@0.3.0-rc.2",
+  "name": "@deepseek-ai/dsh-experimental-inspector-profile",
+  "requestedVersion": "0.3.0-rc.2",
+  "selection": "Official DSH 0.3.0-rc.2 official experimental feature bundle (Optional Web bundle for raw Session logs and Chat node inspection). Shipped in the 0.3.0-rc.2 bundle set; npm dist-tag latest is stale (0.2.1-alpha.1), so pinned to @0.3.0-rc.2. Weekly downloads snapshot: 404503.",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-experimental-inspector-profile",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-15T10:22:39.303Z",
+  "resolved": {
+    "name": "@deepseek-ai/dsh-experimental-inspector-profile",
+    "version": "0.3.0-rc.2",
+    "description": "Optional Web bundle for raw Session logs and Chat node inspection",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {},
+    "dshPeers": {},
+    "dependencySpec": "0.3.0-rc.2",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "@deepseek-ai/dsh-experimental-inspector-profile"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 1449,
+    "command": "/tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add @deepseek-ai/dsh-experimental-inspector-profile@0.3.0-rc.2",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 144,
+    "layerPresent": true,
+    "layerLine": 1420,
+    "layerHeader": "# == @deepseek-ai/dsh-experimental-inspector-profile",
+    "pluginRowMatches": 0,
+    "bundleDeclared": true,
+    "sha256": "0cb4244dcdbbe4274076354c293bac156792198980171f2d85aa29fa5c55ec6a",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 2237,
+    "durationMs": 4432,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:45549/?token=[REDACTED]",
+    "sha256": "cf39f1854ec1816ecb42793544a7ce3a3608eb8bb064a5cfdac8c7898ca61770",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [
+    "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/official-experimental-inspector-profile/install.log",
+      "sha256": "77f79cceb1820bc05b1ffb8e5d5a071ffc681595e2f0e65f84399da6a6f79679",
+      "bytes": 874
+    },
+    "profilePackageJson": {
+      "file": "evidence/official-experimental-inspector-profile/profile-package.json",
+      "sha256": "942c7b55a1a31b1a6f16b2f9b09cedab6ff87656f0431175a151a5657ca503a9",
+      "bytes": 337
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/official-experimental-inspector-profile/pnpm-workspace.yaml",
+      "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+      "bytes": 61
+    },
+    "pluginPackageJson": {
+      "file": "evidence/official-experimental-inspector-profile/plugin-package.json",
+      "sha256": "c3be67dca6c3aed3afdeb913c8f67af17b7359c2bf9b1f5ec1817c0eea9fcd1f",
+      "bytes": 1530
+    },
+    "dumpConfig": {
+      "file": "evidence/official-experimental-inspector-profile/dump-config.yml",
+      "sha256": "0cb4244dcdbbe4274076354c293bac156792198980171f2d85aa29fa5c55ec6a",
+      "bytes": 51338
+    },
+    "bootLog": {
+      "file": "evidence/official-experimental-inspector-profile/boot.log",
+      "sha256": "cf39f1854ec1816ecb42793544a7ce3a3608eb8bb064a5cfdac8c7898ca61770",
+      "bytes": 392
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 173,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-15T10:22:45.533Z",
+  "evidenceDigest": "d571dcde77edb7c754fd77f2da9c31a90516a01667233111388e7bd1f6f40286"
+}

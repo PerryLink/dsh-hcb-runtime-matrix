@@ -1,0 +1,120 @@
+{
+  "id": "official-client-ui-connectors",
+  "role": "core",
+  "class": "official-optional-bundle",
+  "spec": "@deepseek-ai/dsh-client-ui-connectors@0.3.0-rc.2",
+  "name": "@deepseek-ai/dsh-client-ui-connectors",
+  "requestedVersion": "0.3.0-rc.2",
+  "selection": "Official DSH 0.3.0-rc.2 official optional feature bundle (Plugins page tab that lists, installs, and opens the official connectors and manages custom MCP servers). Shipped in the 0.3.0-rc.2 bundle set; npm dist-tag latest is stale (0.2.3-alpha.3), so pinned to @0.3.0-rc.2. Weekly downloads snapshot: 51907.",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-client-ui-connectors",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-15T10:22:06.986Z",
+  "resolved": {
+    "name": "@deepseek-ai/dsh-client-ui-connectors",
+    "version": "0.3.0-rc.2",
+    "description": "Plugins page tab that lists, installs, and opens the official connectors and manages custom MCP servers",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {},
+    "dshPeers": {
+      "@deepseek-ai/dsh-credentials": "0.3.0-rc.2",
+      "@deepseek-ai/dsh-mcp-manager": "0.3.0-rc.2"
+    },
+    "dependencySpec": "0.3.0-rc.2",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "@deepseek-ai/dsh-client-ui-connectors"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 1640,
+    "command": "/tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add @deepseek-ai/dsh-client-ui-connectors@0.3.0-rc.2",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 151,
+    "layerPresent": true,
+    "layerLine": 1420,
+    "layerHeader": "# == @deepseek-ai/dsh-client-ui-connectors",
+    "pluginRowMatches": 1,
+    "bundleDeclared": true,
+    "sha256": "82fb78a9309fff0b5583d721902b80611c3c15895935818e52d38141a46d4246",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 1962,
+    "durationMs": 4142,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:45719/?token=[REDACTED]",
+    "sha256": "5340a97cb57e2f6bb5735e3e1719ca4e18e16142f51b3c81d0d2988f0634efdb",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [
+    "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/official-client-ui-connectors/install.log",
+      "sha256": "8a804161f3ed52f145eb48b9a5c9509d54e2c3746fd90cf17a2191f1f56e4ade",
+      "bytes": 720
+    },
+    "profilePackageJson": {
+      "file": "evidence/official-client-ui-connectors/profile-package.json",
+      "sha256": "91500d69c0a2823de365d32be816d24856283c626950d6e236cfa49a96709375",
+      "bytes": 317
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/official-client-ui-connectors/pnpm-workspace.yaml",
+      "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+      "bytes": 61
+    },
+    "pluginPackageJson": {
+      "file": "evidence/official-client-ui-connectors/plugin-package.json",
+      "sha256": "6ef14e6a27c4fa8569327614b60a18e14d4f4f4a18a6cf0bc5f0ebf7794c07d9",
+      "bytes": 3636
+    },
+    "dumpConfig": {
+      "file": "evidence/official-client-ui-connectors/dump-config.yml",
+      "sha256": "82fb78a9309fff0b5583d721902b80611c3c15895935818e52d38141a46d4246",
+      "bytes": 51040
+    },
+    "bootLog": {
+      "file": "evidence/official-client-ui-connectors/boot.log",
+      "sha256": "5340a97cb57e2f6bb5735e3e1719ca4e18e16142f51b3c81d0d2988f0634efdb",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 148,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-15T10:22:13.093Z",
+  "evidenceDigest": "c024695a32d6465c5fd0b355c1d3c40c998bd747c703f1f9cfc1b9193c2a0421"
+}

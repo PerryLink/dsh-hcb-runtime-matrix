@@ -1,0 +1,8 @@
+$ /tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh --profile hcb --no-open --port 0
+status=ok phase=settled startupMs=2268 exit=0 signal=
+--- stdout ---
+dsh web: http://127.0.0.1:46205/?token=[REDACTED]
+
+--- stderr ---
+[dsh-locator] locator: scanned 253830 entries in 1.141s
+[dsh-locator] locator: watching 1 root(s)

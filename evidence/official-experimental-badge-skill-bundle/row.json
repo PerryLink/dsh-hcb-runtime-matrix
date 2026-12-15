@@ -1,0 +1,117 @@
+{
+  "id": "official-experimental-badge-skill-bundle",
+  "role": "core",
+  "class": "official-experimental-bundle",
+  "spec": "@deepseek-ai/dsh-experimental-badge-skill-bundle@0.3.0-rc.2",
+  "name": "@deepseek-ai/dsh-experimental-badge-skill-bundle",
+  "requestedVersion": "0.3.0-rc.2",
+  "selection": "Official DSH 0.3.0-rc.2 official experimental feature bundle (Let agents add a “powered by dsh” badge to documents, pull requests, and other outputs.). Shipped in the 0.3.0-rc.2 bundle set; npm dist-tag latest is stale (0.2.1-alpha.2), so pinned to @0.3.0-rc.2. Weekly downloads snapshot: 402868.",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-experimental-badge-skill-bundle",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-15T10:22:55.831Z",
+  "resolved": {
+    "name": "@deepseek-ai/dsh-experimental-badge-skill-bundle",
+    "version": "0.3.0-rc.2",
+    "description": "Let agents add a “powered by dsh” badge to documents, pull requests, and other outputs.",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {},
+    "dshPeers": {},
+    "dependencySpec": "0.3.0-rc.2",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "@deepseek-ai/dsh-experimental-badge-skill-bundle"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 1046,
+    "command": "/tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add @deepseek-ai/dsh-experimental-badge-skill-bundle@0.3.0-rc.2",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 138,
+    "layerPresent": true,
+    "layerLine": 1420,
+    "layerHeader": "# == @deepseek-ai/dsh-experimental-badge-skill-bundle",
+    "pluginRowMatches": 0,
+    "bundleDeclared": true,
+    "sha256": "295126868aba54f8866513efa713c56d1c3e0c84ca21b849fb6243068d53ae37",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 1523,
+    "durationMs": 3165,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:45499/?token=[REDACTED]",
+    "sha256": "df54f0b3830c63b1fb488c9fd53862d96e43c388dae68e5ed8a9cd134ba48d4a",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [
+    "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/official-experimental-badge-skill-bundle/install.log",
+      "sha256": "597804d4a06a8c847c9b513693a02c0d895dab88ee54c609194f64efe7b8bc38",
+      "bytes": 736
+    },
+    "profilePackageJson": {
+      "file": "evidence/official-experimental-badge-skill-bundle/profile-package.json",
+      "sha256": "0f261e1dc4cf045521357c4636b93fc659e4aaa6ca459edb4ac2d454b7e2e267",
+      "bytes": 339
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/official-experimental-badge-skill-bundle/pnpm-workspace.yaml",
+      "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+      "bytes": 61
+    },
+    "pluginPackageJson": {
+      "file": "evidence/official-experimental-badge-skill-bundle/plugin-package.json",
+      "sha256": "72b6e6e500d5e1af2366cbd30bfc3f60af995c902d84b9c443b1a78b2e09beec",
+      "bytes": 1296
+    },
+    "dumpConfig": {
+      "file": "evidence/official-experimental-badge-skill-bundle/dump-config.yml",
+      "sha256": "295126868aba54f8866513efa713c56d1c3e0c84ca21b849fb6243068d53ae37",
+      "bytes": 51033
+    },
+    "bootLog": {
+      "file": "evidence/official-experimental-badge-skill-bundle/boot.log",
+      "sha256": "df54f0b3830c63b1fb488c9fd53862d96e43c388dae68e5ed8a9cd134ba48d4a",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 147,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-15T10:23:00.358Z",
+  "evidenceDigest": "8d151c315fc9a4f6f4f995d9e476e18c8b7cedc18c84f142e2d88de82941edce"
+}

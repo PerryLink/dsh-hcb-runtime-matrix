@@ -1,0 +1,117 @@
+{
+  "id": "community-xmanrui-im",
+  "role": "core",
+  "class": "community-high-download",
+  "spec": "@xmanrui/dsh-im@5.14.1",
+  "name": "@xmanrui/dsh-im",
+  "requestedVersion": "5.14.1",
+  "selection": "Top-16 community bundle by weekly downloads (26732 weekly, npm search API keywords:dsh-plugin, observed 2026-12-15): 把微信、飞书、企微、钉钉、QQ、Telegram、WhatsApp、Slack、Discord、Matrix接入DSH。 Connect Telegram, WhatsApp, Slack, Discord, Matrix, WeChat, Feishu, WeCom, DingTalk, a.... Pinned to observed latest 5.14.1 (published 2026-12-14).",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/@xmanrui/dsh-im",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-15T10:24:49.111Z",
+  "resolved": {
+    "name": "@xmanrui/dsh-im",
+    "version": "5.14.1",
+    "description": "把微信、飞书、企微、钉钉、QQ、Telegram、WhatsApp、Slack、Discord、Matrix接入DSH。 Connect Telegram, WhatsApp, Slack, Discord, Matrix, WeChat, Feishu, WeCom, DingTalk, and QQ to DSH.",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {
+      "node": ">=22.19"
+    },
+    "dshPeers": {},
+    "dependencySpec": "5.14.1",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "@xmanrui/dsh-im"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 1792,
+    "command": "/tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add @xmanrui/dsh-im@5.14.1",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 159,
+    "layerPresent": true,
+    "layerLine": 1420,
+    "layerHeader": "# == @xmanrui/dsh-im",
+    "pluginRowMatches": 1,
+    "bundleDeclared": true,
+    "sha256": "15de512c4f538db6f19124a34a4cd75bf31e9fc447d63f2bec4db35b4e80c618",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 2568,
+    "durationMs": 4205,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:44841/?token=[REDACTED]",
+    "sha256": "4ed8f7560e60b06569721b8e2c4c7c5479b8618f501d8129267b3eb1255725f7",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/community-xmanrui-im/install.log",
+      "sha256": "9fa7e6970a35b910f94a62b603302625a984bc5cbb73da063019d030fa4e484d",
+      "bytes": 884
+    },
+    "profilePackageJson": {
+      "file": "evidence/community-xmanrui-im/profile-package.json",
+      "sha256": "ce9c908026fa97a88ae8a2780599091802c6cdc7c297d49fb0c8ed6030527f29",
+      "bytes": 269
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/community-xmanrui-im/pnpm-workspace.yaml",
+      "sha256": "106c8cdc314624946c38e7c4243990b15dce2d283c3f84c2ebba8e059f31da3c",
+      "bytes": 116
+    },
+    "pluginPackageJson": {
+      "file": "evidence/community-xmanrui-im/plugin-package.json",
+      "sha256": "f2c2dd4d2e564933069bfac826e994ecd4cfa3021b0145e4d6062d343daa5dec",
+      "bytes": 4200
+    },
+    "dumpConfig": {
+      "file": "evidence/community-xmanrui-im/dump-config.yml",
+      "sha256": "15de512c4f538db6f19124a34a4cd75bf31e9fc447d63f2bec4db35b4e80c618",
+      "bytes": 50990
+    },
+    "bootLog": {
+      "file": "evidence/community-xmanrui-im/boot.log",
+      "sha256": "4ed8f7560e60b06569721b8e2c4c7c5479b8618f501d8129267b3eb1255725f7",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 139,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-15T10:24:55.434Z",
+  "evidenceDigest": "c01f061ba1203e01eabf5d76e7b8bea736a9fe60f2dbd0bcc106b7b9750c02cd"
+}

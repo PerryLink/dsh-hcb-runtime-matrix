@@ -11,7 +11,7 @@
   "buildPolicy": {
     "allowBuilds": []
   },
-  "startedAt": "2026-12-14T15:31:49.605Z",
+  "startedAt": "2026-12-15T10:19:39.756Z",
   "resolved": {
     "name": "@deepseek-ai/dsh-tencent-docs",
     "version": "0.3.0-rc.2",
@@ -33,8 +33,8 @@
     "exitCode": 0,
     "signal": null,
     "timedOut": false,
-    "durationMs": 471,
-    "command": "/tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh plugin --profile hcb add @deepseek-ai/dsh-tencent-docs@0.3.0-rc.2",
+    "durationMs": 594,
+    "command": "/tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add @deepseek-ai/dsh-tencent-docs@0.3.0-rc.2",
     "allowBuilds": [],
     "attemptedVersion": null,
     "blockedBuildScripts": [],
@@ -45,7 +45,7 @@
     "exitCode": 0,
     "signal": null,
     "timedOut": false,
-    "durationMs": 236,
+    "durationMs": 163,
     "layerPresent": true,
     "layerLine": 1420,
     "layerHeader": "# == @deepseek-ai/dsh-tencent-docs",
@@ -57,13 +57,13 @@
   "boot": {
     "status": "ok",
     "phase": "settled",
-    "startupMs": 2811,
-    "durationMs": 4501,
+    "startupMs": 1952,
+    "durationMs": 3649,
     "exitCode": 0,
     "exitSignal": null,
     "forcedKill": false,
-    "startupUrl": "http://127.0.0.1:46181/?token=[REDACTED]",
-    "sha256": "da84f9aa3ebd82ebdd599e2f12d3e27b281aed68993900d6a24d4a5b5c42c455",
+    "startupUrl": "http://127.0.0.1:46393/?token=[REDACTED]",
+    "sha256": "b806a9e53441a242706b70ff3daca6920dde623493a17e434d88f0a2d52eaa0e",
     "diagnostics": null,
     "error": null
   },
@@ -75,8 +75,8 @@
   "evidence": {
     "installLog": {
       "file": "evidence/official-tencent-docs/install.log",
-      "sha256": "244320b9b0cce340974d7a0f468dbe57b78f8598b2467c64b785306e977874b6",
-      "bytes": 881
+      "sha256": "b7920e14e588dd9cca71db37bbc11140ffb25329c1c4497b1c0c01c9f9c6befd",
+      "bytes": 698
     },
     "profilePackageJson": {
       "file": "evidence/official-tencent-docs/profile-package.json",
@@ -85,8 +85,8 @@
     },
     "profilePnpmWorkspace": {
       "file": "evidence/official-tencent-docs/pnpm-workspace.yaml",
-      "sha256": "bc13641e31e1e92bd35efb049511ddae79c624dd2a7ba50e8e53108bf4f9fd36",
-      "bytes": 134
+      "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+      "bytes": 61
     },
     "pluginPackageJson": {
       "file": "evidence/official-tencent-docs/plugin-package.json",
@@ -100,7 +100,7 @@
     },
     "bootLog": {
       "file": "evidence/official-tencent-docs/boot.log",
-      "sha256": "da84f9aa3ebd82ebdd599e2f12d3e27b281aed68993900d6a24d4a5b5c42c455",
+      "sha256": "b806a9e53441a242706b70ff3daca6920dde623493a17e434d88f0a2d52eaa0e",
       "bytes": 219
     }
   },
@@ -108,10 +108,10 @@
     "profileInit": {
       "exitCode": 0,
       "timedOut": false,
-      "durationMs": 165,
+      "durationMs": 156,
       "error": null
     }
   },
-  "finishedAt": "2026-12-14T15:31:55.055Z",
-  "evidenceDigest": "8229ca305c4b3a9f0590c43f28e5fd8b57e3662e1e87689a83544fc1906ee91b"
+  "finishedAt": "2026-12-15T10:19:44.350Z",
+  "evidenceDigest": "abe139c0160b947689198c46bfaa07ee3d9e29dfd26a194d29827e519c4b249c"
 }

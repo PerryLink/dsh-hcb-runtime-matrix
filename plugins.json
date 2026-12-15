@@ -1,16 +1,22 @@
 {
-  "schema": "hcb-plugins/0.3.0-mvp/1",
-  "observedAt": "2026-12-14",
-  "notes": "Core rows = plugins that are installable on DSH 0.3.0-rc.2 as of 2026-12-14, pinned to the observed current release so each row is deterministic: official bundles are pinned to 0.3.0-rc.2 because npm dist-tag latest is stale (0.2.3-alpha.1 or older); community rows are the highest-weekly-download bundles from the npm search API (keywords:dsh-plugin, last-week downloads observed 2026-12-14) pinned to their observed latest version because pnpm 12's minimum release-age policy otherwise resolves older releases. Control rows are intentionally bare-name or gate/refusal cases to capture the default resolver behavior: stale official dist-tags, pnpm release-age resolving a 0.3.0-rc.2-incompatible older version, and the pnpm build-script approval gate (tencent-meeting). Weekly download numbers are a 2026-12-14 snapshot, not live values; resolved versions are read from the installed package manifests by run.mjs.",
+  "schema": "hcb-plugins/0.3.0/2",
+  "observedAt": "2026-12-15",
+  "notes": "Expanded 2026-12-15 from the 2026-12-14 26-row MVP slice (19 core + 7 controls) to 83 rows: original 26 rows are preserved verbatim; 57 new pinned rows added = 24 official 0.3.0-rc.2 bundles (all npm dist-tags latest were stale, so pinned to 0.3.0-rc.2), 27 high-download community plugins from npm search (keywords:dsh-plugin, weekly downloads observed 2026-12-15), and 6 PerryLink/HCB-roster assets. Community rows are pinned to the observed latest version because pnpm 12 minimum release-age otherwise resolves older releases. Rows that need an alternate registry carry installArgs. Weekly download numbers are snapshots, not live values; resolved versions are read from installed manifests by run.mjs.",
   "plugins": [
     {
       "id": "official-feishu",
       "spec": "@deepseek-ai/dsh-feishu@0.3.0-rc.2",
       "role": "core",
       "class": "official-connector",
-      "allowBuilds": ["@larksuite/cli"],
+      "allowBuilds": [
+        "@larksuite/cli"
+      ],
       "selection": "Official Feishu/Lark connector; pinned to 0.3.0-rc.2 because npm latest is 0.2.3-alpha.1. Installation needs pnpm build-script approval for @larksuite/cli (explicit --allow-build recorded in run).",
-      "observed": { "weeklyDownloads": 2151, "npmLatestTag": "0.2.3-alpha.1", "observedAt": "2026-12-14" },
+      "observed": {
+        "weeklyDownloads": 2151,
+        "npmLatestTag": "0.2.3-alpha.1",
+        "observedAt": "2026-12-14"
+      },
       "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-feishu"
     },
     {
@@ -19,7 +25,11 @@
       "role": "core",
       "class": "official-connector",
       "selection": "Official Notion connector; pinned to 0.3.0-rc.2 because npm latest is 0.2.3-alpha.1.",
-      "observed": { "weeklyDownloads": 1173, "npmLatestTag": "0.2.3-alpha.1", "observedAt": "2026-12-14" },
+      "observed": {
+        "weeklyDownloads": 1173,
+        "npmLatestTag": "0.2.3-alpha.1",
+        "observedAt": "2026-12-14"
+      },
       "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-notion"
     },
     {
@@ -28,7 +38,11 @@
       "role": "core",
       "class": "official-connector",
       "selection": "Official Tencent Docs connector; pinned to 0.3.0-rc.2 because npm latest is 0.2.3-alpha.1.",
-      "observed": { "weeklyDownloads": 1110, "npmLatestTag": "0.2.3-alpha.1", "observedAt": "2026-12-14" },
+      "observed": {
+        "weeklyDownloads": 1110,
+        "npmLatestTag": "0.2.3-alpha.1",
+        "observedAt": "2026-12-14"
+      },
       "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-tencent-docs"
     },
     {
@@ -37,7 +51,11 @@
       "role": "core",
       "class": "official-on-demand",
       "selection": "Official on-demand Codex subagent provider bundle; pinned to 0.3.0-rc.2 (npm latest tag is 0.0.1-rc.1).",
-      "observed": { "weeklyDownloads": 24669, "npmLatestTag": "0.0.1-rc.1", "observedAt": "2026-12-14" },
+      "observed": {
+        "weeklyDownloads": 24669,
+        "npmLatestTag": "0.0.1-rc.1",
+        "observedAt": "2026-12-14"
+      },
       "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-subagent-codex"
     },
     {
@@ -46,7 +64,11 @@
       "role": "core",
       "class": "official-optional-bundle",
       "selection": "Official optional timeline bundle; pinned to 0.3.0-rc.2 because npm latest is 0.2.3-alpha.1.",
-      "observed": { "weeklyDownloads": 56406, "npmLatestTag": "0.2.3-alpha.1", "observedAt": "2026-12-14" },
+      "observed": {
+        "weeklyDownloads": 56406,
+        "npmLatestTag": "0.2.3-alpha.1",
+        "observedAt": "2026-12-14"
+      },
       "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-timeline"
     },
     {
@@ -55,7 +77,11 @@
       "role": "core",
       "class": "official-connector",
       "selection": "Official WeCom connector; pinned to 0.3.0-rc.2 because npm latest is 0.2.3-alpha.1.",
-      "observed": { "weeklyDownloads": 1570, "npmLatestTag": "0.2.3-alpha.1", "observedAt": "2026-12-14" },
+      "observed": {
+        "weeklyDownloads": 1570,
+        "npmLatestTag": "0.2.3-alpha.1",
+        "observedAt": "2026-12-14"
+      },
       "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-wecom"
     },
     {
@@ -64,7 +90,11 @@
       "role": "core",
       "class": "community-high-download",
       "selection": "Highest-download community plugin family (mobile API / relay client); ~365k weekly downloads observed 2026-12-14; pinned to the observed latest version.",
-      "observed": { "weeklyDownloads": 365121, "npmLatestTag": "0.5.187", "observedAt": "2026-12-14" },
+      "observed": {
+        "weeklyDownloads": 365121,
+        "npmLatestTag": "0.5.187",
+        "observedAt": "2026-12-14"
+      },
       "sourceUrl": "https://www.npmjs.com/package/dsh-mobile-plugin"
     },
     {
@@ -73,7 +103,11 @@
       "role": "core",
       "class": "community-high-download",
       "selection": "Top weekly-download community plugin (~694k/week observed 2026-12-14); Windows desktop automation bundle run on this Linux host to see whether install and Loader mount are platform-gated; pinned to observed latest.",
-      "observed": { "weeklyDownloads": 693849, "npmLatestTag": "0.2.23", "observedAt": "2026-12-14" },
+      "observed": {
+        "weeklyDownloads": 693849,
+        "npmLatestTag": "0.2.23",
+        "observedAt": "2026-12-14"
+      },
       "sourceUrl": "https://www.npmjs.com/package/dsh-windows-mcp"
     },
     {
@@ -82,7 +116,11 @@
       "role": "core",
       "class": "community-high-download",
       "selection": "~417k weekly downloads observed 2026-12-14; free-model provider bundle. Only install/dump/boot are exercised (no model request); pinned to observed latest.",
-      "observed": { "weeklyDownloads": 417132, "npmLatestTag": "0.3.21", "observedAt": "2026-12-14" },
+      "observed": {
+        "weeklyDownloads": 417132,
+        "npmLatestTag": "0.3.21",
+        "observedAt": "2026-12-14"
+      },
       "sourceUrl": "https://www.npmjs.com/package/dsh-tokenbank"
     },
     {
@@ -91,7 +129,11 @@
       "role": "core",
       "class": "community-high-download",
       "selection": "~182k weekly downloads observed 2026-12-14; presentation/design bundle; pinned to observed latest (0.1.9 supports 0.3.0-rc.2; bare-name resolution is a control row).",
-      "observed": { "weeklyDownloads": 181992, "npmLatestTag": "0.1.9", "observedAt": "2026-12-14" },
+      "observed": {
+        "weeklyDownloads": 181992,
+        "npmLatestTag": "0.1.9",
+        "observedAt": "2026-12-14"
+      },
       "sourceUrl": "https://www.npmjs.com/package/dsh-cheso-design"
     },
     {
@@ -100,7 +142,11 @@
       "role": "core",
       "class": "community-high-download",
       "selection": "~116k weekly downloads observed 2026-12-14; context insight/management bundle; pinned to observed latest.",
-      "observed": { "weeklyDownloads": 115958, "npmLatestTag": "0.95.1", "observedAt": "2026-12-14" },
+      "observed": {
+        "weeklyDownloads": 115958,
+        "npmLatestTag": "0.95.1",
+        "observedAt": "2026-12-14"
+      },
       "sourceUrl": "https://www.npmjs.com/package/dsh-context"
     },
     {
@@ -109,7 +155,11 @@
       "role": "core",
       "class": "community-high-download",
       "selection": "~99k weekly downloads observed 2026-12-14; union web-search bundle (former dsh-free-search); pinned to observed latest (0.41.58 supports 0.3.0-rc.2; bare-name resolution is a control row).",
-      "observed": { "weeklyDownloads": 98933, "npmLatestTag": "0.41.58", "observedAt": "2026-12-14" },
+      "observed": {
+        "weeklyDownloads": 98933,
+        "npmLatestTag": "0.41.58",
+        "observedAt": "2026-12-14"
+      },
       "sourceUrl": "https://www.npmjs.com/package/dsh-union-search"
     },
     {
@@ -118,7 +168,11 @@
       "role": "core",
       "class": "community-high-download",
       "selection": "~76k weekly downloads observed 2026-12-14; layered memory bundle; pinned to observed latest.",
-      "observed": { "weeklyDownloads": 75833, "npmLatestTag": "0.32.2", "observedAt": "2026-12-14" },
+      "observed": {
+        "weeklyDownloads": 75833,
+        "npmLatestTag": "0.32.2",
+        "observedAt": "2026-12-14"
+      },
       "sourceUrl": "https://www.npmjs.com/package/dsh-prime-memory"
     },
     {
@@ -127,7 +181,11 @@
       "role": "core",
       "class": "community-high-download",
       "selection": "~67k weekly downloads observed 2026-12-14; permission-gate bundle (description targets the 0.1.5 line but current engines.dsh allows 0.3.0-rc.2; tested as-is); pinned to observed latest.",
-      "observed": { "weeklyDownloads": 67426, "npmLatestTag": "5.10.83", "observedAt": "2026-12-14" },
+      "observed": {
+        "weeklyDownloads": 67426,
+        "npmLatestTag": "5.10.83",
+        "observedAt": "2026-12-14"
+      },
       "sourceUrl": "https://www.npmjs.com/package/dsh-perm-gate"
     },
     {
@@ -136,7 +194,11 @@
       "role": "core",
       "class": "community-high-download",
       "selection": "~58k weekly downloads observed 2026-12-14; session console bundle; pinned to observed latest (2.1.8 supports 0.3.0-rc.2; bare-name resolution is a control row).",
-      "observed": { "weeklyDownloads": 57620, "npmLatestTag": "2.1.8", "observedAt": "2026-12-14" },
+      "observed": {
+        "weeklyDownloads": 57620,
+        "npmLatestTag": "2.1.8",
+        "observedAt": "2026-12-14"
+      },
       "sourceUrl": "https://www.npmjs.com/package/dsh-manage-session"
     },
     {
@@ -145,7 +207,11 @@
       "role": "core",
       "class": "community-high-download",
       "selection": "~43k weekly downloads observed 2026-12-14; session cost-meter bundle; pinned to observed latest (1.9.115 supports 0.3.0-rc.2; bare-name resolution is a control row).",
-      "observed": { "weeklyDownloads": 42857, "npmLatestTag": "1.9.115", "observedAt": "2026-12-14" },
+      "observed": {
+        "weeklyDownloads": 42857,
+        "npmLatestTag": "1.9.115",
+        "observedAt": "2026-12-14"
+      },
       "sourceUrl": "https://www.npmjs.com/package/dsh-cost-meter"
     },
     {
@@ -154,7 +220,11 @@
       "role": "core",
       "class": "community-high-download",
       "selection": "~99k weekly downloads observed 2026-12-14; SSH remote workspaces bundle; pinned to observed latest 1.6.10, whose engines.dsh includes 0.3.0-rc.2 (bare-name resolution is a control row).",
-      "observed": { "weeklyDownloads": 98652, "npmLatestTag": "1.6.10", "observedAt": "2026-12-14" },
+      "observed": {
+        "weeklyDownloads": 98652,
+        "npmLatestTag": "1.6.10",
+        "observedAt": "2026-12-14"
+      },
       "sourceUrl": "https://www.npmjs.com/package/dsh-remote"
     },
     {
@@ -163,7 +233,11 @@
       "role": "core",
       "class": "perrylink-hcb-roster",
       "selection": "HCB roster / PerryLink asset (261 stars per 2026-12-14 research); 0.3.0-rc.2 compatibility is directly relevant to HCB; pinned to observed latest.",
-      "observed": { "weeklyDownloads": 2161, "npmLatestTag": "0.15.6", "observedAt": "2026-12-14" },
+      "observed": {
+        "weeklyDownloads": 2161,
+        "npmLatestTag": "0.15.6",
+        "observedAt": "2026-12-14"
+      },
       "sourceUrl": "https://www.npmjs.com/package/dsh-auto-review"
     },
     {
@@ -172,7 +246,11 @@
       "role": "core",
       "class": "perrylink-hcb-roster",
       "selection": "HCB roster / PerryLink memory asset (147 stars per 2026-12-14 research); engines.dsh allows <0.4.0-0; pinned to observed latest.",
-      "observed": { "weeklyDownloads": 1440, "npmLatestTag": "0.5.35", "observedAt": "2026-12-14" },
+      "observed": {
+        "weeklyDownloads": 1440,
+        "npmLatestTag": "0.5.35",
+        "observedAt": "2026-12-14"
+      },
       "sourceUrl": "https://www.npmjs.com/package/dsh-memento"
     },
     {
@@ -181,7 +259,11 @@
       "role": "control",
       "class": "control-release-age-resolution",
       "selection": "Control: bare-name install of dsh-remote. On 2026-12-14 pnpm's release-age policy resolved 1.6.8 whose engines.dsh rejects 0.3.0-rc.2, while pinned 1.6.10 (core row) declares 0.3.0-rc.2 and passes. Expected: installation rejected by dsh compatibility check, profile restored.",
-      "observed": { "weeklyDownloads": 98652, "npmLatestTag": "1.6.10", "observedAt": "2026-12-14" },
+      "observed": {
+        "weeklyDownloads": 98652,
+        "npmLatestTag": "1.6.10",
+        "observedAt": "2026-12-14"
+      },
       "sourceUrl": "https://www.npmjs.com/package/dsh-remote"
     },
     {
@@ -190,7 +272,11 @@
       "role": "control",
       "class": "control-build-script-gate",
       "selection": "Control: official connector pinned to 0.3.0-rc.2 without build-script approval. Expected: pnpm ERR_PNPM_IGNORED_BUILDS for @tencentcloud/tmeet (the default CLI path).",
-      "observed": { "weeklyDownloads": 1015, "npmLatestTag": "0.2.3-alpha.1", "observedAt": "2026-12-14" },
+      "observed": {
+        "weeklyDownloads": 1015,
+        "npmLatestTag": "0.2.3-alpha.1",
+        "observedAt": "2026-12-14"
+      },
       "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-tencent-meeting"
     },
     {
@@ -199,7 +285,11 @@
       "role": "control",
       "class": "control-stale-dist-tag",
       "selection": "Control: official Notion connector installed by bare name. npm dist-tag latest is stale 0.2.3-alpha.1 (no DSH peers), so it installs and boots but is not the 0.3.0-rc.2 build; demonstrates why official rows are pinned.",
-      "observed": { "weeklyDownloads": 1173, "npmLatestTag": "0.2.3-alpha.1", "observedAt": "2026-12-14" },
+      "observed": {
+        "weeklyDownloads": 1173,
+        "npmLatestTag": "0.2.3-alpha.1",
+        "observedAt": "2026-12-14"
+      },
       "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-notion"
     },
     {
@@ -208,7 +298,11 @@
       "role": "control",
       "class": "control-release-age-resolution",
       "selection": "Control: bare-name install of dsh-cheso-design. On 2026-12-14 pnpm's release-age policy resolved an older release whose engines.dsh rejects 0.3.0-rc.2, while pinned 0.1.9 (core row) passes. Documents why community rows are pinned.",
-      "observed": { "weeklyDownloads": 181992, "npmLatestTag": "0.1.9", "observedAt": "2026-12-14" },
+      "observed": {
+        "weeklyDownloads": 181992,
+        "npmLatestTag": "0.1.9",
+        "observedAt": "2026-12-14"
+      },
       "sourceUrl": "https://www.npmjs.com/package/dsh-cheso-design"
     },
     {
@@ -217,7 +311,11 @@
       "role": "control",
       "class": "control-release-age-resolution",
       "selection": "Control: bare-name install of dsh-union-search. On 2026-12-14 pnpm's release-age policy resolved an older release whose engines.dsh rejects 0.3.0-rc.2, while pinned 0.41.58 (core row) passes.",
-      "observed": { "weeklyDownloads": 98933, "npmLatestTag": "0.41.58", "observedAt": "2026-12-14" },
+      "observed": {
+        "weeklyDownloads": 98933,
+        "npmLatestTag": "0.41.58",
+        "observedAt": "2026-12-14"
+      },
       "sourceUrl": "https://www.npmjs.com/package/dsh-union-search"
     },
     {
@@ -226,7 +324,11 @@
       "role": "control",
       "class": "control-release-age-resolution",
       "selection": "Control: bare-name install of dsh-manage-session. On 2026-12-14 pnpm's release-age policy resolved an older release whose engines.dsh rejects 0.3.0-rc.2, while pinned 2.1.8 (core row) passes.",
-      "observed": { "weeklyDownloads": 57620, "npmLatestTag": "2.1.8", "observedAt": "2026-12-14" },
+      "observed": {
+        "weeklyDownloads": 57620,
+        "npmLatestTag": "2.1.8",
+        "observedAt": "2026-12-14"
+      },
       "sourceUrl": "https://www.npmjs.com/package/dsh-manage-session"
     },
     {
@@ -235,8 +337,870 @@
       "role": "control",
       "class": "control-release-age-resolution",
       "selection": "Control: bare-name install of dsh-cost-meter. On 2026-12-14 pnpm's release-age policy resolved an older release whose engines.dsh rejects 0.3.0-rc.2, while pinned 1.9.115 (core row) passes.",
-      "observed": { "weeklyDownloads": 42857, "npmLatestTag": "1.9.115", "observedAt": "2026-12-14" },
+      "observed": {
+        "weeklyDownloads": 42857,
+        "npmLatestTag": "1.9.115",
+        "observedAt": "2026-12-14"
+      },
       "sourceUrl": "https://www.npmjs.com/package/dsh-cost-meter"
+    },
+    {
+      "id": "official-dingtalk",
+      "spec": "@deepseek-ai/dsh-dingtalk@0.3.0-rc.2",
+      "role": "core",
+      "class": "official-connector",
+      "selection": "Official DSH 0.3.0-rc.2 official connector (DingTalk plugin: the official dws CLI with its skills, and sign-in from the Plugins page). Shipped in the 0.3.0-rc.2 bundle set; npm dist-tag latest is stale (0.2.3-alpha.1), so pinned to @0.3.0-rc.2. Weekly downloads snapshot: 1091.",
+      "observed": {
+        "weeklyDownloads": 1091,
+        "npmLatestTag": "0.2.3-alpha.1",
+        "observedAt": "2026-12-15",
+        "latestPublishedAt": "2026-11-22",
+        "pinnedPublishedAt": "2026-12-14"
+      },
+      "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-dingtalk"
+    },
+    {
+      "id": "official-linear",
+      "spec": "@deepseek-ai/dsh-linear@0.3.0-rc.2",
+      "role": "core",
+      "class": "official-connector",
+      "selection": "Official DSH 0.3.0-rc.2 official connector (Linear plugin: Linear's hosted MCP server, authorized through the shared MCP manager). Shipped in the 0.3.0-rc.2 bundle set; npm dist-tag latest is stale (0.2.3-alpha.1), so pinned to @0.3.0-rc.2. Weekly downloads snapshot: 850. Install uses --registry=https://registry.npmjs.org because the configured npmmirror registry did not have 0.3.0-rc.2 at run time.",
+      "observed": {
+        "weeklyDownloads": 850,
+        "npmLatestTag": "0.2.3-alpha.1",
+        "observedAt": "2026-12-15",
+        "latestPublishedAt": "2026-11-22",
+        "pinnedPublishedAt": "2026-12-14"
+      },
+      "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-linear",
+      "installArgs": [
+        "--registry=https://registry.npmjs.org"
+      ]
+    },
+    {
+      "id": "official-subagent-claude-code",
+      "spec": "@deepseek-ai/dsh-subagent-claude-code@0.3.0-rc.2",
+      "role": "core",
+      "class": "official-on-demand",
+      "selection": "Official DSH 0.3.0-rc.2 official on-demand provider bundle (One-shot Claude Code subagent provider over the official Agent SDK). Shipped in the 0.3.0-rc.2 bundle set; npm dist-tag latest is stale (0.0.1-rc.1), so pinned to @0.3.0-rc.2. Weekly downloads snapshot: 21666.",
+      "observed": {
+        "weeklyDownloads": 21666,
+        "npmLatestTag": "0.0.1-rc.1",
+        "observedAt": "2026-12-15",
+        "latestPublishedAt": "2026-08-10",
+        "pinnedPublishedAt": "2026-12-14"
+      },
+      "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-subagent-claude-code"
+    },
+    {
+      "id": "official-session-auto-resume",
+      "spec": "@deepseek-ai/dsh-session-auto-resume@0.3.0-rc.2",
+      "role": "core",
+      "class": "official-optional-bundle",
+      "selection": "Official DSH 0.3.0-rc.2 official optional feature bundle (Resume the Sessions a Host restart interrupted, asking first when the previous Host process stopped soon after starting). Shipped in the 0.3.0-rc.2 bundle set; npm dist-tag latest is stale (0.2.3-alpha.4), so pinned to @0.3.0-rc.2. Weekly downloads snapshot: 40362.",
+      "observed": {
+        "weeklyDownloads": 40362,
+        "npmLatestTag": "0.2.3-alpha.4",
+        "observedAt": "2026-12-15",
+        "latestPublishedAt": "2026-12-05",
+        "pinnedPublishedAt": "2026-12-14"
+      },
+      "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-session-auto-resume"
+    },
+    {
+      "id": "official-im-bundle",
+      "spec": "@deepseek-ai/dsh-im-bundle@0.3.0-rc.2",
+      "role": "core",
+      "class": "official-experimental-bundle",
+      "selection": "Official DSH 0.3.0-rc.2 official experimental feature bundle (Experimental IM automation: Feishu/Lark and QQ bots created from the plugin page, each with its own agent session). Shipped in the 0.3.0-rc.2 bundle set; npm dist-tag latest is stale (0.2.3-alpha.3), so pinned to @0.3.0-rc.2. Weekly downloads snapshot: 1674.",
+      "observed": {
+        "weeklyDownloads": 1674,
+        "npmLatestTag": "0.2.3-alpha.3",
+        "observedAt": "2026-12-15",
+        "latestPublishedAt": "2026-11-28",
+        "pinnedPublishedAt": "2026-12-14"
+      },
+      "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-im-bundle"
+    },
+    {
+      "id": "official-client-ui-sidechat",
+      "spec": "@deepseek-ai/dsh-client-ui-sidechat@0.3.0-rc.2",
+      "role": "core",
+      "class": "official-optional-bundle",
+      "selection": "Official DSH 0.3.0-rc.2 official optional feature bundle (Branch the conversation at its current point into a side conversation that opens in the right Sidebar). Shipped in the 0.3.0-rc.2 bundle set; npm dist-tag latest is stale (0.2.3-alpha.3), so pinned to @0.3.0-rc.2. Weekly downloads snapshot: 9150.",
+      "observed": {
+        "weeklyDownloads": 9150,
+        "npmLatestTag": "0.2.3-alpha.3",
+        "observedAt": "2026-12-15",
+        "latestPublishedAt": "2026-11-28",
+        "pinnedPublishedAt": "2026-12-14"
+      },
+      "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-client-ui-sidechat"
+    },
+    {
+      "id": "official-client-ui-exec-host",
+      "spec": "@deepseek-ai/dsh-client-ui-exec-host@0.3.0-rc.2",
+      "role": "core",
+      "class": "official-optional-bundle",
+      "selection": "Official DSH 0.3.0-rc.2 official optional feature bundle (New Session option that chooses the execution host and directory the Session's tool calls run on). Shipped in the 0.3.0-rc.2 bundle set; npm dist-tag latest is stale (0.3.0-alpha.1), so pinned to @0.3.0-rc.2. Weekly downloads snapshot: 16900.",
+      "observed": {
+        "weeklyDownloads": 16900,
+        "npmLatestTag": "0.3.0-alpha.1",
+        "observedAt": "2026-12-15",
+        "latestPublishedAt": "2026-12-11",
+        "pinnedPublishedAt": "2026-12-14"
+      },
+      "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-client-ui-exec-host"
+    },
+    {
+      "id": "official-client-ui-connectors",
+      "spec": "@deepseek-ai/dsh-client-ui-connectors@0.3.0-rc.2",
+      "role": "core",
+      "class": "official-optional-bundle",
+      "selection": "Official DSH 0.3.0-rc.2 official optional feature bundle (Plugins page tab that lists, installs, and opens the official connectors and manages custom MCP servers). Shipped in the 0.3.0-rc.2 bundle set; npm dist-tag latest is stale (0.2.3-alpha.3), so pinned to @0.3.0-rc.2. Weekly downloads snapshot: 51907.",
+      "observed": {
+        "weeklyDownloads": 51907,
+        "npmLatestTag": "0.2.3-alpha.3",
+        "observedAt": "2026-12-15",
+        "latestPublishedAt": "2026-11-28",
+        "pinnedPublishedAt": "2026-12-14"
+      },
+      "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-client-ui-connectors"
+    },
+    {
+      "id": "official-experimental-terminal-bundle",
+      "spec": "@deepseek-ai/dsh-experimental-terminal-bundle@0.3.0-rc.2",
+      "role": "core",
+      "class": "official-experimental-bundle",
+      "selection": "Official DSH 0.3.0-rc.2 official experimental feature bundle (Let the agent run long-lived commands in terminals you can watch in the sidebar.). Shipped in the 0.3.0-rc.2 bundle set; npm dist-tag latest is stale (0.2.1-alpha.2), so pinned to @0.3.0-rc.2. Weekly downloads snapshot: 407512.",
+      "observed": {
+        "weeklyDownloads": 407512,
+        "npmLatestTag": "0.2.1-alpha.2",
+        "observedAt": "2026-12-15",
+        "latestPublishedAt": "2026-10-09",
+        "pinnedPublishedAt": "2026-12-14"
+      },
+      "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-experimental-terminal-bundle"
+    },
+    {
+      "id": "official-experimental-session-search",
+      "spec": "@deepseek-ai/dsh-experimental-session-search@0.3.0-rc.2",
+      "role": "core",
+      "class": "official-experimental-bundle",
+      "selection": "Official DSH 0.3.0-rc.2 official experimental feature bundle (Give agents tools to search and read earlier sessions from the current workspace.). Shipped in the 0.3.0-rc.2 bundle set; npm dist-tag latest is stale (0.2.1-alpha.2), so pinned to @0.3.0-rc.2. Weekly downloads snapshot: 410013.",
+      "observed": {
+        "weeklyDownloads": 410013,
+        "npmLatestTag": "0.2.1-alpha.2",
+        "observedAt": "2026-12-15",
+        "latestPublishedAt": "2026-10-09",
+        "pinnedPublishedAt": "2026-12-14"
+      },
+      "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-experimental-session-search"
+    },
+    {
+      "id": "official-experimental-session-titles-bundle",
+      "spec": "@deepseek-ai/dsh-experimental-session-titles-bundle@0.3.0-rc.2",
+      "role": "core",
+      "class": "official-experimental-bundle",
+      "selection": "Official DSH 0.3.0-rc.2 official experimental feature bundle (Refresh session titles as new human prompts arrive.). Shipped in the 0.3.0-rc.2 bundle set; npm dist-tag latest is stale (0.2.1-alpha.2), so pinned to @0.3.0-rc.2. Weekly downloads snapshot: 403467.",
+      "observed": {
+        "weeklyDownloads": 403467,
+        "npmLatestTag": "0.2.1-alpha.2",
+        "observedAt": "2026-12-15",
+        "latestPublishedAt": "2026-10-09",
+        "pinnedPublishedAt": "2026-12-14"
+      },
+      "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-experimental-session-titles-bundle"
+    },
+    {
+      "id": "official-experimental-forge-bundle",
+      "spec": "@deepseek-ai/dsh-experimental-forge-bundle@0.3.0-rc.2",
+      "role": "core",
+      "class": "official-experimental-bundle",
+      "selection": "Official DSH 0.3.0-rc.2 official experimental feature bundle (Experimental change request panel and worktree option for Sessions in Git repositories). Shipped in the 0.3.0-rc.2 bundle set; npm dist-tag latest is stale (0.2.2-alpha.2), so pinned to @0.3.0-rc.2. Weekly downloads snapshot: 287574.",
+      "observed": {
+        "weeklyDownloads": 287574,
+        "npmLatestTag": "0.2.2-alpha.2",
+        "observedAt": "2026-12-15",
+        "latestPublishedAt": "2026-10-27",
+        "pinnedPublishedAt": "2026-12-14"
+      },
+      "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-experimental-forge-bundle"
+    },
+    {
+      "id": "official-experimental-tool-worktree",
+      "spec": "@deepseek-ai/dsh-experimental-tool-worktree@0.3.0-rc.2",
+      "role": "core",
+      "class": "official-experimental-bundle",
+      "selection": "Official DSH 0.3.0-rc.2 official experimental feature bundle (Model tool that creates and enters a new Git worktree). Shipped in the 0.3.0-rc.2 bundle set; npm dist-tag latest is stale (0.2.1-alpha.2), so pinned to @0.3.0-rc.2. Weekly downloads snapshot: 404560.",
+      "observed": {
+        "weeklyDownloads": 404560,
+        "npmLatestTag": "0.2.1-alpha.2",
+        "observedAt": "2026-12-15",
+        "latestPublishedAt": "2026-10-09",
+        "pinnedPublishedAt": "2026-12-14"
+      },
+      "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-experimental-tool-worktree"
+    },
+    {
+      "id": "official-experimental-inspector-profile",
+      "spec": "@deepseek-ai/dsh-experimental-inspector-profile@0.3.0-rc.2",
+      "role": "core",
+      "class": "official-experimental-bundle",
+      "selection": "Official DSH 0.3.0-rc.2 official experimental feature bundle (Optional Web bundle for raw Session logs and Chat node inspection). Shipped in the 0.3.0-rc.2 bundle set; npm dist-tag latest is stale (0.2.1-alpha.1), so pinned to @0.3.0-rc.2. Weekly downloads snapshot: 404503.",
+      "observed": {
+        "weeklyDownloads": 404503,
+        "npmLatestTag": "0.2.1-alpha.1",
+        "observedAt": "2026-12-15",
+        "latestPublishedAt": "2026-10-03",
+        "pinnedPublishedAt": "2026-12-14"
+      },
+      "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-experimental-inspector-profile"
+    },
+    {
+      "id": "official-experimental-plugin-market-bundle",
+      "spec": "@deepseek-ai/dsh-experimental-plugin-market-bundle@0.3.0-rc.2",
+      "role": "core",
+      "class": "official-experimental-bundle",
+      "selection": "Official DSH 0.3.0-rc.2 official experimental feature bundle (Experimental custom plugin indexes: a Discover tab that browses and installs bundles from plugin indexes). Shipped in the 0.3.0-rc.2 bundle set; npm dist-tag latest is stale (0.2.1-alpha.4), so pinned to @0.3.0-rc.2. Weekly downloads snapshot: 433719.",
+      "observed": {
+        "weeklyDownloads": 433719,
+        "npmLatestTag": "0.2.1-alpha.4",
+        "observedAt": "2026-12-15",
+        "latestPublishedAt": "2026-10-15",
+        "pinnedPublishedAt": "2026-12-14"
+      },
+      "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-experimental-plugin-market-bundle"
+    },
+    {
+      "id": "official-experimental-auto-review",
+      "spec": "@deepseek-ai/dsh-experimental-auto-review@0.3.0-rc.2",
+      "role": "core",
+      "class": "official-experimental-bundle",
+      "selection": "Official DSH 0.3.0-rc.2 official experimental feature bundle (Per-tool LLM authorization review for the DeepSeek Harness Auto permission preset). Shipped in the 0.3.0-rc.2 bundle set; npm dist-tag latest is stale (0.1.6-alpha.1), so pinned to @0.3.0-rc.2. Weekly downloads snapshot: 628234.",
+      "observed": {
+        "weeklyDownloads": 628234,
+        "npmLatestTag": "0.1.6-alpha.1",
+        "observedAt": "2026-12-15",
+        "latestPublishedAt": "2026-09-15",
+        "pinnedPublishedAt": "2026-12-14"
+      },
+      "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-experimental-auto-review"
+    },
+    {
+      "id": "official-experimental-badge-skill-bundle",
+      "spec": "@deepseek-ai/dsh-experimental-badge-skill-bundle@0.3.0-rc.2",
+      "role": "core",
+      "class": "official-experimental-bundle",
+      "selection": "Official DSH 0.3.0-rc.2 official experimental feature bundle (Let agents add a “powered by dsh” badge to documents, pull requests, and other outputs.). Shipped in the 0.3.0-rc.2 bundle set; npm dist-tag latest is stale (0.2.1-alpha.2), so pinned to @0.3.0-rc.2. Weekly downloads snapshot: 402868.",
+      "observed": {
+        "weeklyDownloads": 402868,
+        "npmLatestTag": "0.2.1-alpha.2",
+        "observedAt": "2026-12-15",
+        "latestPublishedAt": "2026-10-09",
+        "pinnedPublishedAt": "2026-12-14"
+      },
+      "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-experimental-badge-skill-bundle"
+    },
+    {
+      "id": "official-experimental-voice-input-bundle",
+      "spec": "@deepseek-ai/dsh-experimental-voice-input-bundle@0.3.0-rc.2",
+      "role": "core",
+      "class": "official-experimental-bundle",
+      "selection": "Official DSH 0.3.0-rc.2 official experimental feature bundle (Experimental voice input with DeepSeek cloud recognition through a DeepSeek account or API key, and optional local SenseVoice). Shipped in the 0.3.0-rc.2 bundle set; npm dist-tag latest is stale (0.1.7-alpha.1), so pinned to @0.3.0-rc.2. Weekly downloads snapshot: 632125.",
+      "observed": {
+        "weeklyDownloads": 632125,
+        "npmLatestTag": "0.1.7-alpha.1",
+        "observedAt": "2026-12-15",
+        "latestPublishedAt": "2026-09-22",
+        "pinnedPublishedAt": "2026-12-14"
+      },
+      "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-experimental-voice-input-bundle"
+    },
+    {
+      "id": "official-read-aloud-bundle",
+      "spec": "@deepseek-ai/dsh-read-aloud-bundle@0.3.0-rc.2",
+      "role": "core",
+      "class": "official-experimental-bundle",
+      "selection": "Official DSH 0.3.0-rc.2 official experimental feature bundle (Experimental read-aloud of assistant replies with DeepSeek cloud speech synthesis). Shipped in the 0.3.0-rc.2 bundle set; npm dist-tag latest is stale (0.2.3-alpha.3), so pinned to @0.3.0-rc.2. Weekly downloads snapshot: 51851.",
+      "observed": {
+        "weeklyDownloads": 51851,
+        "npmLatestTag": "0.2.3-alpha.3",
+        "observedAt": "2026-12-15",
+        "latestPublishedAt": "2026-11-28",
+        "pinnedPublishedAt": "2026-12-14"
+      },
+      "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-read-aloud-bundle"
+    },
+    {
+      "id": "official-experimental-ralph-bundle",
+      "spec": "@deepseek-ai/dsh-experimental-ralph-bundle@0.3.0-rc.2",
+      "role": "core",
+      "class": "official-experimental-bundle",
+      "selection": "Official DSH 0.3.0-rc.2 official experimental feature bundle (Run explicitly requested repeated work with fresh agents.). Shipped in the 0.3.0-rc.2 bundle set; npm dist-tag latest is stale (0.2.1-alpha.2), so pinned to @0.3.0-rc.2. Weekly downloads snapshot: 403181.",
+      "observed": {
+        "weeklyDownloads": 403181,
+        "npmLatestTag": "0.2.1-alpha.2",
+        "observedAt": "2026-12-15",
+        "latestPublishedAt": "2026-10-09",
+        "pinnedPublishedAt": "2026-12-14"
+      },
+      "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-experimental-ralph-bundle"
+    },
+    {
+      "id": "official-experimental-liveshare",
+      "spec": "@deepseek-ai/dsh-experimental-liveshare@0.3.0-rc.2",
+      "role": "core",
+      "class": "official-experimental-bundle",
+      "selection": "Official DSH 0.3.0-rc.2 official experimental feature bundle (Opt-in LiveShare host bundle: share a Session through a separate Relay at the view or bounded-write tier, with forking and attachment uploads as in...). Shipped in the 0.3.0-rc.2 bundle set; npm dist-tag latest is stale (0.2.2-alpha.2), so pinned to @0.3.0-rc.2. Weekly downloads snapshot: 288573.",
+      "observed": {
+        "weeklyDownloads": 288573,
+        "npmLatestTag": "0.2.2-alpha.2",
+        "observedAt": "2026-12-15",
+        "latestPublishedAt": "2026-10-27",
+        "pinnedPublishedAt": "2026-12-14"
+      },
+      "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-experimental-liveshare"
+    },
+    {
+      "id": "official-experimental-cot-translation-bundle",
+      "spec": "@deepseek-ai/dsh-experimental-cot-translation-bundle@0.3.0-rc.2",
+      "role": "core",
+      "class": "official-experimental-bundle",
+      "selection": "Official DSH 0.3.0-rc.2 official experimental feature bundle (Experimental machine translation of expanded reasoning). Shipped in the 0.3.0-rc.2 bundle set; npm dist-tag latest is stale (0.2.1-alpha.2), so pinned to @0.3.0-rc.2. Weekly downloads snapshot: 404262.",
+      "observed": {
+        "weeklyDownloads": 404262,
+        "npmLatestTag": "0.2.1-alpha.2",
+        "observedAt": "2026-12-15",
+        "latestPublishedAt": "2026-10-09",
+        "pinnedPublishedAt": "2026-12-14"
+      },
+      "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-experimental-cot-translation-bundle"
+    },
+    {
+      "id": "official-office-frame-forwarding-bundle",
+      "spec": "@deepseek-ai/dsh-office-frame-forwarding-bundle@0.3.0-rc.2",
+      "role": "core",
+      "class": "official-experimental-bundle",
+      "selection": "Official DSH 0.3.0-rc.2 official experimental feature bundle (Experimental native read-only Office preview; disabled by default, renders only in Desktop). Shipped in the 0.3.0-rc.2 bundle set; npm dist-tag latest is stale (0.2.3-alpha.3), so pinned to @0.3.0-rc.2. Weekly downloads snapshot: 51340.",
+      "observed": {
+        "weeklyDownloads": 51340,
+        "npmLatestTag": "0.2.3-alpha.3",
+        "observedAt": "2026-12-15",
+        "latestPublishedAt": "2026-11-28",
+        "pinnedPublishedAt": "2026-12-14"
+      },
+      "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-office-frame-forwarding-bundle"
+    },
+    {
+      "id": "official-cua-mcp",
+      "spec": "@deepseek-ai/dsh-cua-mcp@0.3.0-rc.2",
+      "role": "core",
+      "class": "official-optional-bundle",
+      "selection": "Official DSH 0.3.0-rc.2 official optional feature bundle (Computer Use as an MCP stdio server: a dsh profile bundle that exposes cua_run_code to external agent harnesses). Shipped in the 0.3.0-rc.2 bundle set; npm dist-tag latest is stale (0.2.3-alpha.1), so pinned to @0.3.0-rc.2. Weekly downloads snapshot: 56063.",
+      "observed": {
+        "weeklyDownloads": 56063,
+        "npmLatestTag": "0.2.3-alpha.1",
+        "observedAt": "2026-12-15",
+        "latestPublishedAt": "2026-11-22",
+        "pinnedPublishedAt": "2026-12-14"
+      },
+      "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-cua-mcp"
+    },
+    {
+      "id": "community-dshmarket",
+      "spec": "dshmarket@1.88.2",
+      "role": "core",
+      "class": "community-high-download",
+      "selection": "Top-1 community bundle by weekly downloads (204143 weekly, npm search API keywords:dsh-plugin, observed 2026-12-15): Visual plugin market inside DeepSeek Harness — browse, search, and one-click install community plugins. · DSH 可视化插件市场：逛一逛，点一下，装好。. Pinned to observed latest 1.88.2 (published 2026-12-14).",
+      "observed": {
+        "weeklyDownloads": 204143,
+        "npmLatestTag": "1.88.2",
+        "observedAt": "2026-12-15",
+        "latestPublishedAt": "2026-12-14",
+        "pinnedPublishedAt": "2026-12-14"
+      },
+      "sourceUrl": "https://www.npmjs.com/package/dshmarket"
+    },
+    {
+      "id": "community-windows-parallel-mcp",
+      "spec": "dsh-windows-parallel-mcp@0.34.0",
+      "role": "core",
+      "class": "community-high-download",
+      "selection": "Top-2 community bundle by weekly downloads (186304 weekly, npm search API keywords:dsh-plugin, observed 2026-12-15): Drive a Windows window quietly by default and visibly on request: one tool, twenty-one actions (windows, status, click, type, focus, snapshot, scre.... Pinned to observed latest 0.34.0 (published 2026-12-15).",
+      "observed": {
+        "weeklyDownloads": 186304,
+        "npmLatestTag": "0.34.0",
+        "observedAt": "2026-12-15",
+        "latestPublishedAt": "2026-12-15",
+        "pinnedPublishedAt": "2026-12-15"
+      },
+      "sourceUrl": "https://www.npmjs.com/package/dsh-windows-parallel-mcp"
+    },
+    {
+      "id": "community-agent-compare",
+      "spec": "dsh-agent-compare@4.0.0",
+      "role": "core",
+      "class": "community-high-download",
+      "selection": "Top-3 community bundle by weekly downloads (82874 weekly, npm search API keywords:dsh-plugin, observed 2026-12-15): 让同一想法，长出更多实现方案！在 DSH 主对话里比较回答、文件与网页，选风格，盲选或公开对比，再审查采用。Compare 2–6 answers, files or live pages in DeepSeek Harness (DSH) Desktop and Web, then revi.... Pinned to observed latest 4.0.0 (published 2026-12-15).",
+      "observed": {
+        "weeklyDownloads": 82874,
+        "npmLatestTag": "4.0.0",
+        "observedAt": "2026-12-15",
+        "latestPublishedAt": "2026-12-15",
+        "pinnedPublishedAt": "2026-12-15"
+      },
+      "sourceUrl": "https://www.npmjs.com/package/dsh-agent-compare"
+    },
+    {
+      "id": "community-plugin-catalog",
+      "spec": "dsh-plugin-catalog@2026.1215.35449",
+      "role": "core",
+      "class": "community-high-download",
+      "selection": "Top-4 community bundle by weekly downloads (76924 weekly, npm search API keywords:dsh-plugin, observed 2026-12-15): The DeepSeek Harness plugin catalog (15714 entries) · DeepSeek Harness 插件目录. Pinned to observed latest 2026.1215.35449 (published 2026-12-15).",
+      "observed": {
+        "weeklyDownloads": 76924,
+        "npmLatestTag": "2026.1215.35449",
+        "observedAt": "2026-12-15",
+        "latestPublishedAt": "2026-12-15",
+        "pinnedPublishedAt": "2026-12-15"
+      },
+      "sourceUrl": "https://www.npmjs.com/package/dsh-plugin-catalog"
+    },
+    {
+      "id": "community-mcp-connector",
+      "spec": "dsh-mcp-connector@0.2.129",
+      "role": "core",
+      "class": "community-high-download",
+      "selection": "Top-5 community bundle by weekly downloads (68832 weekly, npm search API keywords:dsh-plugin, observed 2026-12-15): MCP Connector for DeepSeek Harness: a data marketplace connecting enterprise, financial, legal, patent and research data. Manage authorization, sea.... Pinned to observed latest 0.2.129 (published 2026-12-14).",
+      "observed": {
+        "weeklyDownloads": 68832,
+        "npmLatestTag": "0.2.129",
+        "observedAt": "2026-12-15",
+        "latestPublishedAt": "2026-12-14",
+        "pinnedPublishedAt": "2026-12-14"
+      },
+      "sourceUrl": "https://www.npmjs.com/package/dsh-mcp-connector"
+    },
+    {
+      "id": "community-pet",
+      "spec": "dsh-pet@0.4.14",
+      "role": "core",
+      "class": "community-high-download",
+      "selection": "Top-6 community bundle by weekly downloads (53682 weekly, npm search API keywords:dsh-plugin, observed 2026-12-15): 吃白饭的蓝色大肥鱼，赖在 DeepSeek Harness 里不走了。平时爱玩魔方、爱吃各种零食、偶尔打个盹，闲不住就在桌面上溜达两圈，被你拖来甩去也照旧赖着；你忙起来它跟着忙前忙后，也会帮你打理余额钱包，闲下来爱碎碎念，还乐意陪你唠两句。. Pinned to observed latest 0.4.14 (published 2026-12-12).",
+      "observed": {
+        "weeklyDownloads": 53682,
+        "npmLatestTag": "0.4.14",
+        "observedAt": "2026-12-15",
+        "latestPublishedAt": "2026-12-12",
+        "pinnedPublishedAt": "2026-12-12"
+      },
+      "sourceUrl": "https://www.npmjs.com/package/dsh-pet"
+    },
+    {
+      "id": "community-mebular",
+      "spec": "@mebular/dsh-plugin@0.3.9",
+      "role": "core",
+      "class": "community-high-download",
+      "selection": "Top-7 community bundle by weekly downloads (45959 weekly, npm search API keywords:dsh-plugin, observed 2026-12-15): Mebular memory, task graph, and shared Console for DeepSeek Harness. | Mebular 为 DeepSeek Harness 提供记忆、任务图与共享 Console。. Pinned to observed latest 0.3.9 (published 2026-12-08).",
+      "observed": {
+        "weeklyDownloads": 45959,
+        "npmLatestTag": "0.3.9",
+        "observedAt": "2026-12-15",
+        "latestPublishedAt": "2026-12-08",
+        "pinnedPublishedAt": "2026-12-08"
+      },
+      "sourceUrl": "https://www.npmjs.com/package/@mebular/dsh-plugin"
+    },
+    {
+      "id": "community-connect-workbuddy",
+      "spec": "dsh-connect-workbuddy@5.40.1",
+      "role": "core",
+      "class": "community-high-download",
+      "selection": "Top-8 community bundle by weekly downloads (41616 weekly, npm search API keywords:dsh-plugin, observed 2026-12-15): 把本机登录的 WorkBuddy 模型（国内版与国际版）接入 DeepSeek Harness：每次刷新按上游目录自动读取每个模型的积分倍率，支持逐模型图片输入开关、多账号切换与账号池自动换号，并提供每日签到、卡片与输入框里的胶囊积分读数等只读积分概览。. Pinned to observed latest 5.40.1 (published 2026-12-15).",
+      "observed": {
+        "weeklyDownloads": 41616,
+        "npmLatestTag": "5.40.1",
+        "observedAt": "2026-12-15",
+        "latestPublishedAt": "2026-12-15",
+        "pinnedPublishedAt": "2026-12-15"
+      },
+      "sourceUrl": "https://www.npmjs.com/package/dsh-connect-workbuddy"
+    },
+    {
+      "id": "community-preset-doctor",
+      "spec": "dsh-preset-doctor@0.9.40",
+      "role": "core",
+      "class": "community-high-download",
+      "selection": "Top-9 community bundle by weekly downloads (38682 weekly, npm search API keywords:dsh-plugin, observed 2026-12-15): Preset doctor for DeepSeek Harness: auto-detects broken agent presets (legacy format, renamed packages, stale config keys) and mechanically repairs.... Pinned to observed latest 0.9.40 (published 2026-12-14).",
+      "observed": {
+        "weeklyDownloads": 38682,
+        "npmLatestTag": "0.9.40",
+        "observedAt": "2026-12-15",
+        "latestPublishedAt": "2026-12-14",
+        "pinnedPublishedAt": "2026-12-14"
+      },
+      "sourceUrl": "https://www.npmjs.com/package/dsh-preset-doctor"
+    },
+    {
+      "id": "community-free-search",
+      "spec": "dsh-free-search@1.2.2",
+      "role": "core",
+      "class": "community-high-download",
+      "selection": "Top-10 community bundle by weekly downloads (38590 weekly, npm search API keywords:dsh-plugin, observed 2026-12-15): Free web search for DeepSeek Harness: 46 engines (Bing/DuckDuckGo/AnySearch/SearXNG/Exa/Tavily/Keenable/Firecrawl/Parallel/Brave/Zhipu/You.com keyl.... Pinned to observed latest 1.2.2 (published 2026-12-15).",
+      "observed": {
+        "weeklyDownloads": 38590,
+        "npmLatestTag": "1.2.2",
+        "observedAt": "2026-12-15",
+        "latestPublishedAt": "2026-12-15",
+        "pinnedPublishedAt": "2026-12-15"
+      },
+      "sourceUrl": "https://www.npmjs.com/package/dsh-free-search"
+    },
+    {
+      "id": "community-progress-union",
+      "spec": "dsh-progress-union@0.26.47",
+      "role": "core",
+      "class": "community-high-download",
+      "selection": "Top-11 community bundle by weekly downloads (31862 weekly, npm search API keywords:dsh-plugin, observed 2026-12-15): 进度结合原型：dsh-progress-board 槽位真相源 × 鲸程 widget 时间/ETA 引擎；向压缩插件暴露只读三层进度锚点（service + HTTP 双平面）；0.6.0 起每回合落一版会话归档（handoff + 重启注入一次）。基于 l3j3y3/dsh-progres.... Pinned to observed latest 0.26.47 (published 2026-12-14).",
+      "observed": {
+        "weeklyDownloads": 31862,
+        "npmLatestTag": "0.26.47",
+        "observedAt": "2026-12-15",
+        "latestPublishedAt": "2026-12-14",
+        "pinnedPublishedAt": "2026-12-14"
+      },
+      "sourceUrl": "https://www.npmjs.com/package/dsh-progress-union"
+    },
+    {
+      "id": "community-mnemon",
+      "spec": "dsh-mnemon@0.5.68",
+      "role": "core",
+      "class": "community-high-download",
+      "selection": "Top-12 community bundle by weekly downloads (30219 weekly, npm search API keywords:dsh-plugin, observed 2026-12-15): Composable, view-based context for DeepSeek Harness. Pluggable sources and strategies, with layered memory and self-evolving skills out of the box.. Pinned to observed latest 0.5.68 (published 2026-12-13).",
+      "observed": {
+        "weeklyDownloads": 30219,
+        "npmLatestTag": "0.5.68",
+        "observedAt": "2026-12-15",
+        "latestPublishedAt": "2026-12-13",
+        "pinnedPublishedAt": "2026-12-13"
+      },
+      "sourceUrl": "https://www.npmjs.com/package/dsh-mnemon"
+    },
+    {
+      "id": "community-archive-manager",
+      "spec": "@michengai/dsh-archive-manager@1.8.3",
+      "role": "core",
+      "class": "community-high-download",
+      "selection": "Top-13 community bundle by weekly downloads (27768 weekly, npm search API keywords:dsh-plugin, observed 2026-12-15): 归档、恢复、收藏和永久删除会话，并诊断损坏的会话日志。 · Archive, restore, favorite, and permanently delete sessions, and diagnose damaged session logs.. Pinned to observed latest 1.8.3 (published 2026-12-14).",
+      "observed": {
+        "weeklyDownloads": 27768,
+        "npmLatestTag": "1.8.3",
+        "observedAt": "2026-12-15",
+        "latestPublishedAt": "2026-12-14",
+        "pinnedPublishedAt": "2026-12-14"
+      },
+      "sourceUrl": "https://www.npmjs.com/package/@michengai/dsh-archive-manager"
+    },
+    {
+      "id": "community-tidy-display",
+      "spec": "dsh-tidy-display@0.9.101",
+      "role": "core",
+      "class": "community-high-download",
+      "selection": "Top-14 community bundle by weekly downloads (27585 weekly, npm search API keywords:dsh-plugin, observed 2026-12-15): One plugin for a calmer DeepSeek Harness: reading view + message rail + smart history loading, for Harness 0.1.0-0.2.1 (all rc).. Pinned to observed latest 0.9.101 (published 2026-12-15).",
+      "observed": {
+        "weeklyDownloads": 27585,
+        "npmLatestTag": "0.9.101",
+        "observedAt": "2026-12-15",
+        "latestPublishedAt": "2026-12-15",
+        "pinnedPublishedAt": "2026-12-15"
+      },
+      "sourceUrl": "https://www.npmjs.com/package/dsh-tidy-display"
+    },
+    {
+      "id": "community-ds-bot",
+      "spec": "ds-bot@0.4.12",
+      "role": "core",
+      "class": "community-high-download",
+      "selection": "Top-15 community bundle by weekly downloads (27499 weekly, npm search API keywords:dsh-plugin, observed 2026-12-15): DS Bot: a team of long-lived Bots for DeepSeek Harness, with Main Bots, Bot-to-Bot messages and group chats. Pinned to observed latest 0.4.12 (published 2026-12-12).",
+      "observed": {
+        "weeklyDownloads": 27499,
+        "npmLatestTag": "0.4.12",
+        "observedAt": "2026-12-15",
+        "latestPublishedAt": "2026-12-12",
+        "pinnedPublishedAt": "2026-12-12"
+      },
+      "sourceUrl": "https://www.npmjs.com/package/ds-bot"
+    },
+    {
+      "id": "community-xmanrui-im",
+      "spec": "@xmanrui/dsh-im@5.14.1",
+      "role": "core",
+      "class": "community-high-download",
+      "selection": "Top-16 community bundle by weekly downloads (26732 weekly, npm search API keywords:dsh-plugin, observed 2026-12-15): 把微信、飞书、企微、钉钉、QQ、Telegram、WhatsApp、Slack、Discord、Matrix接入DSH。 Connect Telegram, WhatsApp, Slack, Discord, Matrix, WeChat, Feishu, WeCom, DingTalk, a.... Pinned to observed latest 5.14.1 (published 2026-12-14).",
+      "observed": {
+        "weeklyDownloads": 26732,
+        "npmLatestTag": "5.14.1",
+        "observedAt": "2026-12-15",
+        "latestPublishedAt": "2026-12-14",
+        "pinnedPublishedAt": "2026-12-14"
+      },
+      "sourceUrl": "https://www.npmjs.com/package/@xmanrui/dsh-im"
+    },
+    {
+      "id": "community-spirit",
+      "spec": "dsh-spirit@0.13.135",
+      "role": "core",
+      "class": "community-high-download",
+      "selection": "Top-17 community bundle by weekly downloads (25609 weekly, npm search API keywords:dsh-plugin, observed 2026-12-15): DSH 生平编年插件：把「事（交付）/ 感（体验）/ 线（里程碑）/ 得知 / 关于这个人」编到同一条时间轴上，带温度（还热着→快淡忘了）；模型步骤前注入「此刻 + 刚发生 + 被勾起 + 暖」。不是事实记忆库，是这条鱼的生平。. Pinned to observed latest 0.13.135 (published 2026-12-15).",
+      "observed": {
+        "weeklyDownloads": 25609,
+        "npmLatestTag": "0.13.135",
+        "observedAt": "2026-12-15",
+        "latestPublishedAt": "2026-12-15",
+        "pinnedPublishedAt": "2026-12-15"
+      },
+      "sourceUrl": "https://www.npmjs.com/package/dsh-spirit"
+    },
+    {
+      "id": "community-skill-mcp-market",
+      "spec": "dsh-skill-mcp-market@0.5.366",
+      "role": "core",
+      "class": "community-high-download",
+      "selection": "Top-18 community bundle by weekly downloads (24411 weekly, npm search API keywords:dsh-plugin, observed 2026-12-15): DSH 技能市场与 MCP 连接器市场：浏览 8 个实时技能源与 2 个 MCP 注册表，一键安装 SKILL.md 技能与 MCP 连接器，装完即刻可用、无需重启。分类可翻到尽头，取不全时如实说明差额与续取进度。SKILL & MCP marketplace for DeepSeek Har.... Pinned to observed latest 0.5.366 (published 2026-12-12).",
+      "observed": {
+        "weeklyDownloads": 24411,
+        "npmLatestTag": "0.5.366",
+        "observedAt": "2026-12-15",
+        "latestPublishedAt": "2026-12-12",
+        "pinnedPublishedAt": "2026-12-12"
+      },
+      "sourceUrl": "https://www.npmjs.com/package/dsh-skill-mcp-market"
+    },
+    {
+      "id": "community-harness-remote",
+      "spec": "ds-harness-remote@0.6.11",
+      "role": "core",
+      "class": "community-high-download",
+      "selection": "Top-19 community bundle by weekly downloads (24307 weekly, npm search API keywords:dsh-plugin, observed 2026-12-15): P2P-based, end-to-end encrypted remote access to DeepSeek Harness, CodeX, Claude Code, Pi, and other workspaces from web and mobile clients.. Pinned to observed latest 0.6.11 (published 2026-12-13).",
+      "observed": {
+        "weeklyDownloads": 24307,
+        "npmLatestTag": "0.6.11",
+        "observedAt": "2026-12-15",
+        "latestPublishedAt": "2026-12-13",
+        "pinnedPublishedAt": "2026-12-13"
+      },
+      "sourceUrl": "https://www.npmjs.com/package/ds-harness-remote"
+    },
+    {
+      "id": "community-paste-dock",
+      "spec": "dsh-paste-dock@0.2.27",
+      "role": "core",
+      "class": "community-high-download",
+      "selection": "Top-20 community bundle by weekly downloads (23909 weekly, npm search API keywords:dsh-plugin, observed 2026-12-15): dsh-paste-dock — DeepSeek Harness 插件:大段文本粘贴自动存为 pastes/*.txt,输入框上方 dock 卡片管理,草稿内只留最小徽标。. Pinned to observed latest 0.2.27 (published 2026-12-14).",
+      "observed": {
+        "weeklyDownloads": 23909,
+        "npmLatestTag": "0.2.27",
+        "observedAt": "2026-12-15",
+        "latestPublishedAt": "2026-12-14",
+        "pinnedPublishedAt": "2026-12-14"
+      },
+      "sourceUrl": "https://www.npmjs.com/package/dsh-paste-dock"
+    },
+    {
+      "id": "community-skills-manager",
+      "spec": "@michengai/dsh-skills-manager@1.5.14",
+      "role": "core",
+      "class": "community-high-download",
+      "selection": "Top-21 community bundle by weekly downloads (23473 weekly, npm search API keywords:dsh-plugin, observed 2026-12-15): DSH Skills Manager — 在 DeepSeek Harness 中统一加载并安全管理本机 Agent Skills · Load and safely manage local Agent Skills in DSH. Pinned to observed latest 1.5.14 (published 2026-12-15).",
+      "observed": {
+        "weeklyDownloads": 23473,
+        "npmLatestTag": "1.5.14",
+        "observedAt": "2026-12-15",
+        "latestPublishedAt": "2026-12-15",
+        "pinnedPublishedAt": "2026-12-15"
+      },
+      "sourceUrl": "https://www.npmjs.com/package/@michengai/dsh-skills-manager"
+    },
+    {
+      "id": "community-cite",
+      "spec": "dsh-cite@0.15.0",
+      "role": "core",
+      "class": "community-high-download",
+      "selection": "Top-22 community bundle by weekly downloads (21456 weekly, npm search API keywords:dsh-plugin, observed 2026-12-15): DeepSeek Harness 学术引文工作台与 6 个 AI 智能体工具：默认「文献引力星图」支持拖拽/指针锚点滚轮缩放、悬停关系提示、500 篇无重叠排布与悬浮 Zettelkasten 索引卡（1 键切排序列表），支持离线 DOI/BibTeX 拖放去重预览、Crossref 核查补全.... Pinned to observed latest 0.15.0 (published 2026-12-13).",
+      "observed": {
+        "weeklyDownloads": 21456,
+        "npmLatestTag": "0.15.0",
+        "observedAt": "2026-12-15",
+        "latestPublishedAt": "2026-12-13",
+        "pinnedPublishedAt": "2026-12-13"
+      },
+      "sourceUrl": "https://www.npmjs.com/package/dsh-cite"
+    },
+    {
+      "id": "community-whale-widget",
+      "spec": "dsh-whale-widget@0.4.3",
+      "role": "core",
+      "class": "community-high-download",
+      "selection": "Top-23 community bundle by weekly downloads (21311 weekly, npm search API keywords:dsh-plugin, observed 2026-12-15): DSH Web 界面右下角的 DeepSeek 余额小鲸鱼挂件:余额/今日已用/峰谷定价、自定义泡泡点击序列(文本/余额/今日/峰谷/图片/随机语句与并列加权选择)、逐行样式与字体、悬浮快捷编辑、音效与每轮消耗、自定义角色/动图/音效、吸附与翻转自定义. Pinned to observed latest 0.4.3 (published 2026-12-15).",
+      "observed": {
+        "weeklyDownloads": 21311,
+        "npmLatestTag": "0.4.3",
+        "observedAt": "2026-12-15",
+        "latestPublishedAt": "2026-12-15",
+        "pinnedPublishedAt": "2026-12-15"
+      },
+      "sourceUrl": "https://www.npmjs.com/package/dsh-whale-widget"
+    },
+    {
+      "id": "community-wallpaper-engine",
+      "spec": "dsh-plugin-wallpaper-engine@1.5.4",
+      "role": "core",
+      "class": "community-high-download",
+      "selection": "Top-24 community bundle by weekly downloads (20914 weekly, npm search API keywords:dsh-plugin, observed 2026-12-15): Wallpaper Engine backgrounds for the DSH web GUI: render your local Wallpaper Engine wallpapers behind the chat — Scene and Web in real time throug.... Pinned to observed latest 1.5.4 (published 2026-12-13).",
+      "observed": {
+        "weeklyDownloads": 20914,
+        "npmLatestTag": "1.5.4",
+        "observedAt": "2026-12-15",
+        "latestPublishedAt": "2026-12-13",
+        "pinnedPublishedAt": "2026-12-13"
+      },
+      "sourceUrl": "https://www.npmjs.com/package/dsh-plugin-wallpaper-engine"
+    },
+    {
+      "id": "community-ops",
+      "spec": "dsh-ops@0.5.8",
+      "role": "core",
+      "class": "community-high-download",
+      "selection": "Top-25 community bundle by weekly downloads (20191 weekly, npm search API keywords:dsh-plugin, observed 2026-12-15): Native file and PTC tools for DSH on Windows x64, Linux x64 and macOS arm64/x64; Windows-only optional Bash payload and host PowerShell integration. Pinned to observed latest 0.5.8 (published 2026-12-15).",
+      "observed": {
+        "weeklyDownloads": 20191,
+        "npmLatestTag": "0.5.8",
+        "observedAt": "2026-12-15",
+        "latestPublishedAt": "2026-12-15",
+        "pinnedPublishedAt": "2026-12-15"
+      },
+      "sourceUrl": "https://www.npmjs.com/package/dsh-ops"
+    },
+    {
+      "id": "community-deep-view",
+      "spec": "deep-view@0.1.2",
+      "role": "core",
+      "class": "community-high-download",
+      "selection": "Top-26 community bundle by weekly downloads (19814 weekly, npm search API keywords:dsh-plugin, observed 2026-12-15): Deep View: interactive views (charts, tables, inputs, answers) in any DeepSeek Harness chat. Pinned to observed latest 0.1.2 (published 2026-11-05).",
+      "observed": {
+        "weeklyDownloads": 19814,
+        "npmLatestTag": "0.1.2",
+        "observedAt": "2026-12-15",
+        "latestPublishedAt": "2026-11-05",
+        "pinnedPublishedAt": "2026-11-05"
+      },
+      "sourceUrl": "https://www.npmjs.com/package/deep-view"
+    },
+    {
+      "id": "community-qqbot",
+      "spec": "@tencent-connect/dsh-qqbot@0.5.6",
+      "role": "core",
+      "class": "community-vendor-connector",
+      "selection": "Vendor-maintained connector (在 QQ 私聊和群聊里直接对话 DeepSeek Harness。 Chat with DeepSeek Harness in QQ private and group chats.); ranked by weekly downloads among community candidates. Pinned to observed latest 0.5.6 (published 2026-12-07).",
+      "observed": {
+        "weeklyDownloads": 7924,
+        "npmLatestTag": "0.5.6",
+        "observedAt": "2026-12-15",
+        "latestPublishedAt": "2026-12-07",
+        "pinnedPublishedAt": "2026-12-07"
+      },
+      "sourceUrl": "https://www.npmjs.com/package/@tencent-connect/dsh-qqbot"
+    },
+    {
+      "id": "perrylink-hcb",
+      "spec": "dsh-hcb@0.14.0",
+      "role": "core",
+      "class": "perrylink-hcb-roster",
+      "selection": "HCB/PerryLink roster evaluated on 0.3.0-rc.2 (> **HCB is the data/gate subproject of [dsh-standards](https://github.com/PerryLink/dsh-standards).** > Rules, checker and ENTRY/FLOW/BOOST definit...). Pinned to observed latest 0.14.0 (published 2026-11-15); weekly downloads snapshot 285.",
+      "observed": {
+        "weeklyDownloads": 285,
+        "npmLatestTag": "0.14.0",
+        "observedAt": "2026-12-15",
+        "latestPublishedAt": "2026-11-15",
+        "pinnedPublishedAt": "2026-11-15"
+      },
+      "sourceUrl": "https://www.npmjs.com/package/dsh-hcb"
+    },
+    {
+      "id": "perrylink-plugin-guide",
+      "spec": "dsh-plugin-guide@0.5.12",
+      "role": "core",
+      "class": "perrylink-hcb-roster",
+      "selection": "HCB/PerryLink roster evaluated on 0.3.0-rc.2 (A practical guide to DSH plugin quality: ENTRY checks, FLOW checks, and BOOST guidance. Community guide; not official, not a certification, not a r...). Pinned to observed latest 0.5.12 (published 2026-11-23); weekly downloads snapshot 1257.",
+      "observed": {
+        "weeklyDownloads": 1257,
+        "npmLatestTag": "0.5.12",
+        "observedAt": "2026-12-15",
+        "latestPublishedAt": "2026-11-23",
+        "pinnedPublishedAt": "2026-11-23"
+      },
+      "sourceUrl": "https://www.npmjs.com/package/dsh-plugin-guide"
+    },
+    {
+      "id": "perrylink-locator",
+      "spec": "dsh-locator@0.22.3",
+      "role": "core",
+      "class": "perrylink-hcb-roster",
+      "selection": "HCB/PerryLink roster evaluated on 0.3.0-rc.2 (Whole-disk, millisecond file search for DeepSeek Harness without Everything: a self-built cross-platform index, an Everything-style query language,...). Pinned to observed latest 0.22.3 (published 2026-11-22); weekly downloads snapshot 1685.",
+      "observed": {
+        "weeklyDownloads": 1685,
+        "npmLatestTag": "0.22.3",
+        "observedAt": "2026-12-15",
+        "latestPublishedAt": "2026-11-22",
+        "pinnedPublishedAt": "2026-11-22"
+      },
+      "sourceUrl": "https://www.npmjs.com/package/dsh-locator"
+    },
+    {
+      "id": "perrylink-permission-rules",
+      "spec": "dsh-permission-rules@0.8.17",
+      "role": "core",
+      "class": "perrylink-hcb-roster",
+      "selection": "HCB/PerryLink roster evaluated on 0.3.0-rc.2 (Declarative Claude Code-style permission rules plus a Codex-style process-level network policy for DeepSeek Harness: ordered allow/deny/ask rules w...). Pinned to observed latest 0.8.17 (published 2026-12-15); weekly downloads snapshot 1772.",
+      "observed": {
+        "weeklyDownloads": 1772,
+        "npmLatestTag": "0.8.17",
+        "observedAt": "2026-12-15",
+        "latestPublishedAt": "2026-12-15",
+        "pinnedPublishedAt": "2026-12-15"
+      },
+      "sourceUrl": "https://www.npmjs.com/package/dsh-permission-rules"
+    },
+    {
+      "id": "perrylink-mcp-panel",
+      "spec": "dsh-mcp-panel@0.6.46",
+      "role": "core",
+      "class": "perrylink-hcb-roster",
+      "selection": "HCB/PerryLink roster evaluated on 0.3.0-rc.2 (MCP management console for the official DeepSeek Harness MCP client: /mcp command with health diagnostics and pipeline trial calls, a Settings MCP ...). Pinned to observed latest 0.6.46 (published 2026-12-15); weekly downloads snapshot 2642.",
+      "observed": {
+        "weeklyDownloads": 2642,
+        "npmLatestTag": "0.6.46",
+        "observedAt": "2026-12-15",
+        "latestPublishedAt": "2026-12-15",
+        "pinnedPublishedAt": "2026-12-15"
+      },
+      "sourceUrl": "https://www.npmjs.com/package/dsh-mcp-panel"
+    },
+    {
+      "id": "perrylink-session-sync",
+      "spec": "dsh-session-sync@0.3.18",
+      "role": "core",
+      "class": "perrylink-hcb-roster",
+      "selection": "HCB/PerryLink roster evaluated on 0.3.0-rc.2 (Cross-device sync for DeepSeek Harness sessions: a dedicated git mirror of the session store, append-only three-way merge with keep-both + fork con...). Pinned to observed latest 0.3.18 (published 2026-12-15); weekly downloads snapshot 1427.",
+      "observed": {
+        "weeklyDownloads": 1427,
+        "npmLatestTag": "0.3.18",
+        "observedAt": "2026-12-15",
+        "latestPublishedAt": "2026-12-15",
+        "pinnedPublishedAt": "2026-12-15"
+      },
+      "sourceUrl": "https://www.npmjs.com/package/dsh-session-sync"
     }
   ]
 }

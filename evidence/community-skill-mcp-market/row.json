@@ -1,0 +1,115 @@
+{
+  "id": "community-skill-mcp-market",
+  "role": "core",
+  "class": "community-high-download",
+  "spec": "dsh-skill-mcp-market@0.5.366",
+  "name": "dsh-skill-mcp-market",
+  "requestedVersion": "0.5.366",
+  "selection": "Top-18 community bundle by weekly downloads (24411 weekly, npm search API keywords:dsh-plugin, observed 2026-12-15): DSH 技能市场与 MCP 连接器市场：浏览 8 个实时技能源与 2 个 MCP 注册表，一键安装 SKILL.md 技能与 MCP 连接器，装完即刻可用、无需重启。分类可翻到尽头，取不全时如实说明差额与续取进度。SKILL & MCP marketplace for DeepSeek Har.... Pinned to observed latest 0.5.366 (published 2026-12-12).",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/dsh-skill-mcp-market",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-15T10:25:00.983Z",
+  "resolved": {
+    "name": "dsh-skill-mcp-market",
+    "version": "0.5.366",
+    "description": "DSH 技能市场与 MCP 连接器市场：浏览 8 个实时技能源与 2 个 MCP 注册表，一键安装 SKILL.md 技能与 MCP 连接器，装完即刻可用、无需重启。分类可翻到尽头，取不全时如实说明差额与续取进度。SKILL & MCP marketplace for DeepSeek Harness — browse 8 live sources and MCP registries, install skills and connectors instantly, no restart needed.",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {},
+    "dshPeers": {},
+    "dependencySpec": "0.5.366",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "dsh-skill-mcp-market"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 1243,
+    "command": "/tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-skill-mcp-market@0.5.366",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 136,
+    "layerPresent": true,
+    "layerLine": 1420,
+    "layerHeader": "# == dsh-skill-mcp-market",
+    "pluginRowMatches": 1,
+    "bundleDeclared": true,
+    "sha256": "40c8e64bc33b76bc4add6ff9560ecc8e0e08293d707571c65a70979b073ed07b",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 1506,
+    "durationMs": 3148,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:46053/?token=[REDACTED]",
+    "sha256": "63c5008fc80eed1d6b58de3a59e10cd144ac9dec106c57a2203dfdfb1ae3b88f",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/community-skill-mcp-market/install.log",
+      "sha256": "e6023c1515da618386c85bddc797b7360b2ed053550d61351c94da8e7dc7d67d",
+      "bytes": 592
+    },
+    "profilePackageJson": {
+      "file": "evidence/community-skill-mcp-market/profile-package.json",
+      "sha256": "372ffe272c57a6d6fd2dbfb26fbb74335f0e078afb005d6b1ab279eb39837a32",
+      "bytes": 280
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/community-skill-mcp-market/pnpm-workspace.yaml",
+      "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+      "bytes": 61
+    },
+    "pluginPackageJson": {
+      "file": "evidence/community-skill-mcp-market/plugin-package.json",
+      "sha256": "83e848e1700a75b32b191b8d5bbc241686b2602829dcbc08ff7b9f12896e3656",
+      "bytes": 7378
+    },
+    "dumpConfig": {
+      "file": "evidence/community-skill-mcp-market/dump-config.yml",
+      "sha256": "40c8e64bc33b76bc4add6ff9560ecc8e0e08293d707571c65a70979b073ed07b",
+      "bytes": 51068
+    },
+    "bootLog": {
+      "file": "evidence/community-skill-mcp-market/boot.log",
+      "sha256": "63c5008fc80eed1d6b58de3a59e10cd144ac9dec106c57a2203dfdfb1ae3b88f",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 158,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-15T10:25:05.692Z",
+  "evidenceDigest": "d7b044b53f4913956c937ee1ad286a834ad543727a1d15ca815ff6437ee69d2b"
+}

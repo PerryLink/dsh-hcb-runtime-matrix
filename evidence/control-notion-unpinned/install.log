@@ -1,5 +1,5 @@
-$ /tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh plugin --profile hcb add @deepseek-ai/dsh-notion
-exit=0 timedOut=false durationMs=445
+$ /tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add @deepseek-ai/dsh-notion
+exit=0 timedOut=false durationMs=456
 --- stdout ---
 Progress: resolved 0, reused 1, downloaded 0, added 0
 Packages are hard linked from the content-addressable store to the virtual store.
@@ -13,6 +13,6 @@ Progress: resolved 4, reused 4, downloaded 0, added 4, done
 dependencies:
 + @deepseek-ai/dsh-notion 0.2.3-alpha.1
 
-Done in 36ms using pnpm v12.21.0
+Done in 28ms using pnpm v12.21.0
 
 --- stderr ---

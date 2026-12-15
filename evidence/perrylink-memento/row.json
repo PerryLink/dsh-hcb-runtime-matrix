@@ -11,7 +11,7 @@
   "buildPolicy": {
     "allowBuilds": []
   },
-  "startedAt": "2026-12-14T15:33:08.261Z",
+  "startedAt": "2026-12-15T10:21:07.084Z",
   "resolved": {
     "name": "dsh-memento",
     "version": "0.5.35",
@@ -40,8 +40,8 @@
     "exitCode": 0,
     "signal": null,
     "timedOut": false,
-    "durationMs": 448,
-    "command": "/tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-memento@0.5.35",
+    "durationMs": 704,
+    "command": "/tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-memento@0.5.35",
     "allowBuilds": [],
     "attemptedVersion": null,
     "blockedBuildScripts": [],
@@ -52,7 +52,7 @@
     "exitCode": 0,
     "signal": null,
     "timedOut": false,
-    "durationMs": 154,
+    "durationMs": 158,
     "layerPresent": true,
     "layerLine": 1420,
     "layerHeader": "# == dsh-memento",
@@ -64,13 +64,13 @@
   "boot": {
     "status": "ok",
     "phase": "settled",
-    "startupMs": 1895,
-    "durationMs": 3558,
+    "startupMs": 2017,
+    "durationMs": 3680,
     "exitCode": 0,
     "exitSignal": null,
     "forcedKill": false,
-    "startupUrl": "http://127.0.0.1:45187/?token=[REDACTED]",
-    "sha256": "aac467a3a7f23916970c700d3686f700c09e76920c967684a7bbc3dd3b2f4ceb",
+    "startupUrl": "http://127.0.0.1:45775/?token=[REDACTED]",
+    "sha256": "12f83556f050aeb8ccb19bd2fcf292c9c3c0a17089a958bce8294d56f7065523",
     "diagnostics": null,
     "error": null
   },
@@ -82,7 +82,7 @@
   "evidence": {
     "installLog": {
       "file": "evidence/perrylink-memento/install.log",
-      "sha256": "357ee21c50798834e82e9d59577c414ff6777459110888ac234b0082712d3ed0",
+      "sha256": "85ec1ad3e01627b4b63da0378da6a072768b0699118c939b1e42a6f70a6033dc",
       "bytes": 651
     },
     "profilePackageJson": {
@@ -107,7 +107,7 @@
     },
     "bootLog": {
       "file": "evidence/perrylink-memento/boot.log",
-      "sha256": "aac467a3a7f23916970c700d3686f700c09e76920c967684a7bbc3dd3b2f4ceb",
+      "sha256": "12f83556f050aeb8ccb19bd2fcf292c9c3c0a17089a958bce8294d56f7065523",
       "bytes": 219
     }
   },
@@ -115,10 +115,10 @@
     "profileInit": {
       "exitCode": 0,
       "timedOut": false,
-      "durationMs": 155,
+      "durationMs": 156,
       "error": null
     }
   },
-  "finishedAt": "2026-12-14T15:33:12.631Z",
-  "evidenceDigest": "ebba01ecd18a7d29f361062a1846b520dc50d5ac9c422a06a0b5966c81200612"
+  "finishedAt": "2026-12-15T10:21:11.834Z",
+  "evidenceDigest": "b8be9e738dd5d474cbb911a7d7e5651dfeeb37a31dc549e815c89a910c71b083"
 }

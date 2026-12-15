@@ -1,0 +1,117 @@
+{
+  "id": "official-im-bundle",
+  "role": "core",
+  "class": "official-experimental-bundle",
+  "spec": "@deepseek-ai/dsh-im-bundle@0.3.0-rc.2",
+  "name": "@deepseek-ai/dsh-im-bundle",
+  "requestedVersion": "0.3.0-rc.2",
+  "selection": "Official DSH 0.3.0-rc.2 official experimental feature bundle (Experimental IM automation: Feishu/Lark and QQ bots created from the plugin page, each with its own agent session). Shipped in the 0.3.0-rc.2 bundle set; npm dist-tag latest is stale (0.2.3-alpha.3), so pinned to @0.3.0-rc.2. Weekly downloads snapshot: 1674.",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-im-bundle",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-15T10:21:50.692Z",
+  "resolved": {
+    "name": "@deepseek-ai/dsh-im-bundle",
+    "version": "0.3.0-rc.2",
+    "description": "Experimental IM automation: Feishu/Lark and QQ bots created from the plugin page, each with its own agent session",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {},
+    "dshPeers": {},
+    "dependencySpec": "0.3.0-rc.2",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "@deepseek-ai/dsh-im-bundle"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 1584,
+    "command": "/tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add @deepseek-ai/dsh-im-bundle@0.3.0-rc.2",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 176,
+    "layerPresent": true,
+    "layerLine": 1420,
+    "layerHeader": "# == @deepseek-ai/dsh-im-bundle",
+    "pluginRowMatches": 0,
+    "bundleDeclared": true,
+    "sha256": "db62ba781eddbfa8ff7713bd98991fb33f326f47a794909468fd28f70c5a40ba",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 2396,
+    "durationMs": 4079,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:45551/?token=[REDACTED]",
+    "sha256": "08446c5ee1f1a94e5e7530b8f6f890204e7fd22db53dbb37abb99a1fb57929c7",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [
+    "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/official-im-bundle/install.log",
+      "sha256": "d2634edbdb97011d8dd62af11f6de50f47bc5dc345b965a42f7e57681063206b",
+      "bytes": 778
+    },
+    "profilePackageJson": {
+      "file": "evidence/official-im-bundle/profile-package.json",
+      "sha256": "8b7cad8bbe69f3f262bc9d77ca1386e889183d3637b083c1a089144b08478d6f",
+      "bytes": 295
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/official-im-bundle/pnpm-workspace.yaml",
+      "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+      "bytes": 61
+    },
+    "pluginPackageJson": {
+      "file": "evidence/official-im-bundle/plugin-package.json",
+      "sha256": "5730236c151e676bdb5673725af2f42f5be2637c7adccdeedd30de6a12a24eec",
+      "bytes": 2849
+    },
+    "dumpConfig": {
+      "file": "evidence/official-im-bundle/dump-config.yml",
+      "sha256": "db62ba781eddbfa8ff7713bd98991fb33f326f47a794909468fd28f70c5a40ba",
+      "bytes": 51687
+    },
+    "bootLog": {
+      "file": "evidence/official-im-bundle/boot.log",
+      "sha256": "08446c5ee1f1a94e5e7530b8f6f890204e7fd22db53dbb37abb99a1fb57929c7",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 140,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-15T10:21:56.703Z",
+  "evidenceDigest": "4fc58b915d536ec2051fa9ce2d53ba0c4ad74272f16f808df8166ece98b20721"
+}

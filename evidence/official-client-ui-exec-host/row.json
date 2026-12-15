@@ -1,0 +1,119 @@
+{
+  "id": "official-client-ui-exec-host",
+  "role": "core",
+  "class": "official-optional-bundle",
+  "spec": "@deepseek-ai/dsh-client-ui-exec-host@0.3.0-rc.2",
+  "name": "@deepseek-ai/dsh-client-ui-exec-host",
+  "requestedVersion": "0.3.0-rc.2",
+  "selection": "Official DSH 0.3.0-rc.2 official optional feature bundle (New Session option that chooses the execution host and directory the Session's tool calls run on). Shipped in the 0.3.0-rc.2 bundle set; npm dist-tag latest is stale (0.3.0-alpha.1), so pinned to @0.3.0-rc.2. Weekly downloads snapshot: 16900.",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-client-ui-exec-host",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-15T10:22:02.484Z",
+  "resolved": {
+    "name": "@deepseek-ai/dsh-client-ui-exec-host",
+    "version": "0.3.0-rc.2",
+    "description": "New Session option that chooses the execution host and directory the Session's tool calls run on",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {},
+    "dshPeers": {
+      "@deepseek-ai/dsh-error": "0.3.0-rc.2"
+    },
+    "dependencySpec": "0.3.0-rc.2",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "@deepseek-ai/dsh-client-ui-exec-host"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 568,
+    "command": "/tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add @deepseek-ai/dsh-client-ui-exec-host@0.3.0-rc.2",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 198,
+    "layerPresent": true,
+    "layerLine": 1420,
+    "layerHeader": "# == @deepseek-ai/dsh-client-ui-exec-host",
+    "pluginRowMatches": 1,
+    "bundleDeclared": true,
+    "sha256": "24164b159c80b3af00398209ff168718fc4ad9368397cbe7132083399f848a16",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 1834,
+    "durationMs": 3498,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:45973/?token=[REDACTED]",
+    "sha256": "02d99e9a4150a3fc47fe355404aed7cc831abc9085422251eeba1ffde2b25520",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [
+    "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/official-client-ui-exec-host/install.log",
+      "sha256": "2957da9ed8fc5c78011953bda6f4dc83295eb78a5aa22b4adb990fad6b5c875e",
+      "bytes": 737
+    },
+    "profilePackageJson": {
+      "file": "evidence/official-client-ui-exec-host/profile-package.json",
+      "sha256": "88b86a3872983f0d0116a38627534f08d6fd8147d82c0ff180aecae2f53e4356",
+      "bytes": 315
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/official-client-ui-exec-host/pnpm-workspace.yaml",
+      "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+      "bytes": 61
+    },
+    "pluginPackageJson": {
+      "file": "evidence/official-client-ui-exec-host/plugin-package.json",
+      "sha256": "cb9f01f20c15fe50ac9a722f07ddf7fb4a38eb388dc7520047669dd54c13736e",
+      "bytes": 3613
+    },
+    "dumpConfig": {
+      "file": "evidence/official-client-ui-exec-host/dump-config.yml",
+      "sha256": "24164b159c80b3af00398209ff168718fc4ad9368397cbe7132083399f848a16",
+      "bytes": 51228
+    },
+    "bootLog": {
+      "file": "evidence/official-client-ui-exec-host/boot.log",
+      "sha256": "02d99e9a4150a3fc47fe355404aed7cc831abc9085422251eeba1ffde2b25520",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 198,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-15T10:22:06.975Z",
+  "evidenceDigest": "b28c6a70f53984059571ba18028597f17bc50177fee7c6d2b48c9134a06f3e46"
+}

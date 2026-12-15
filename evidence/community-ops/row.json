@@ -1,0 +1,120 @@
+{
+  "id": "community-ops",
+  "role": "core",
+  "class": "community-high-download",
+  "spec": "dsh-ops@0.5.8",
+  "name": "dsh-ops",
+  "requestedVersion": "0.5.8",
+  "selection": "Top-25 community bundle by weekly downloads (20191 weekly, npm search API keywords:dsh-plugin, observed 2026-12-15): Native file and PTC tools for DSH on Windows x64, Linux x64 and macOS arm64/x64; Windows-only optional Bash payload and host PowerShell integration. Pinned to observed latest 0.5.8 (published 2026-12-15).",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/dsh-ops",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-15T10:25:38.589Z",
+  "resolved": {
+    "name": "dsh-ops",
+    "version": "0.5.8",
+    "description": "Native file and PTC tools for DSH on Windows x64, Linux x64 and macOS arm64/x64; Windows-only optional Bash payload and host PowerShell integration",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {
+      "node": "^24.22.3 || >=26.13.1",
+      "dsh": "0.3.0-alpha.1 || 0.3.0-rc.1 || 0.3.0-rc.2"
+    },
+    "dshPeers": {
+      "@deepseek-ai/dsh": "0.3.0-alpha.1 || 0.3.0-rc.1 || 0.3.0-rc.2"
+    },
+    "dependencySpec": "0.5.8",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "dsh-ops"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 517,
+    "command": "/tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-ops@0.5.8",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 152,
+    "layerPresent": true,
+    "layerLine": 1420,
+    "layerHeader": "# == dsh-ops",
+    "pluginRowMatches": 1,
+    "bundleDeclared": true,
+    "sha256": "a3cf42fcfed91d74eb6f3bac9766e774a349354b8135e1d558f3320ef273930d",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 1929,
+    "durationMs": 3578,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:45537/?token=[REDACTED]",
+    "sha256": "edf4af97caa1f8c72718704d18c0e0b40446fc461e8a97387bdfbfb6e7c83066",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/community-ops/install.log",
+      "sha256": "dbf9f0f534f721c572e114d8b6884e5b382d8fda1109f0f12517f60387fb8eb0",
+      "bytes": 663
+    },
+    "profilePackageJson": {
+      "file": "evidence/community-ops/profile-package.json",
+      "sha256": "98ecc8da508247a6d8efecd2ff9b9fe6281e5a575054c11836712b1f2800d662",
+      "bytes": 252
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/community-ops/pnpm-workspace.yaml",
+      "sha256": "f6bb17866d169ea5ff65a701604f1458a0f902260b9daf39ecc094777cddae82",
+      "bytes": 105
+    },
+    "pluginPackageJson": {
+      "file": "evidence/community-ops/plugin-package.json",
+      "sha256": "ba7ffbe68de15fda1171ccfe78ddfe3ed1a66775e526e322b0dd358d676c5867",
+      "bytes": 12858
+    },
+    "dumpConfig": {
+      "file": "evidence/community-ops/dump-config.yml",
+      "sha256": "a3cf42fcfed91d74eb6f3bac9766e774a349354b8135e1d558f3320ef273930d",
+      "bytes": 52295
+    },
+    "bootLog": {
+      "file": "evidence/community-ops/boot.log",
+      "sha256": "edf4af97caa1f8c72718704d18c0e0b40446fc461e8a97387bdfbfb6e7c83066",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 146,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-15T10:25:43.018Z",
+  "evidenceDigest": "c0510c8a63ee9da1a477e3f1ca1a635eefbfddd3680acc099bb5d347832f7528"
+}

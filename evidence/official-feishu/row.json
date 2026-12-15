@@ -13,7 +13,7 @@
       "@larksuite/cli"
     ]
   },
-  "startedAt": "2026-12-14T15:31:39.325Z",
+  "startedAt": "2026-12-15T10:19:29.797Z",
   "resolved": {
     "name": "@deepseek-ai/dsh-feishu",
     "version": "0.3.0-rc.2",
@@ -39,8 +39,8 @@
     "exitCode": 0,
     "signal": null,
     "timedOut": false,
-    "durationMs": 506,
-    "command": "/tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh plugin --profile hcb add @deepseek-ai/dsh-feishu@0.3.0-rc.2 --allow-build=@larksuite/cli",
+    "durationMs": 647,
+    "command": "/tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add @deepseek-ai/dsh-feishu@0.3.0-rc.2 --allow-build=@larksuite/cli",
     "allowBuilds": [
       "@larksuite/cli"
     ],
@@ -53,7 +53,7 @@
     "exitCode": 0,
     "signal": null,
     "timedOut": false,
-    "durationMs": 254,
+    "durationMs": 158,
     "layerPresent": true,
     "layerLine": 1420,
     "layerHeader": "# == @deepseek-ai/dsh-feishu",
@@ -65,13 +65,13 @@
   "boot": {
     "status": "ok",
     "phase": "settled",
-    "startupMs": 2515,
-    "durationMs": 4200,
+    "startupMs": 2116,
+    "durationMs": 3863,
     "exitCode": 0,
     "exitSignal": null,
     "forcedKill": false,
-    "startupUrl": "http://127.0.0.1:45879/?token=[REDACTED]",
-    "sha256": "68389db9d50e7ba1c27e365e8b2aaece9268e75c018c6a9ecca4354884af1118",
+    "startupUrl": "http://127.0.0.1:45493/?token=[REDACTED]",
+    "sha256": "86e1f5670eebe706ed09e520a9ce4167250cd6af119326637ff555c662b803d8",
     "diagnostics": null,
     "error": null
   },
@@ -84,8 +84,8 @@
   "evidence": {
     "installLog": {
       "file": "evidence/official-feishu/install.log",
-      "sha256": "bb09521d701cb345fd0f811770cc0f5e8165a20981803add124884edffccd842",
-      "bytes": 1079
+      "sha256": "451d2ac1e52053febf51f554c5a895f7ee7913b79c5c20150d71eeeb8a0e76b5",
+      "bytes": 822
     },
     "profilePackageJson": {
       "file": "evidence/official-feishu/profile-package.json",
@@ -94,8 +94,8 @@
     },
     "profilePnpmWorkspace": {
       "file": "evidence/official-feishu/pnpm-workspace.yaml",
-      "sha256": "df522dd0d581e5a1f18c658576f0796e7024f69b989aa1e9c29e53a761f8c036",
-      "bytes": 252
+      "sha256": "ae9acc6e34e3fa7599fbdb23e66b575bc6c2475d1447443015162cfebf1ce1a4",
+      "bytes": 99
     },
     "pluginPackageJson": {
       "file": "evidence/official-feishu/plugin-package.json",
@@ -109,7 +109,7 @@
     },
     "bootLog": {
       "file": "evidence/official-feishu/boot.log",
-      "sha256": "68389db9d50e7ba1c27e365e8b2aaece9268e75c018c6a9ecca4354884af1118",
+      "sha256": "86e1f5670eebe706ed09e520a9ce4167250cd6af119326637ff555c662b803d8",
       "bytes": 219
     }
   },
@@ -117,10 +117,10 @@
     "profileInit": {
       "exitCode": 0,
       "timedOut": false,
-      "durationMs": 224,
+      "durationMs": 156,
       "error": null
     }
   },
-  "finishedAt": "2026-12-14T15:31:44.584Z",
-  "evidenceDigest": "77f464ca5f5f34301b5915eab17e761e1cdb3b8c95611dcd29a8e7e099d5d771"
+  "finishedAt": "2026-12-15T10:19:34.666Z",
+  "evidenceDigest": "7cf25f05f02079f338ec9f5c42dff8bf44e8ab0e47dc62a184551916e698ba49"
 }

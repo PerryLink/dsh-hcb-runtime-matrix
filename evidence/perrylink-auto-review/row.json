@@ -11,7 +11,7 @@
   "buildPolicy": {
     "allowBuilds": []
   },
-  "startedAt": "2026-12-14T15:33:03.794Z",
+  "startedAt": "2026-12-15T10:21:01.972Z",
   "resolved": {
     "name": "dsh-auto-review",
     "version": "0.15.6",
@@ -50,8 +50,8 @@
     "exitCode": 0,
     "signal": null,
     "timedOut": false,
-    "durationMs": 511,
-    "command": "/tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-auto-review@0.15.6",
+    "durationMs": 653,
+    "command": "/tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-auto-review@0.15.6",
     "allowBuilds": [],
     "attemptedVersion": null,
     "blockedBuildScripts": [],
@@ -62,7 +62,7 @@
     "exitCode": 0,
     "signal": null,
     "timedOut": false,
-    "durationMs": 153,
+    "durationMs": 176,
     "layerPresent": true,
     "layerLine": 1420,
     "layerHeader": "# == dsh-auto-review",
@@ -74,13 +74,13 @@
   "boot": {
     "status": "ok",
     "phase": "settled",
-    "startupMs": 1922,
-    "durationMs": 3575,
+    "startupMs": 1934,
+    "durationMs": 3619,
     "exitCode": 0,
     "exitSignal": null,
     "forcedKill": false,
-    "startupUrl": "http://127.0.0.1:46389/?token=[REDACTED]",
-    "sha256": "7bb6986bae88570c3cd8653d0af6d50716480a642847e36cdfe0902d1229e0d7",
+    "startupUrl": "http://127.0.0.1:45035/?token=[REDACTED]",
+    "sha256": "ff085d0a448dfdd1b68eeafe2003ad0eeadc6a5c90f6d3b0413b8be6dea9914d",
     "diagnostics": null,
     "error": null
   },
@@ -92,7 +92,7 @@
   "evidence": {
     "installLog": {
       "file": "evidence/perrylink-auto-review/install.log",
-      "sha256": "4817de6c233b9ee8ca016dd57cf03566c1d0141a2bfcbd6317dada6f7be4411b",
+      "sha256": "e5e8f011293b50a84ebaa28a69d32370d592343735207fabe325c0a1a380a22f",
       "bytes": 661
     },
     "profilePackageJson": {
@@ -117,7 +117,7 @@
     },
     "bootLog": {
       "file": "evidence/perrylink-auto-review/boot.log",
-      "sha256": "7bb6986bae88570c3cd8653d0af6d50716480a642847e36cdfe0902d1229e0d7",
+      "sha256": "ff085d0a448dfdd1b68eeafe2003ad0eeadc6a5c90f6d3b0413b8be6dea9914d",
       "bytes": 219
     }
   },
@@ -125,10 +125,10 @@
     "profileInit": {
       "exitCode": 0,
       "timedOut": false,
-      "durationMs": 156,
+      "durationMs": 155,
       "error": null
     }
   },
-  "finishedAt": "2026-12-14T15:33:08.244Z",
-  "evidenceDigest": "f2d1976ddf96812deb5f73418b33ac15ded7def4b57e2798e439a4b3fb117bf0"
+  "finishedAt": "2026-12-15T10:21:07.063Z",
+  "evidenceDigest": "6b2736d281982670ccbc960f058061ddd71c5ff189c7e3aca22357438c8e1ab4"
 }

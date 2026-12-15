@@ -11,7 +11,7 @@
   "buildPolicy": {
     "allowBuilds": []
   },
-  "startedAt": "2026-12-14T15:32:41.057Z",
+  "startedAt": "2026-12-15T10:20:30.661Z",
   "resolved": {
     "name": "dsh-prime-memory",
     "version": "0.32.2",
@@ -46,8 +46,8 @@
     "exitCode": 0,
     "signal": null,
     "timedOut": false,
-    "durationMs": 486,
-    "command": "/tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-prime-memory@0.32.2",
+    "durationMs": 1754,
+    "command": "/tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-prime-memory@0.32.2",
     "allowBuilds": [],
     "attemptedVersion": null,
     "blockedBuildScripts": [],
@@ -58,7 +58,7 @@
     "exitCode": 0,
     "signal": null,
     "timedOut": false,
-    "durationMs": 165,
+    "durationMs": 150,
     "layerPresent": true,
     "layerLine": 1420,
     "layerHeader": "# == dsh-prime-memory",
@@ -70,13 +70,13 @@
   "boot": {
     "status": "ok",
     "phase": "settled",
-    "startupMs": 2336,
-    "durationMs": 3999,
+    "startupMs": 2204,
+    "durationMs": 3919,
     "exitCode": 0,
     "exitSignal": null,
     "forcedKill": false,
-    "startupUrl": "http://127.0.0.1:46217/?token=[REDACTED]",
-    "sha256": "7def7cf9ff47c7f463b6e7e5dd993dd2f8db207d9d6c646c9ca99f8fd7d5a442",
+    "startupUrl": "http://127.0.0.1:46227/?token=[REDACTED]",
+    "sha256": "b387423c6ddd79c596bd1c8b888b260634d7942cbd221e132bd8010e48beb1f0",
     "diagnostics": null,
     "error": null
   },
@@ -88,8 +88,8 @@
   "evidence": {
     "installLog": {
       "file": "evidence/community-prime-memory/install.log",
-      "sha256": "347f80ecc83c8e1e0c18b7a1a82e90d25de80542e59aec87c4c273c70c48fbe1",
-      "bytes": 675
+      "sha256": "ab8467cb5f32175423cff03da672d77cc088c7a0d0384ef0b3216d74d9221cbe",
+      "bytes": 676
     },
     "profilePackageJson": {
       "file": "evidence/community-prime-memory/profile-package.json",
@@ -113,7 +113,7 @@
     },
     "bootLog": {
       "file": "evidence/community-prime-memory/boot.log",
-      "sha256": "7def7cf9ff47c7f463b6e7e5dd993dd2f8db207d9d6c646c9ca99f8fd7d5a442",
+      "sha256": "b387423c6ddd79c596bd1c8b888b260634d7942cbd221e132bd8010e48beb1f0",
       "bytes": 219
     }
   },
@@ -121,10 +121,10 @@
     "profileInit": {
       "exitCode": 0,
       "timedOut": false,
-      "durationMs": 155,
+      "durationMs": 154,
       "error": null
     }
   },
-  "finishedAt": "2026-12-14T15:32:45.961Z",
-  "evidenceDigest": "86e1c8a85b8b8f4b8991fe06b04a069845154cdf6cdc47e68dabd0affb0ab4f2"
+  "finishedAt": "2026-12-15T10:20:36.668Z",
+  "evidenceDigest": "6858a6c73b48125c0d20df6720b7fbe18771bee742c1c164cea520bb59a946f0"
 }

@@ -1,5 +1,5 @@
-$ /tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-prime-memory@0.32.2
-exit=0 timedOut=false durationMs=486
+$ /tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-prime-memory@0.32.2
+exit=0 timedOut=false durationMs=1754
 --- stdout ---
 Progress: resolved 0, reused 1, downloaded 0, added 0
 Packages are hard linked from the content-addressable store to the virtual store.
@@ -13,6 +13,6 @@ Progress: resolved 11, reused 11, downloaded 0, added 11, done
 dependencies:
 + dsh-prime-memory 0.32.2
 
-Done in 58ms using pnpm v12.21.0
+Done in 98ms using pnpm v12.21.0
 
 --- stderr ---

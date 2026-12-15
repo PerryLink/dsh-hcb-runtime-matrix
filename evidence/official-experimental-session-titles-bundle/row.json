@@ -1,0 +1,117 @@
+{
+  "id": "official-experimental-session-titles-bundle",
+  "role": "core",
+  "class": "official-experimental-bundle",
+  "spec": "@deepseek-ai/dsh-experimental-session-titles-bundle@0.3.0-rc.2",
+  "name": "@deepseek-ai/dsh-experimental-session-titles-bundle",
+  "requestedVersion": "0.3.0-rc.2",
+  "selection": "Official DSH 0.3.0-rc.2 official experimental feature bundle (Refresh session titles as new human prompts arrive.). Shipped in the 0.3.0-rc.2 bundle set; npm dist-tag latest is stale (0.2.1-alpha.2), so pinned to @0.3.0-rc.2. Weekly downloads snapshot: 403467.",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-experimental-session-titles-bundle",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-15T10:22:22.977Z",
+  "resolved": {
+    "name": "@deepseek-ai/dsh-experimental-session-titles-bundle",
+    "version": "0.3.0-rc.2",
+    "description": "Refresh session titles as new human prompts arrive.",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {},
+    "dshPeers": {},
+    "dependencySpec": "0.3.0-rc.2",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "@deepseek-ai/dsh-experimental-session-titles-bundle"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 922,
+    "command": "/tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add @deepseek-ai/dsh-experimental-session-titles-bundle@0.3.0-rc.2",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 168,
+    "layerPresent": true,
+    "layerLine": 1423,
+    "layerHeader": "# == @deepseek-ai/dsh-experimental-session-titles-bundle",
+    "pluginRowMatches": 0,
+    "bundleDeclared": true,
+    "sha256": "a81d82f8fe093a26afac3d76801ff5d01d0b84a436f22eb8b30fa035b823398f",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 1955,
+    "durationMs": 3613,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:46035/?token=[REDACTED]",
+    "sha256": "999d95902c456664b704304d6f84887ae0f754f85ca7a54fe34adcb5986e06a4",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [
+    "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/official-experimental-session-titles-bundle/install.log",
+      "sha256": "c234295cdb57db471fd3c4177d37184955e2caab61fa55afb17d2c5c278a9ebe",
+      "bytes": 746
+    },
+    "profilePackageJson": {
+      "file": "evidence/official-experimental-session-titles-bundle/profile-package.json",
+      "sha256": "f21ff51957118c802d9a100601767a1c4f1ec5bb33856bebce50aa69afd7384d",
+      "bytes": 345
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/official-experimental-session-titles-bundle/pnpm-workspace.yaml",
+      "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+      "bytes": 61
+    },
+    "pluginPackageJson": {
+      "file": "evidence/official-experimental-session-titles-bundle/plugin-package.json",
+      "sha256": "e2e10c24d94fcf4eee4233b26be0c702e4bdec1bdf51eb8ba4966381c11f7e04",
+      "bytes": 1280
+    },
+    "dumpConfig": {
+      "file": "evidence/official-experimental-session-titles-bundle/dump-config.yml",
+      "sha256": "a81d82f8fe093a26afac3d76801ff5d01d0b84a436f22eb8b30fa035b823398f",
+      "bytes": 51338
+    },
+    "bootLog": {
+      "file": "evidence/official-experimental-session-titles-bundle/boot.log",
+      "sha256": "999d95902c456664b704304d6f84887ae0f754f85ca7a54fe34adcb5986e06a4",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 150,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-15T10:22:27.863Z",
+  "evidenceDigest": "427bd81ca3463789b968f8334f1cc7fa51530252ae67918ded8bb22989bff873"
+}

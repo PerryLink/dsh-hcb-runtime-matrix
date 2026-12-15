@@ -19,6 +19,7 @@ import {
   derivedRowStatus,
   detectLayer,
   evidenceDigest,
+  extractIgnoredBuilds,
   filterPlugins,
   loadPlugins,
   normalizePlugins,
@@ -103,6 +104,22 @@ test('summarizeError keeps error lines and caps output', () => {
   assert.equal(summarizeError(''), '');
 });
 
+test('extractIgnoredBuilds collects wrapped pnpm ignored-build-script lists', () => {
+  const raw = [
+    'Error: ERR_PNPM_IGNORED_BUILDS',
+    '  ╰─▶ Ignored build scripts: @deepseek-ai/dsh-subprocess-local@0.3.0-rc.2,',
+    '      koffi@3.1.1, node-pty@1.2.0-beta.15',
+    '  help: Run "pnpm approve-builds" to pick which dependencies should be allowed',
+  ].join('\n');
+  assert.deepEqual(extractIgnoredBuilds(raw), [
+    '@deepseek-ai/dsh-subprocess-local@0.3.0-rc.2',
+    'koffi@3.1.1',
+    'node-pty@1.2.0-beta.15',
+  ]);
+  assert.deepEqual(extractIgnoredBuilds('no build issue here'), []);
+  assert.deepEqual(extractIgnoredBuilds(''), []);
+});
+
 test('derivedRowStatus classifies pass, partial, fail and no-boot runs', () => {
   assert.equal(derivedRowStatus('ok', 'ok', 'ok', false), 'pass');
   assert.equal(derivedRowStatus('ok', 'ok', 'skipped', true), 'pass-install-dump');
@@ -143,31 +160,44 @@ test('parseArgs rejects bad options and enforces runtime exclusivity', () => {
   assert.throws(() => parseArgs(['--unknown']), /unknown argument/);
   assert.throws(() => parseArgs(['--runtime-bin', '/x', '--bootstrap-runtime']), /mutually exclusive/);
   assert.throws(() => parseArgs(['--boot-timeout-ms', '0']), /positive integer/);
-  const opts = parseArgs(['--dry-run', '--runtime-bin', '/tmp/dsh', '--only', 'a,b', '--no-boot']);
+  const opts = parseArgs(['--dry-run', '--runtime-bin', '/tmp/dsh', '--only', 'a,b', '--no-boot', '--checkpoint']);
   assert.equal(opts.dryRun, true);
   assert.equal(opts.noBoot, true);
+  assert.equal(opts.checkpoint, true);
   assert.deepEqual(opts.only, ['a', 'b']);
 });
 
-test('committed plugins.json has at least 10 core plugins and valid unique ids', () => {
+test('committed plugins.json covers the expanded >=60-row matrix with pinned rows', () => {
   const { plugins, meta } = loadPlugins(PLUGINS_FILE);
   const core = plugins.filter((plugin) => plugin.role === 'core');
   const controls = plugins.filter((plugin) => plugin.role === 'control');
-  assert.ok(core.length >= 10, `expected >=10 core plugins, got ${core.length}`);
-  assert.ok(controls.length >= 1, 'expected at least one control row');
+  assert.ok(plugins.length >= 60, `expected >=60 plugin rows, got ${plugins.length}`);
+  assert.ok(core.length >= 50, `expected >=50 core plugins, got ${core.length}`);
+  assert.ok(controls.length >= 5, 'expected control rows to be preserved');
   assert.equal(new Set(plugins.map((p) => p.id)).size, plugins.length);
   assert.ok(meta.notes);
   assert.ok(meta.observedAt);
   const official = plugins.filter((plugin) => plugin.class.startsWith('official-') && plugin.role === 'core');
-  assert.ok(official.length >= 5, 'expected official bundled rows');
+  assert.ok(official.length >= 25, `expected expanded official bundle rows, got ${official.length}`);
   for (const plugin of official) {
     assert.match(plugin.spec, /@0\.3\.0-rc\.2$/, `official row should be pinned to 0.3.0-rc.2: ${plugin.spec}`);
   }
   const community = plugins.filter((plugin) => plugin.class === 'community-high-download');
-  assert.ok(community.length >= 8, 'expected high-download community rows');
+  assert.ok(community.length >= 25, `expected expanded high-download community rows, got ${community.length}`);
   for (const plugin of community) {
     assert.ok(plugin.observed?.weeklyDownloads > 10000, `expected observed weekly downloads for ${plugin.name}`);
   }
+  const perry = plugins.filter((plugin) => plugin.class === 'perrylink-hcb-roster');
+  assert.ok(perry.length >= 8, `expected expanded HCB roster rows, got ${perry.length}`);
+  for (const plugin of plugins) {
+    assert.ok(plugin.observed?.npmLatestTag, `expected observed npm latest tag for ${plugin.name}`);
+    assert.ok(plugin.observed?.observedAt, `expected observedAt for ${plugin.name}`);
+  }
+  const linear = plugins.find((plugin) => plugin.id === 'official-linear');
+  assert.ok(linear, 'official-linear row missing');
+  assert.deepEqual(linear.installArgs, ['--registry=https://registry.npmjs.org']);
+  const coreNames = core.map((plugin) => plugin.name);
+  assert.equal(new Set(coreNames).size, coreNames.length, 'core plugin package names must be unique (no duplicate coverage)');
 });
 
 test('filterPlugins filters by id, name or spec and rejects unknown tokens', () => {
@@ -190,7 +220,7 @@ test('dry-run CLI is side-effect free and reports the full plan', () => {
     const plan = JSON.parse(proc.stdout);
     assert.equal(plan.dryRun, true);
     assert.equal(plan.modelCalls, false);
-    assert.ok(plan.pluginCount >= 10);
+    assert.ok(plan.pluginCount >= 60);
     assert.equal(plan.plugins.length, plan.pluginCount);
     assert.equal(plan.bootEnabled, true);
     assert.match(plan.isolation, /DSH_HOME/);
@@ -208,6 +238,9 @@ test('dry-run plan includes allowBuilds and per-row commands', () => {
   assert.ok(feishu);
   assert.deepEqual(feishu.allowBuilds, ['@larksuite/cli']);
   assert.match(feishu.steps.find((s) => s.step === 'install').cmd, /--allow-build=@larksuite\/cli/);
+  const linear = plan.plugins.find((p) => p.id === 'official-linear');
+  assert.ok(linear);
+  assert.match(linear.steps.find((s) => s.step === 'install').cmd, /--registry=https:\/\/registry\.npmjs\.org/);
   assert.match(plan.runtime.command, /npm install --no-audit --no-fund/);
   assert.match(plan.runtime.command, /@deepseek-ai\/dsh@0\.3\.0-rc\.2/);
   assert.match(plan.runtime.bin, /node_modules\/\.bin\/dsh$/);

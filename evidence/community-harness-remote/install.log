@@ -1,0 +1,20 @@
+$ /tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add ds-harness-remote@0.6.11
+exit=0 timedOut=false durationMs=1538
+--- stdout ---
+Progress: resolved 0, reused 1, downloaded 0, added 0
+[WARN] 1 deprecated subdependencies found: domexception@4.0.0
+Downloading @roamhq/wrtc-linux-x64@0.10.0: 0.00 B/9.53 MB
+Packages are hard linked from the content-addressable store to the virtual store.
+  Content-addressable store is at: /home/yy/.local/share/pnpm/store/v11
+  Virtual store is at:             node_modules/.pnpm
+Packages: +41
++++++++++++++++++++++++++++++++++++++++++
+Progress: resolved 41, reused 37, downloaded 4, added 41, done
+[WARN] Issues with peer dependencies found. Run "pnpm peers check" to list them.
+
+dependencies:
++ ds-harness-remote 0.6.11
+
+Done in 987ms using pnpm v12.21.0
+
+--- stderr ---

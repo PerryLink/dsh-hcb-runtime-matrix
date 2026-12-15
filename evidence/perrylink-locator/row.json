@@ -1,0 +1,122 @@
+{
+  "id": "perrylink-locator",
+  "role": "core",
+  "class": "perrylink-hcb-roster",
+  "spec": "dsh-locator@0.22.3",
+  "name": "dsh-locator",
+  "requestedVersion": "0.22.3",
+  "selection": "HCB/PerryLink roster evaluated on 0.3.0-rc.2 (Whole-disk, millisecond file search for DeepSeek Harness without Everything: a self-built cross-platform index, an Everything-style query language,...). Pinned to observed latest 0.22.3 (published 2026-11-22); weekly downloads snapshot 1685.",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/dsh-locator",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-15T10:25:58.443Z",
+  "resolved": {
+    "name": "dsh-locator",
+    "version": "0.22.3",
+    "description": "Whole-disk, millisecond file search for DeepSeek Harness without Everything: a self-built cross-platform index, an Everything-style query language, agent tools and a Web search panel (Ctrl+Shift+F). Windows, macOS and Linux.",
+    "license": "Apache-2.0",
+    "bundleDeclared": true,
+    "engines": {
+      "node": "^22.19.0 || >=24.9.0",
+      "dsh": ">=0.2.1-rc.2 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+    },
+    "dshPeers": {
+      "@deepseek-ai/dsh-tools": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+    },
+    "dependencySpec": "0.22.3",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "dsh-locator"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 788,
+    "command": "/tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-locator@0.22.3",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 141,
+    "layerPresent": true,
+    "layerLine": 1420,
+    "layerHeader": "# == dsh-locator",
+    "pluginRowMatches": 1,
+    "bundleDeclared": true,
+    "sha256": "3b66004c93acd414d0aa4bf3ea36a02ecfecdd134724edf297678d0429ced302",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 2268,
+    "durationMs": 3918,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:46205/?token=[REDACTED]",
+    "sha256": "b1d4862a48b6d705e7335be49bfbef812624a5260f4144e8558e09e081a678a8",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [
+    "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/perrylink-locator/install.log",
+      "sha256": "453a3ffbb8403d9d8b17b7e7f5e128bff10f37a5b697c9164403efba701dd477",
+      "bytes": 684
+    },
+    "profilePackageJson": {
+      "file": "evidence/perrylink-locator/profile-package.json",
+      "sha256": "347210335a259d4dce083e3d32a81a4ad70bf15d3ea8ae8ea65cdd153a594e3f",
+      "bytes": 261
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/perrylink-locator/pnpm-workspace.yaml",
+      "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+      "bytes": 61
+    },
+    "pluginPackageJson": {
+      "file": "evidence/perrylink-locator/plugin-package.json",
+      "sha256": "5bf18cb62e989ff64227771a4b970126758c03a75e29095f57ce20a65ef3d747",
+      "bytes": 3009
+    },
+    "dumpConfig": {
+      "file": "evidence/perrylink-locator/dump-config.yml",
+      "sha256": "3b66004c93acd414d0aa4bf3ea36a02ecfecdd134724edf297678d0429ced302",
+      "bytes": 51369
+    },
+    "bootLog": {
+      "file": "evidence/perrylink-locator/boot.log",
+      "sha256": "b1d4862a48b6d705e7335be49bfbef812624a5260f4144e8558e09e081a678a8",
+      "bytes": 317
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 153,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-15T10:26:03.481Z",
+  "evidenceDigest": "dcb60f087d607958dd76f5c391be16fe6847d664e9696878472be5e2416d55d6"
+}

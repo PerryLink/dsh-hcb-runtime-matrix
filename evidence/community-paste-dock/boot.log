@@ -1,0 +1,7 @@
+$ /tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh --profile hcb --no-open --port 0
+status=ok phase=settled startupMs=1717 exit=0 signal=
+--- stdout ---
+[dsh-paste-dock] host ready — pasteStore service + save_paste tool listed=unknown (minChars=500, maxBytes=1048576)
+dsh web: http://127.0.0.1:46623/?token=[REDACTED]
+
+--- stderr ---

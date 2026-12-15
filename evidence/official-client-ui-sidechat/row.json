@@ -1,0 +1,122 @@
+{
+  "id": "official-client-ui-sidechat",
+  "role": "core",
+  "class": "official-optional-bundle",
+  "spec": "@deepseek-ai/dsh-client-ui-sidechat@0.3.0-rc.2",
+  "name": "@deepseek-ai/dsh-client-ui-sidechat",
+  "requestedVersion": "0.3.0-rc.2",
+  "selection": "Official DSH 0.3.0-rc.2 official optional feature bundle (Branch the conversation at its current point into a side conversation that opens in the right Sidebar). Shipped in the 0.3.0-rc.2 bundle set; npm dist-tag latest is stale (0.2.3-alpha.3), so pinned to @0.3.0-rc.2. Weekly downloads snapshot: 9150.",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-client-ui-sidechat",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-15T10:21:56.717Z",
+  "resolved": {
+    "name": "@deepseek-ai/dsh-client-ui-sidechat",
+    "version": "0.3.0-rc.2",
+    "description": "Branch the conversation at its current point into a side conversation that opens in the right Sidebar",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {},
+    "dshPeers": {
+      "@deepseek-ai/dsh-agent": "0.3.0-rc.2",
+      "@deepseek-ai/dsh-session": "0.3.0-rc.2",
+      "@deepseek-ai/dsh-session-store": "0.3.0-rc.2",
+      "@deepseek-ai/dsh-session-query": "0.3.0-rc.2"
+    },
+    "dependencySpec": "0.3.0-rc.2",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "@deepseek-ai/dsh-client-ui-sidechat"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 1035,
+    "command": "/tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add @deepseek-ai/dsh-client-ui-sidechat@0.3.0-rc.2",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 183,
+    "layerPresent": true,
+    "layerLine": 1420,
+    "layerHeader": "# == @deepseek-ai/dsh-client-ui-sidechat",
+    "pluginRowMatches": 1,
+    "bundleDeclared": true,
+    "sha256": "22b101f00f94ab5e346898a78b2220f1cee16524148101dc12fffc0eb53d0fa5",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 2411,
+    "durationMs": 4324,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:44663/?token=[REDACTED]",
+    "sha256": "8e1b88b5cf8e91e551ae364e65205b24623556468726e2e96de499907eea7f73",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [
+    "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/official-client-ui-sidechat/install.log",
+      "sha256": "735caa5a4c34ec678147b8898335eec3d7dc3bbed8de626d6fafc655a6cf179d",
+      "bytes": 713
+    },
+    "profilePackageJson": {
+      "file": "evidence/official-client-ui-sidechat/profile-package.json",
+      "sha256": "f6876fe0bcd6b2785f1c51c4e292384cad4d8fac7a344fd8851eb438405599b1",
+      "bytes": 313
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/official-client-ui-sidechat/pnpm-workspace.yaml",
+      "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+      "bytes": 61
+    },
+    "pluginPackageJson": {
+      "file": "evidence/official-client-ui-sidechat/plugin-package.json",
+      "sha256": "00dcc2d1da3445118b5a7f7684976e4409be97fb275284920832a0c39a1b04d8",
+      "bytes": 5233
+    },
+    "dumpConfig": {
+      "file": "evidence/official-client-ui-sidechat/dump-config.yml",
+      "sha256": "22b101f00f94ab5e346898a78b2220f1cee16524148101dc12fffc0eb53d0fa5",
+      "bytes": 51027
+    },
+    "bootLog": {
+      "file": "evidence/official-client-ui-sidechat/boot.log",
+      "sha256": "8e1b88b5cf8e91e551ae364e65205b24623556468726e2e96de499907eea7f73",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 166,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-15T10:22:02.464Z",
+  "evidenceDigest": "614974272550ab94823ee2d34ff7c71dd98cf0fc981de56b851727f79df8e00d"
+}

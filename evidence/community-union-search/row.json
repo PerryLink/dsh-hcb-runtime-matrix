@@ -11,7 +11,7 @@
   "buildPolicy": {
     "allowBuilds": []
   },
-  "startedAt": "2026-12-14T15:32:35.985Z",
+  "startedAt": "2026-12-15T10:20:25.195Z",
   "resolved": {
     "name": "dsh-union-search",
     "version": "0.41.58",
@@ -42,8 +42,8 @@
     "exitCode": 0,
     "signal": null,
     "timedOut": false,
-    "durationMs": 509,
-    "command": "/tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-union-search@0.41.58",
+    "durationMs": 970,
+    "command": "/tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-union-search@0.41.58",
     "allowBuilds": [],
     "attemptedVersion": null,
     "blockedBuildScripts": [],
@@ -54,7 +54,7 @@
     "exitCode": 0,
     "signal": null,
     "timedOut": false,
-    "durationMs": 163,
+    "durationMs": 180,
     "layerPresent": true,
     "layerLine": 1420,
     "layerHeader": "# == dsh-union-search",
@@ -66,13 +66,13 @@
   "boot": {
     "status": "ok",
     "phase": "settled",
-    "startupMs": 2481,
-    "durationMs": 4133,
+    "startupMs": 2429,
+    "durationMs": 4099,
     "exitCode": 0,
     "exitSignal": null,
     "forcedKill": false,
-    "startupUrl": "http://127.0.0.1:46095/?token=[REDACTED]",
-    "sha256": "cefd587ff16c57ec4b42b284737fab8efe0c7392bbc236f089ae993020dfa09e",
+    "startupUrl": "http://127.0.0.1:46513/?token=[REDACTED]",
+    "sha256": "d614d345a0cde6c1eaf8f96e6dc274bdd8b25d71b89c483595588ab2cb7db0ea",
     "diagnostics": null,
     "error": null
   },
@@ -84,8 +84,8 @@
   "evidence": {
     "installLog": {
       "file": "evidence/community-union-search/install.log",
-      "sha256": "9d7b995656813943918be2cc8e63e341aeef4e8cbc5c76df847ae5f0c163ebb0",
-      "bytes": 848
+      "sha256": "7f0175bb87c9bbff0c1c6ea97810bf85c37535bf48b29ffbbb939c0a1546c62b",
+      "bytes": 849
     },
     "profilePackageJson": {
       "file": "evidence/community-union-search/profile-package.json",
@@ -109,7 +109,7 @@
     },
     "bootLog": {
       "file": "evidence/community-union-search/boot.log",
-      "sha256": "cefd587ff16c57ec4b42b284737fab8efe0c7392bbc236f089ae993020dfa09e",
+      "sha256": "d614d345a0cde6c1eaf8f96e6dc274bdd8b25d71b89c483595588ab2cb7db0ea",
       "bytes": 219
     }
   },
@@ -117,10 +117,10 @@
     "profileInit": {
       "exitCode": 0,
       "timedOut": false,
-      "durationMs": 146,
+      "durationMs": 161,
       "error": null
     }
   },
-  "finishedAt": "2026-12-14T15:32:41.030Z",
-  "evidenceDigest": "0c2a0209a1910ce7734ef5b4da443de4fbdeb295441edec3b65debe4f9fbace2"
+  "finishedAt": "2026-12-15T10:20:30.648Z",
+  "evidenceDigest": "0b55b997481bb2b569026c735d6248156a1d6ad3cbc64e4bd40bb318997e48dd"
 }

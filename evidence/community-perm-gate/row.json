@@ -11,7 +11,7 @@
   "buildPolicy": {
     "allowBuilds": []
   },
-  "startedAt": "2026-12-14T15:32:45.987Z",
+  "startedAt": "2026-12-15T10:20:36.679Z",
   "resolved": {
     "name": "dsh-perm-gate",
     "version": "5.10.83",
@@ -42,8 +42,8 @@
     "exitCode": 0,
     "signal": null,
     "timedOut": false,
-    "durationMs": 509,
-    "command": "/tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-perm-gate@5.10.83",
+    "durationMs": 1740,
+    "command": "/tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-perm-gate@5.10.83",
     "allowBuilds": [],
     "attemptedVersion": null,
     "blockedBuildScripts": [],
@@ -54,7 +54,7 @@
     "exitCode": 0,
     "signal": null,
     "timedOut": false,
-    "durationMs": 150,
+    "durationMs": 172,
     "layerPresent": true,
     "layerLine": 1455,
     "layerHeader": "# == dsh-perm-gate",
@@ -66,13 +66,13 @@
   "boot": {
     "status": "ok",
     "phase": "settled",
-    "startupMs": 2141,
-    "durationMs": 3803,
+    "startupMs": 1998,
+    "durationMs": 8536,
     "exitCode": 0,
     "exitSignal": null,
     "forcedKill": false,
-    "startupUrl": "http://127.0.0.1:46551/?token=[REDACTED]",
-    "sha256": "91b5c0d6bc378070255a27e9c7c2bfd59ea686b8c44905a767047b73cf20ec77",
+    "startupUrl": "http://127.0.0.1:46031/?token=[REDACTED]",
+    "sha256": "02ae27865e0d0580b148640305a80c40763fa691869ad7c82787f9bc272a2a0c",
     "diagnostics": null,
     "error": null
   },
@@ -84,8 +84,8 @@
   "evidence": {
     "installLog": {
       "file": "evidence/community-perm-gate/install.log",
-      "sha256": "bda719373727aea8b0147efc9ec023b86c9a34f32c394e1946516bcc32361403",
-      "bytes": 827
+      "sha256": "e54fcbb87c90f6a0c28fdc95c682eb3907d946aa8d5b792477dc35b85ffe7925",
+      "bytes": 828
     },
     "profilePackageJson": {
       "file": "evidence/community-perm-gate/profile-package.json",
@@ -109,7 +109,7 @@
     },
     "bootLog": {
       "file": "evidence/community-perm-gate/boot.log",
-      "sha256": "91b5c0d6bc378070255a27e9c7c2bfd59ea686b8c44905a767047b73cf20ec77",
+      "sha256": "02ae27865e0d0580b148640305a80c40763fa691869ad7c82787f9bc272a2a0c",
       "bytes": 578
     }
   },
@@ -117,10 +117,10 @@
     "profileInit": {
       "exitCode": 0,
       "timedOut": false,
-      "durationMs": 149,
+      "durationMs": 171,
       "error": null
     }
   },
-  "finishedAt": "2026-12-14T15:32:50.678Z",
-  "evidenceDigest": "30068b4c2c39f74e5acd6549f6332d8d1f87ed1d4be59dade89aa702797ed3a9"
+  "finishedAt": "2026-12-15T10:20:47.329Z",
+  "evidenceDigest": "9aaf55b28d887ebcab42a8fd296f45d4f44c5d08b09324ecc3d3427c2de72f54"
 }

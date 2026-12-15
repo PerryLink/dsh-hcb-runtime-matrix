@@ -11,7 +11,7 @@
   "buildPolicy": {
     "allowBuilds": []
   },
-  "startedAt": "2026-12-14T15:32:26.329Z",
+  "startedAt": "2026-12-15T10:20:15.720Z",
   "resolved": {
     "name": "dsh-cheso-design",
     "version": "0.1.9",
@@ -37,8 +37,8 @@
     "exitCode": 0,
     "signal": null,
     "timedOut": false,
-    "durationMs": 432,
-    "command": "/tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-cheso-design@0.1.9",
+    "durationMs": 607,
+    "command": "/tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-cheso-design@0.1.9",
     "allowBuilds": [],
     "attemptedVersion": null,
     "blockedBuildScripts": [],
@@ -61,13 +61,13 @@
   "boot": {
     "status": "ok",
     "phase": "settled",
-    "startupMs": 2020,
-    "durationMs": 3695,
+    "startupMs": 1722,
+    "durationMs": 3829,
     "exitCode": 0,
     "exitSignal": null,
     "forcedKill": false,
-    "startupUrl": "http://127.0.0.1:46107/?token=[REDACTED]",
-    "sha256": "451ecdd4aab2e7ce6f7abbd621ac15f29275fa929562069e9e0e6de96207bd2c",
+    "startupUrl": "http://127.0.0.1:45075/?token=[REDACTED]",
+    "sha256": "8dd132251044e837d4171fd7b16eaa2a27564aa46bb6c8b3b3cf4d1bb0ad4aaa",
     "diagnostics": null,
     "error": null
   },
@@ -79,8 +79,8 @@
   "evidence": {
     "installLog": {
       "file": "evidence/community-cheso-design/install.log",
-      "sha256": "ab7e8b2c3a33e5ef48e37e795401ff01ff9022e37561ef760f4e95e0be8f44ec",
-      "bytes": 824
+      "sha256": "727208ba7652e37cd4a73216ba06e102fd90e946d14a6f4abb474b5c00230834",
+      "bytes": 659
     },
     "profilePackageJson": {
       "file": "evidence/community-cheso-design/profile-package.json",
@@ -89,8 +89,8 @@
     },
     "profilePnpmWorkspace": {
       "file": "evidence/community-cheso-design/pnpm-workspace.yaml",
-      "sha256": "fc60bee02efad2cfeb4100ba3612fac411764c839a396d2c353df9bd2f2835cf",
-      "bytes": 114
+      "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+      "bytes": 61
     },
     "pluginPackageJson": {
       "file": "evidence/community-cheso-design/plugin-package.json",
@@ -104,7 +104,7 @@
     },
     "bootLog": {
       "file": "evidence/community-cheso-design/boot.log",
-      "sha256": "451ecdd4aab2e7ce6f7abbd621ac15f29275fa929562069e9e0e6de96207bd2c",
+      "sha256": "8dd132251044e837d4171fd7b16eaa2a27564aa46bb6c8b3b3cf4d1bb0ad4aaa",
       "bytes": 219
     }
   },
@@ -112,10 +112,10 @@
     "profileInit": {
       "exitCode": 0,
       "timedOut": false,
-      "durationMs": 163,
+      "durationMs": 165,
       "error": null
     }
   },
-  "finishedAt": "2026-12-14T15:32:30.870Z",
-  "evidenceDigest": "8d70c5425f8a996af301e2be3ca3afd2cda162d693649ec2241d342a6254dc51"
+  "finishedAt": "2026-12-15T10:20:20.506Z",
+  "evidenceDigest": "d46e2b93a8a147bda8167df9126a581ca6c222346b9c9dce50dd77ea7562d0ed"
 }

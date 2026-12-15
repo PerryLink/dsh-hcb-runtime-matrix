@@ -1,0 +1,130 @@
+{
+  "id": "perrylink-mcp-panel",
+  "role": "core",
+  "class": "perrylink-hcb-roster",
+  "spec": "dsh-mcp-panel@0.6.46",
+  "name": "dsh-mcp-panel",
+  "requestedVersion": "0.6.46",
+  "selection": "HCB/PerryLink roster evaluated on 0.3.0-rc.2 (MCP management console for the official DeepSeek Harness MCP client: /mcp command with health diagnostics and pipeline trial calls, a Settings MCP ...). Pinned to observed latest 0.6.46 (published 2026-12-15); weekly downloads snapshot 2642.",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/dsh-mcp-panel",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-15T10:26:08.836Z",
+  "resolved": {
+    "name": "dsh-mcp-panel",
+    "version": "0.6.46",
+    "description": "MCP management console for the official DeepSeek Harness MCP client: /mcp command with health diagnostics and pipeline trial calls, a Settings MCP tab with server CRUD (append-only profile-patch fragments, explicit default-off token-bound writes with automatic backups and rollback), a tool trial console over the official tool pipeline, connection status, reconnect counts and sanitized tool inventory, plus an optional Streamable HTTP probe.",
+    "license": "Apache-2.0",
+    "bundleDeclared": true,
+    "engines": {
+      "node": "^24.22.3 || >=26.13.1",
+      "dsh": ">=0.2.2-0 <0.4.0-0"
+    },
+    "dshPeers": {
+      "@deepseek-ai/dsh-commands": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.4.0-0 || >=0.2.1-0 <0.4.0-0 || >=0.2.2-0 <0.4.0-0 || >=0.2.3-0 <0.4.0-0 || >=0.3.0-0 <0.4.0-0",
+      "@deepseek-ai/dsh-jobs": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.4.0-0 || >=0.2.1-0 <0.4.0-0 || >=0.2.2-0 <0.4.0-0 || >=0.2.3-0 <0.4.0-0 || >=0.3.0-0 <0.4.0-0",
+      "@deepseek-ai/dsh-tools": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.4.0-0 || >=0.2.1-0 <0.4.0-0 || >=0.2.2-0 <0.4.0-0 || >=0.2.3-0 <0.4.0-0 || >=0.3.0-0 <0.4.0-0",
+      "@deepseek-ai/dsh-typert-protocol": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.4.0-0 || >=0.2.1-0 <0.4.0-0 || >=0.2.2-0 <0.4.0-0 || >=0.2.3-0 <0.4.0-0 || >=0.3.0-0 <0.4.0-0",
+      "@deepseek-ai/dsh-client-connection": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.4.0-0 || >=0.2.1-0 <0.4.0-0 || >=0.2.2-0 <0.4.0-0 || >=0.2.3-0 <0.4.0-0 || >=0.3.0-0 <0.4.0-0",
+      "@deepseek-ai/dsh-api-remotes": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.4.0-0 || >=0.2.1-0 <0.4.0-0 || >=0.2.2-0 <0.4.0-0 || >=0.2.3-0 <0.4.0-0 || >=0.3.0-0 <0.4.0-0",
+      "@deepseek-ai/dsh-client-locale": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.4.0-0 || >=0.2.1-0 <0.4.0-0 || >=0.2.2-0 <0.4.0-0 || >=0.2.3-0 <0.4.0-0 || >=0.3.0-0 <0.4.0-0",
+      "@deepseek-ai/dsh-client-ui-settings": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.4.0-0 || >=0.2.1-0 <0.4.0-0 || >=0.2.2-0 <0.4.0-0 || >=0.2.3-0 <0.4.0-0 || >=0.3.0-0 <0.4.0-0",
+      "@deepseek-ai/dsh-subprocess": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.4.0-0 || >=0.2.1-0 <0.4.0-0 || >=0.2.2-0 <0.4.0-0 || >=0.2.3-0 <0.4.0-0 || >=0.3.0-0 <0.4.0-0"
+    },
+    "dependencySpec": "0.6.46",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "dsh-mcp-panel"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 544,
+    "command": "/tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-mcp-panel@0.6.46",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 147,
+    "layerPresent": true,
+    "layerLine": 1420,
+    "layerHeader": "# == dsh-mcp-panel",
+    "pluginRowMatches": 1,
+    "bundleDeclared": true,
+    "sha256": "50611e1cfcd8eaca17a29f01923f153b8509f1b7ee68a023571431d2ee466a5e",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 1778,
+    "durationMs": 3430,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:45999/?token=[REDACTED]",
+    "sha256": "c101fffe50e0c56fffe4b8b1cc92cbb113f5e6d852e95cc8c6c960a9094111b5",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [
+    "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/perrylink-mcp-panel/install.log",
+      "sha256": "f3d03d616eea363602c4a325896db73713ad18a36269ebeee695e2194a6ec67c",
+      "bytes": 819
+    },
+    "profilePackageJson": {
+      "file": "evidence/perrylink-mcp-panel/profile-package.json",
+      "sha256": "9aa83a8ac77d1ceff46f343341823eb2adbbd018478d3009c8bc8e2f75795ad7",
+      "bytes": 265
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/perrylink-mcp-panel/pnpm-workspace.yaml",
+      "sha256": "6b87bf32040ca37b30bb83d4dd7b7bb88a4700b0eb67e9c3495578517e2e67f8",
+      "bytes": 112
+    },
+    "pluginPackageJson": {
+      "file": "evidence/perrylink-mcp-panel/plugin-package.json",
+      "sha256": "383fc006131e5740fc6ae2632bf7f1fa3461e4b3a12bb30397df93deed171514",
+      "bytes": 9054
+    },
+    "dumpConfig": {
+      "file": "evidence/perrylink-mcp-panel/dump-config.yml",
+      "sha256": "50611e1cfcd8eaca17a29f01923f153b8509f1b7ee68a023571431d2ee466a5e",
+      "bytes": 51038
+    },
+    "bootLog": {
+      "file": "evidence/perrylink-mcp-panel/boot.log",
+      "sha256": "c101fffe50e0c56fffe4b8b1cc92cbb113f5e6d852e95cc8c6c960a9094111b5",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 144,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-15T10:26:13.152Z",
+  "evidenceDigest": "6eefcd1347f50694ed9f9ee13c106082bc40100e71a1c67f5bc09aba857919e9"
+}

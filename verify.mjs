@@ -46,9 +46,19 @@ function shaFile(relOrAbs) {
 }
 
 if (!Array.isArray(matrix.rows)) problems.push('matrix.rows is missing');
+if (matrix.inProgress === true) problems.push('matrix.json is a mid-run checkpoint (inProgress=true); finalize the run');
 
+const seenIds = new Set();
 for (const row of matrix.rows || []) {
   checked.rows++;
+  if (!row.id || seenIds.has(row.id)) problems.push(`duplicate or missing row id: ${row.id}`);
+  seenIds.add(row.id);
+  if (!row.evidence?.rowJson) problems.push(`${row.id}: evidence.rowJson snapshot missing`);
+  if (row.status === 'pass') {
+    if (row.install?.status !== 'ok' || row.dump?.status !== 'ok' || row.boot?.status !== 'ok') {
+      problems.push(`${row.id}: status=pass but install/dump/boot is not ok/ok/ok`);
+    }
+  }
   for (const [key, entry] of Object.entries(row.evidence || {})) {
     if (!entry || typeof entry !== 'object' || !entry.file || !entry.sha256) {
       problems.push(`${row.id}: evidence.${key} has no file/sha256`);
@@ -87,15 +97,22 @@ const derivedSummary = {
   installOk: rows.filter((row) => row.install?.status === 'ok').length,
   dumpOk: rows.filter((row) => row.dump?.status === 'ok').length,
   bootOk: rows.filter((row) => row.boot?.status === 'ok').length,
+  bootFailed: rows.filter((row) => ['failed', 'timeout'].includes(row.boot?.status)).length,
+  bootSkipped: rows.filter((row) => row.boot?.status === 'skipped').length,
   passed: rows.filter((row) => row.status === 'pass').length,
+  partial: rows.filter((row) => row.status === 'partial').length,
   failed: rows.filter((row) => row.status === 'fail').length,
+  corePassed: rows.filter((row) => row.role === 'core' && row.status === 'pass').length,
+  coreFailed: rows.filter((row) => row.role === 'core' && row.status !== 'pass').length,
 };
 for (const [key, expected] of Object.entries(derivedSummary)) {
   if (matrix.summary?.[key] !== expected) {
     problems.push(`summary.${key} mismatch: stored ${matrix.summary?.[key]}, derived ${expected}`);
   }
 }
-if (derivedSummary.core < 10) problems.push(`expected >=10 core rows, found ${derivedSummary.core}`);
+if (derivedSummary.total < 60) problems.push(`expected >=60 matrix rows, found ${derivedSummary.total}`);
+if (derivedSummary.core < 40) problems.push(`expected >=40 core rows, found ${derivedSummary.core}`);
+if (derivedSummary.control < 1) problems.push('expected at least one control row');
 
 if (problems.length) {
   process.stderr.write(`verify.mjs: ${problems.length} problem(s)\n`);
@@ -104,6 +121,6 @@ if (problems.length) {
 }
 process.stdout.write(
   `verify.mjs: OK — ${checked.rows} rows, ${checked.files} evidence files / ${checked.hashes} hashes verified; `
-  + `${derivedSummary.core} core rows (${derivedSummary.core - rows.filter((r) => r.role === 'core' && r.status !== 'pass').length} pass), `
-  + `${derivedSummary.control} controls; matrix ${matrix.schema}\n`,
+  + `${derivedSummary.core} core rows (${derivedSummary.corePassed} pass, ${derivedSummary.coreFailed} non-pass), `
+  + `${derivedSummary.control} controls; statuses pass=${derivedSummary.passed} partial=${derivedSummary.partial} fail=${derivedSummary.failed}; matrix ${matrix.schema}\n`,
 );

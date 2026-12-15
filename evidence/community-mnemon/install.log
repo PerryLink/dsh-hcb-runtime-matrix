@@ -1,0 +1,18 @@
+$ /tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-mnemon@0.5.68
+exit=0 timedOut=false durationMs=1638
+--- stdout ---
+Progress: resolved 0, reused 1, downloaded 0, added 0
+Packages are hard linked from the content-addressable store to the virtual store.
+  Content-addressable store is at: /home/yy/.local/share/pnpm/store/v11
+  Virtual store is at:             node_modules/.pnpm
+Packages: +25
++++++++++++++++++++++++++
+Progress: resolved 25, reused 6, downloaded 19, added 25, done
+[WARN] Issues with peer dependencies found. Run "pnpm peers check" to list them.
+
+dependencies:
++ dsh-mnemon 0.5.68
+
+Done in 1s using pnpm v12.21.0
+
+--- stderr ---

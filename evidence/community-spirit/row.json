@@ -1,0 +1,126 @@
+{
+  "id": "community-spirit",
+  "role": "core",
+  "class": "community-high-download",
+  "spec": "dsh-spirit@0.13.135",
+  "name": "dsh-spirit",
+  "requestedVersion": "0.13.135",
+  "selection": "Top-17 community bundle by weekly downloads (25609 weekly, npm search API keywords:dsh-plugin, observed 2026-12-15): DSH 生平编年插件：把「事（交付）/ 感（体验）/ 线（里程碑）/ 得知 / 关于这个人」编到同一条时间轴上，带温度（还热着→快淡忘了）；模型步骤前注入「此刻 + 刚发生 + 被勾起 + 暖」。不是事实记忆库，是这条鱼的生平。. Pinned to observed latest 0.13.135 (published 2026-12-15).",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/dsh-spirit",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-15T10:24:55.448Z",
+  "resolved": {
+    "name": "dsh-spirit",
+    "version": "0.13.135",
+    "description": "DSH 生平编年插件：把「事（交付）/ 感（体验）/ 线（里程碑）/ 得知 / 关于这个人」编到同一条时间轴上，带温度（还热着→快淡忘了）；模型步骤前注入「此刻 + 刚发生 + 被勾起 + 暖」。不是事实记忆库，是这条鱼的生平。",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {
+      "node": ">=22.16.0",
+      "dsh": ">=0.2.0-rc.1 <0.4.0-0"
+    },
+    "dshPeers": {
+      "@deepseek-ai/dsh-agent": ">=0.2.0-rc.1 <0.4.0-0",
+      "@deepseek-ai/dsh-home-paths": ">=0.2.0-rc.1 <0.4.0-0",
+      "@deepseek-ai/dsh-llm": ">=0.2.0-rc.1 <0.4.0-0",
+      "@deepseek-ai/dsh-session": ">=0.2.0-rc.1 <0.4.0-0",
+      "@deepseek-ai/dsh-settings": ">=0.2.0-rc.1 <0.4.0-0",
+      "@deepseek-ai/dsh-system-prompt": ">=0.2.0-rc.1 <0.4.0-0",
+      "@deepseek-ai/dsh-tools": ">=0.2.0-rc.1 <0.4.0-0"
+    },
+    "dependencySpec": "0.13.135",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "dsh-spirit"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 1430,
+    "command": "/tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-spirit@0.13.135",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 153,
+    "layerPresent": true,
+    "layerLine": 1420,
+    "layerHeader": "# == dsh-spirit",
+    "pluginRowMatches": 1,
+    "bundleDeclared": true,
+    "sha256": "45819f077ce5eb30a7a2b7cac8e95175f4419e1003d0aa407d8c8cff0c777501",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 2126,
+    "durationMs": 3771,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:45309/?token=[REDACTED]",
+    "sha256": "f02e447d8cf8faeda011fb80104bddf4fc194a16fb98cfbe5fbd3deadccf5c16",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/community-spirit/install.log",
+      "sha256": "334aad0c4bf5c3cee4656f397de059f7ed415df2adf922a2a46ed95a1fcf20c2",
+      "bytes": 741
+    },
+    "profilePackageJson": {
+      "file": "evidence/community-spirit/profile-package.json",
+      "sha256": "51c9debae14d7d9988084fd17a97fa504c43a02b55a730715cff5567de687bb7",
+      "bytes": 261
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/community-spirit/pnpm-workspace.yaml",
+      "sha256": "6d1c32d60c0defcaad13343d680c3fab6ec8ebb6f934fe6c48fbf2a8b214ea06",
+      "bytes": 111
+    },
+    "pluginPackageJson": {
+      "file": "evidence/community-spirit/plugin-package.json",
+      "sha256": "18b33723fc94cd76801bfa60f68f1c01b709b3ac9644fb51dda4da64ae62f6cb",
+      "bytes": 4289
+    },
+    "dumpConfig": {
+      "file": "evidence/community-spirit/dump-config.yml",
+      "sha256": "45819f077ce5eb30a7a2b7cac8e95175f4419e1003d0aa407d8c8cff0c777501",
+      "bytes": 50974
+    },
+    "bootLog": {
+      "file": "evidence/community-spirit/boot.log",
+      "sha256": "f02e447d8cf8faeda011fb80104bddf4fc194a16fb98cfbe5fbd3deadccf5c16",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 136,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-15T10:25:00.968Z",
+  "evidenceDigest": "8af598fe560d9694f4c4f1f04d9cefa277cbfa73f92f644d01764685ab42a0ff"
+}

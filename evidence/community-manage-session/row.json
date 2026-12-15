@@ -11,7 +11,7 @@
   "buildPolicy": {
     "allowBuilds": []
   },
-  "startedAt": "2026-12-14T15:32:50.692Z",
+  "startedAt": "2026-12-15T10:20:47.349Z",
   "resolved": {
     "name": "dsh-manage-session",
     "version": "2.1.8",
@@ -43,8 +43,8 @@
     "exitCode": 0,
     "signal": null,
     "timedOut": false,
-    "durationMs": 467,
-    "command": "/tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-manage-session@2.1.8",
+    "durationMs": 801,
+    "command": "/tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-manage-session@2.1.8",
     "allowBuilds": [],
     "attemptedVersion": null,
     "blockedBuildScripts": [],
@@ -55,7 +55,7 @@
     "exitCode": 0,
     "signal": null,
     "timedOut": false,
-    "durationMs": 160,
+    "durationMs": 168,
     "layerPresent": true,
     "layerLine": 1420,
     "layerHeader": "# == dsh-manage-session",
@@ -67,13 +67,13 @@
   "boot": {
     "status": "ok",
     "phase": "settled",
-    "startupMs": 1761,
-    "durationMs": 3429,
+    "startupMs": 2128,
+    "durationMs": 3815,
     "exitCode": 0,
     "exitSignal": null,
     "forcedKill": false,
-    "startupUrl": "http://127.0.0.1:45011/?token=[REDACTED]",
-    "sha256": "389f66ddde565c71cb443726667ea16b290e5347029ad504e37d8dc4e2fcf39c",
+    "startupUrl": "http://127.0.0.1:45553/?token=[REDACTED]",
+    "sha256": "947b5d98f6a49f62e46235273124f5bf908b068052209926f48adffaa65f3f1e",
     "diagnostics": null,
     "error": null
   },
@@ -85,8 +85,8 @@
   "evidence": {
     "installLog": {
       "file": "evidence/community-manage-session/install.log",
-      "sha256": "508a0c29ae3ee0eae483243536b471a346df60bd7f130add0259528653199910",
-      "bytes": 830
+      "sha256": "94cc57fb63dbded5d4e0656ec27e86fa702cd11dd6db64417bfed34ca7b09ee7",
+      "bytes": 663
     },
     "profilePackageJson": {
       "file": "evidence/community-manage-session/profile-package.json",
@@ -95,8 +95,8 @@
     },
     "profilePnpmWorkspace": {
       "file": "evidence/community-manage-session/pnpm-workspace.yaml",
-      "sha256": "5e67874f5f9d943bc9bbf20f17d6dc39be0243f2ea24b6c24994c0f97ab316d2",
-      "bytes": 116
+      "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+      "bytes": 61
     },
     "pluginPackageJson": {
       "file": "evidence/community-manage-session/plugin-package.json",
@@ -110,7 +110,7 @@
     },
     "bootLog": {
       "file": "evidence/community-manage-session/boot.log",
-      "sha256": "389f66ddde565c71cb443726667ea16b290e5347029ad504e37d8dc4e2fcf39c",
+      "sha256": "947b5d98f6a49f62e46235273124f5bf908b068052209926f48adffaa65f3f1e",
       "bytes": 219
     }
   },
@@ -118,10 +118,10 @@
     "profileInit": {
       "exitCode": 0,
       "timedOut": false,
-      "durationMs": 157,
+      "durationMs": 164,
       "error": null
     }
   },
-  "finishedAt": "2026-12-14T15:32:54.947Z",
-  "evidenceDigest": "95a37c68671461c12dc28d3eda31ab2fa5a638c4135913cc1c37f4ba7356a876"
+  "finishedAt": "2026-12-15T10:20:52.349Z",
+  "evidenceDigest": "7208196815e8193163d76c55660f490aaff10a6e6c768ca03a5da8f31596c874"
 }

@@ -1,0 +1,123 @@
+{
+  "id": "community-paste-dock",
+  "role": "core",
+  "class": "community-high-download",
+  "spec": "dsh-paste-dock@0.2.27",
+  "name": "dsh-paste-dock",
+  "requestedVersion": "0.2.27",
+  "selection": "Top-20 community bundle by weekly downloads (23909 weekly, npm search API keywords:dsh-plugin, observed 2026-12-15): dsh-paste-dock — DeepSeek Harness 插件:大段文本粘贴自动存为 pastes/*.txt,输入框上方 dock 卡片管理,草稿内只留最小徽标。. Pinned to observed latest 0.2.27 (published 2026-12-14).",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/dsh-paste-dock",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-15T10:25:10.893Z",
+  "resolved": {
+    "name": "dsh-paste-dock",
+    "version": "0.2.27",
+    "description": "dsh-paste-dock — DeepSeek Harness 插件:大段文本粘贴自动存为 pastes/*.txt,输入框上方 dock 卡片管理,草稿内只留最小徽标。",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {
+      "node": "^22.19.0 || >=24.0.0",
+      "dsh": ">=0.1.0-rc.2 <0.4.0-0"
+    },
+    "dshPeers": {
+      "@deepseek-ai/dsh-tools": ">=0.1.0-rc.2 <0.4.0-0",
+      "@deepseek-ai/dsh-typert-protocol": ">=0.1.0-rc.2 <0.4.0-0"
+    },
+    "dependencySpec": "0.2.27",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "dsh-paste-dock"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 1519,
+    "command": "/tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-paste-dock@0.2.27",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 147,
+    "layerPresent": true,
+    "layerLine": 1420,
+    "layerHeader": "# == dsh-paste-dock",
+    "pluginRowMatches": 1,
+    "bundleDeclared": true,
+    "sha256": "25ddbff1df7fa1733c8532f3a05a91b782f080c8330f63033e3b1d79bfe0374b",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 1717,
+    "durationMs": 3379,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:46623/?token=[REDACTED]",
+    "sha256": "bfcac70cd31251ef2e3015a20a9fc9cb2b7e35d8c6ff4e133be0b083e0cad0c4",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [
+    "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/community-paste-dock/install.log",
+      "sha256": "0a940aaeec655490cc7ef7118db4ad03ee3f244c7cc6ded0c5306feff1db4e84",
+      "bytes": 770
+    },
+    "profilePackageJson": {
+      "file": "evidence/community-paste-dock/profile-package.json",
+      "sha256": "7ff96bc1795c9b945c708bb205678a672f8df539b17fcc9717535f1d7413fe7c",
+      "bytes": 267
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/community-paste-dock/pnpm-workspace.yaml",
+      "sha256": "a53c6ff825d42210fb2018f6e3f3027188237ad4e73cb0b7fb05b49b5808e306",
+      "bytes": 113
+    },
+    "pluginPackageJson": {
+      "file": "evidence/community-paste-dock/plugin-package.json",
+      "sha256": "f4d523ae256ed664a3c23bd0b17a81248bacb68103a79fc0274f156ab3ceb2ac",
+      "bytes": 3278
+    },
+    "dumpConfig": {
+      "file": "evidence/community-paste-dock/dump-config.yml",
+      "sha256": "25ddbff1df7fa1733c8532f3a05a91b782f080c8330f63033e3b1d79bfe0374b",
+      "bytes": 51127
+    },
+    "bootLog": {
+      "file": "evidence/community-paste-dock/boot.log",
+      "sha256": "bfcac70cd31251ef2e3015a20a9fc9cb2b7e35d8c6ff4e133be0b083e0cad0c4",
+      "bytes": 336
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 166,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-15T10:25:16.139Z",
+  "evidenceDigest": "675245af108a76e369fbc72ff97ed6da712c0223b15b0da9e828c8181b0060f2"
+}

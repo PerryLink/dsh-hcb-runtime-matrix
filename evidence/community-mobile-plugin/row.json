@@ -11,7 +11,7 @@
   "buildPolicy": {
     "allowBuilds": []
   },
-  "startedAt": "2026-12-14T15:32:10.199Z",
+  "startedAt": "2026-12-15T10:19:58.217Z",
   "resolved": {
     "name": "dsh-mobile-plugin",
     "version": "0.5.187",
@@ -39,8 +39,8 @@
     "exitCode": 0,
     "signal": null,
     "timedOut": false,
-    "durationMs": 827,
-    "command": "/tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-mobile-plugin@0.5.187",
+    "durationMs": 863,
+    "command": "/tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-mobile-plugin@0.5.187",
     "allowBuilds": [],
     "attemptedVersion": null,
     "blockedBuildScripts": [],
@@ -51,7 +51,7 @@
     "exitCode": 0,
     "signal": null,
     "timedOut": false,
-    "durationMs": 184,
+    "durationMs": 157,
     "layerPresent": true,
     "layerLine": 1420,
     "layerHeader": "# == dsh-mobile-plugin",
@@ -63,13 +63,13 @@
   "boot": {
     "status": "ok",
     "phase": "settled",
-    "startupMs": 2515,
-    "durationMs": 4203,
+    "startupMs": 2748,
+    "durationMs": 4456,
     "exitCode": 0,
     "exitSignal": null,
     "forcedKill": false,
-    "startupUrl": "http://127.0.0.1:46269/?token=[REDACTED]",
-    "sha256": "7d1118964a61574734b7fd157162fe871d2ee512de7a9c3a72830f667e01a510",
+    "startupUrl": "http://127.0.0.1:45609/?token=[REDACTED]",
+    "sha256": "82a039ce1e9ece95f3752e836a506e52637ac1bf5b25021d19300f50f1a4c797",
     "diagnostics": null,
     "error": null
   },
@@ -82,7 +82,7 @@
   "evidence": {
     "installLog": {
       "file": "evidence/community-mobile-plugin/install.log",
-      "sha256": "67a00136266f5caf52dc20843c6427983887a76d804dacbda69c4624383df63b",
+      "sha256": "b9a8bbc2c0462f0db9601e03562f765b5b599ec54e27dd934df0ac24e66a54fd",
       "bytes": 962
     },
     "profilePackageJson": {
@@ -107,7 +107,7 @@
     },
     "bootLog": {
       "file": "evidence/community-mobile-plugin/boot.log",
-      "sha256": "7d1118964a61574734b7fd157162fe871d2ee512de7a9c3a72830f667e01a510",
+      "sha256": "82a039ce1e9ece95f3752e836a506e52637ac1bf5b25021d19300f50f1a4c797",
       "bytes": 219
     }
   },
@@ -115,10 +115,10 @@
     "profileInit": {
       "exitCode": 0,
       "timedOut": false,
-      "durationMs": 253,
+      "durationMs": 171,
       "error": null
     }
   },
-  "finishedAt": "2026-12-14T15:32:15.756Z",
-  "evidenceDigest": "d7da130c1531778ea2de448d562187260192efe27c5307d8311bc699cdcacd07"
+  "finishedAt": "2026-12-15T10:20:03.917Z",
+  "evidenceDigest": "53e59be10ca69ae426418e71136cd6fe35dfe82e64271ae154ad37124eb18eed"
 }

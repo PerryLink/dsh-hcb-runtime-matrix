@@ -1,0 +1,18 @@
+$ /tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add @deepseek-ai/dsh-client-ui-exec-host@0.3.0-rc.2
+exit=0 timedOut=false durationMs=568
+--- stdout ---
+Progress: resolved 0, reused 1, downloaded 0, added 0
+Packages are hard linked from the content-addressable store to the virtual store.
+  Content-addressable store is at: /home/yy/.local/share/pnpm/store/v11
+  Virtual store is at:             node_modules/.pnpm
+Packages: +25
++++++++++++++++++++++++++
+Progress: resolved 25, reused 25, downloaded 0, added 25, done
+[WARN] Issues with peer dependencies found. Run "pnpm peers check" to list them.
+
+dependencies:
++ @deepseek-ai/dsh-client-ui-exec-host 0.3.0-rc.2
+
+Done in 71ms using pnpm v12.21.0
+
+--- stderr ---

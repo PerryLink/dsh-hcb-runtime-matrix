@@ -1,0 +1,17 @@
+$ /tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-plugin-guide@0.5.12
+exit=0 timedOut=false durationMs=1381
+--- stdout ---
+Progress: resolved 1, reused 0, downloaded 0, added 0
+Packages are hard linked from the content-addressable store to the virtual store.
+  Content-addressable store is at: /home/yy/.local/share/pnpm/store/v11
+  Virtual store is at:             node_modules/.pnpm
+Packages: +1
++
+Progress: resolved 1, reused 0, downloaded 1, added 1, done
+
+dependencies:
++ dsh-plugin-guide 0.5.12
+
+Done in 797ms using pnpm v12.21.0
+
+--- stderr ---

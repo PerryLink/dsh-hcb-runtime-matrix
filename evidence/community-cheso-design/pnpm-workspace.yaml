@@ -3,5 +3,3 @@ packages:
 
 nodeLinker: hoisted
 autoInstallPeers: false
-minimumReleaseAgeExclude:
-  - dsh-cheso-design@0.1.9

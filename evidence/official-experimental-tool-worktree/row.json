@@ -1,0 +1,120 @@
+{
+  "id": "official-experimental-tool-worktree",
+  "role": "core",
+  "class": "official-experimental-bundle",
+  "spec": "@deepseek-ai/dsh-experimental-tool-worktree@0.3.0-rc.2",
+  "name": "@deepseek-ai/dsh-experimental-tool-worktree",
+  "requestedVersion": "0.3.0-rc.2",
+  "selection": "Official DSH 0.3.0-rc.2 official experimental feature bundle (Model tool that creates and enters a new Git worktree). Shipped in the 0.3.0-rc.2 bundle set; npm dist-tag latest is stale (0.2.1-alpha.2), so pinned to @0.3.0-rc.2. Weekly downloads snapshot: 404560.",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-experimental-tool-worktree",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-15T10:22:34.584Z",
+  "resolved": {
+    "name": "@deepseek-ai/dsh-experimental-tool-worktree",
+    "version": "0.3.0-rc.2",
+    "description": "Model tool that creates and enters a new Git worktree",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {},
+    "dshPeers": {
+      "@deepseek-ai/dsh-tools": "0.3.0-rc.2",
+      "@deepseek-ai/dsh-experimental-worktree": "0.3.0-rc.2"
+    },
+    "dependencySpec": "0.3.0-rc.2",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "@deepseek-ai/dsh-experimental-tool-worktree"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 651,
+    "command": "/tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add @deepseek-ai/dsh-experimental-tool-worktree@0.3.0-rc.2",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 169,
+    "layerPresent": true,
+    "layerLine": 1420,
+    "layerHeader": "# == @deepseek-ai/dsh-experimental-tool-worktree",
+    "pluginRowMatches": 1,
+    "bundleDeclared": true,
+    "sha256": "f16c14165595370934fd2213a8a3c46bac12a19f89c62a4bb84e1de8e589a2bc",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 1981,
+    "durationMs": 3652,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:44661/?token=[REDACTED]",
+    "sha256": "3089b09633abc362426eb62a5c9988cb39753b37330dba5a1b0df310254fdae1",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [
+    "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/official-experimental-tool-worktree/install.log",
+      "sha256": "efedf69edb240504a5cdcd567f9385cd7e54b3b2231c0ab0ab2dc451d467b522",
+      "bytes": 730
+    },
+    "profilePackageJson": {
+      "file": "evidence/official-experimental-tool-worktree/profile-package.json",
+      "sha256": "cd75e6d81fa672c82d76035233e10cd724db3646e9fcfff7b7604e1635cd7006",
+      "bytes": 329
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/official-experimental-tool-worktree/pnpm-workspace.yaml",
+      "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+      "bytes": 61
+    },
+    "pluginPackageJson": {
+      "file": "evidence/official-experimental-tool-worktree/plugin-package.json",
+      "sha256": "dc017fe1935415705b88bd374a1e64ba5376d291408fdf69d97b258b5529b18b",
+      "bytes": 2492
+    },
+    "dumpConfig": {
+      "file": "evidence/official-experimental-tool-worktree/dump-config.yml",
+      "sha256": "f16c14165595370934fd2213a8a3c46bac12a19f89c62a4bb84e1de8e589a2bc",
+      "bytes": 51109
+    },
+    "bootLog": {
+      "file": "evidence/official-experimental-tool-worktree/boot.log",
+      "sha256": "3089b09633abc362426eb62a5c9988cb39753b37330dba5a1b0df310254fdae1",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 198,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-15T10:22:39.287Z",
+  "evidenceDigest": "cd76d88a4d61b803a218e5ce9864030406b29c19420d19cb568f4941aff873b9"
+}

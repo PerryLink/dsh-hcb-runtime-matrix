@@ -1,0 +1,130 @@
+{
+  "id": "perrylink-permission-rules",
+  "role": "core",
+  "class": "perrylink-hcb-roster",
+  "spec": "dsh-permission-rules@0.8.17",
+  "name": "dsh-permission-rules",
+  "requestedVersion": "0.8.17",
+  "selection": "HCB/PerryLink roster evaluated on 0.3.0-rc.2 (Declarative Claude Code-style permission rules plus a Codex-style process-level network policy for DeepSeek Harness: ordered allow/deny/ask rules w...). Pinned to observed latest 0.8.17 (published 2026-12-15); weekly downloads snapshot 1772.",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/dsh-permission-rules",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-15T10:26:03.503Z",
+  "resolved": {
+    "name": "dsh-permission-rules",
+    "version": "0.8.17",
+    "description": "Declarative Claude Code-style permission rules plus a Codex-style process-level network policy for DeepSeek Harness: ordered allow/deny/ask rules with tool-name, argument (glob/regex), workspace-path, and network-target (domain/ip/port/scheme) matching on the tools/pre-execute waterfall, a built-in local HTTP/CONNECT proxy governing shell subprocess traffic, three network modes mapped onto the official sandbox presets, full session-log audit, HMR rule reload, and a settings page with a rule editor, block counters, and recent interception lists.",
+    "license": "Apache-2.0",
+    "bundleDeclared": true,
+    "engines": {
+      "node": "^24.22.3 || >=26.13.1",
+      "dsh": ">=0.2.2-0 <0.4.0-0"
+    },
+    "dshPeers": {
+      "@deepseek-ai/dsh-agent": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.4.0-0 || >=0.2.1-0 <0.4.0-0 || >=0.2.2-0 <0.4.0-0 || >=0.2.3-0 <0.4.0-0 || >=0.3.0-0 <0.4.0-0",
+      "@deepseek-ai/dsh-commands": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.4.0-0 || >=0.2.1-0 <0.4.0-0 || >=0.2.2-0 <0.4.0-0 || >=0.2.3-0 <0.4.0-0 || >=0.3.0-0 <0.4.0-0",
+      "@deepseek-ai/dsh-llm": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.4.0-0 || >=0.2.1-0 <0.4.0-0 || >=0.2.2-0 <0.4.0-0 || >=0.2.3-0 <0.4.0-0 || >=0.3.0-0 <0.4.0-0",
+      "@deepseek-ai/dsh-session": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.4.0-0 || >=0.2.1-0 <0.4.0-0 || >=0.2.2-0 <0.4.0-0 || >=0.2.3-0 <0.4.0-0 || >=0.3.0-0 <0.4.0-0",
+      "@deepseek-ai/dsh-tools": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.4.0-0 || >=0.2.1-0 <0.4.0-0 || >=0.2.2-0 <0.4.0-0 || >=0.2.3-0 <0.4.0-0 || >=0.3.0-0 <0.4.0-0",
+      "@deepseek-ai/dsh-typert-protocol": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.4.0-0 || >=0.2.1-0 <0.4.0-0 || >=0.2.2-0 <0.4.0-0 || >=0.2.3-0 <0.4.0-0 || >=0.3.0-0 <0.4.0-0",
+      "@deepseek-ai/dsh-client-connection": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.4.0-0 || >=0.2.1-0 <0.4.0-0 || >=0.2.2-0 <0.4.0-0 || >=0.2.3-0 <0.4.0-0 || >=0.3.0-0 <0.4.0-0",
+      "@deepseek-ai/dsh-client-locale": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.4.0-0 || >=0.2.1-0 <0.4.0-0 || >=0.2.2-0 <0.4.0-0 || >=0.2.3-0 <0.4.0-0 || >=0.3.0-0 <0.4.0-0",
+      "@deepseek-ai/dsh-client-ui-settings": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.4.0-0 || >=0.2.1-0 <0.4.0-0 || >=0.2.2-0 <0.4.0-0 || >=0.2.3-0 <0.4.0-0 || >=0.3.0-0 <0.4.0-0"
+    },
+    "dependencySpec": "0.8.17",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "dsh-permission-rules"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 1504,
+    "command": "/tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-permission-rules@0.8.17",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 158,
+    "layerPresent": true,
+    "layerLine": 1420,
+    "layerHeader": "# == dsh-permission-rules",
+    "pluginRowMatches": 1,
+    "bundleDeclared": true,
+    "sha256": "1aa27d834365acab6265a48ffd8179e1f8f47df6ed10cab4a218bd6d2fc52b81",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 1804,
+    "durationMs": 3453,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:45143/?token=[REDACTED]",
+    "sha256": "27c91b8539dd1f1017c45936ac68358a32f31a870f77cb5b3da68a5ccae2cf63",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [
+    "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/perrylink-permission-rules/install.log",
+      "sha256": "483eb5868e75144b4e18424b38110040964f7c74c26218b01b23ec54954e8dcd",
+      "bytes": 845
+    },
+    "profilePackageJson": {
+      "file": "evidence/perrylink-permission-rules/profile-package.json",
+      "sha256": "fd5b056eb4abbda768920f0ba3861d1e0835c176c72f6acf7c8d3a5941ded79b",
+      "bytes": 279
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/perrylink-permission-rules/pnpm-workspace.yaml",
+      "sha256": "75186a8ed9ccfcea02b90f2aa8016b1ab8bdc17b5864f32fbd19a80097d03bcd",
+      "bytes": 119
+    },
+    "pluginPackageJson": {
+      "file": "evidence/perrylink-permission-rules/plugin-package.json",
+      "sha256": "8b9ad24ed5c73d8c5559b2d3b269c1008dfa229c2294767dc7d2ab7b359c6eba",
+      "bytes": 9456
+    },
+    "dumpConfig": {
+      "file": "evidence/perrylink-permission-rules/dump-config.yml",
+      "sha256": "1aa27d834365acab6265a48ffd8179e1f8f47df6ed10cab4a218bd6d2fc52b81",
+      "bytes": 51121
+    },
+    "bootLog": {
+      "file": "evidence/perrylink-permission-rules/boot.log",
+      "sha256": "27c91b8539dd1f1017c45936ac68358a32f31a870f77cb5b3da68a5ccae2cf63",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 147,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-15T10:26:08.809Z",
+  "evidenceDigest": "73be6f733a84b3a9b384715e307bc108e7b3ba0c7736167344eadf3fc26fc1cb"
+}

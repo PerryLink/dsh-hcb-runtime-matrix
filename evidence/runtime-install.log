@@ -1,8 +1,8 @@
-$ npm install --no-audit --no-fund --prefix /tmp/hcb030-6NYYxZ/runtime @deepseek-ai/dsh@0.3.0-rc.2
+$ npm install --no-audit --no-fund --prefix /tmp/hcb030-GAL39q/runtime @deepseek-ai/dsh@0.3.0-rc.2
 exit=0 timedOut=false
 --- stdout ---
 
-added 665 packages in 48s
+added 665 packages in 32s
 
 --- stderr ---
 npm warn deprecated node-domexception@1.0.0: Use your platform's native DOMException instead

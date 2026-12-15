@@ -11,7 +11,7 @@
   "buildPolicy": {
     "allowBuilds": []
   },
-  "startedAt": "2026-12-14T15:32:15.777Z",
+  "startedAt": "2026-12-15T10:20:03.939Z",
   "resolved": {
     "name": "dsh-windows-mcp",
     "version": "0.2.23",
@@ -35,8 +35,8 @@
     "exitCode": 0,
     "signal": null,
     "timedOut": false,
-    "durationMs": 478,
-    "command": "/tmp/hcb030-6NYYxZ/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-windows-mcp@0.2.23",
+    "durationMs": 669,
+    "command": "/tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-windows-mcp@0.2.23",
     "allowBuilds": [],
     "attemptedVersion": null,
     "blockedBuildScripts": [],
@@ -47,7 +47,7 @@
     "exitCode": 0,
     "signal": null,
     "timedOut": false,
-    "durationMs": 155,
+    "durationMs": 180,
     "layerPresent": true,
     "layerLine": 1420,
     "layerHeader": "# == dsh-windows-mcp",
@@ -59,13 +59,13 @@
   "boot": {
     "status": "ok",
     "phase": "settled",
-    "startupMs": 2579,
-    "durationMs": 4261,
+    "startupMs": 3650,
+    "durationMs": 5350,
     "exitCode": 0,
     "exitSignal": null,
     "forcedKill": false,
-    "startupUrl": "http://127.0.0.1:44941/?token=[REDACTED]",
-    "sha256": "35ff42d03b17a0d7bea6102131ea108b3ca52b1c6855dfd765cb384bbee2534a",
+    "startupUrl": "http://127.0.0.1:45245/?token=[REDACTED]",
+    "sha256": "b62636065c861ff00571a9957125de8db90dacd80004b3a20ccbe34c4c8af53d",
     "diagnostics": null,
     "error": null
   },
@@ -75,7 +75,7 @@
   "evidence": {
     "installLog": {
       "file": "evidence/community-windows-mcp/install.log",
-      "sha256": "44ceb756e63d5332e7ef5bd285546da613f54ea9f62b02bda1b3da79cff21d5b",
+      "sha256": "872679669ee2c9e61acede130b3cc141b6134b640682e701a56adfb5e5724aa4",
       "bytes": 743
     },
     "profilePackageJson": {
@@ -100,7 +100,7 @@
     },
     "bootLog": {
       "file": "evidence/community-windows-mcp/boot.log",
-      "sha256": "35ff42d03b17a0d7bea6102131ea108b3ca52b1c6855dfd765cb384bbee2534a",
+      "sha256": "b62636065c861ff00571a9957125de8db90dacd80004b3a20ccbe34c4c8af53d",
       "bytes": 219
     }
   },
@@ -108,10 +108,10 @@
     "profileInit": {
       "exitCode": 0,
       "timedOut": false,
-      "durationMs": 183,
+      "durationMs": 187,
       "error": null
     }
   },
-  "finishedAt": "2026-12-14T15:32:20.912Z",
-  "evidenceDigest": "ea12c5db80e26d446303f1c0138c1de679c13f4e4e566dff351d66300e6e2ce0"
+  "finishedAt": "2026-12-15T10:20:10.410Z",
+  "evidenceDigest": "8ad7c43db24bd65135858e913415f68e6500082bc1ff4031a245bf03574b9e4e"
 }

@@ -1,0 +1,26 @@
+$ /tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add @deepseek-ai/dsh-cua-mcp@0.3.0-rc.2
+exit=1 timedOut=false durationMs=719
+--- stdout ---
+Progress: resolved 0, reused 1, downloaded 0, added 0
+Packages are hard linked from the content-addressable store to the virtual store.
+  Content-addressable store is at: /home/yy/.local/share/pnpm/store/v11
+  Virtual store is at:             node_modules/.pnpm
+Packages: +89
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Progress: resolved 88, reused 90, downloaded 0, added 89, done
+[WARN] Issues with peer dependencies found. Run "pnpm peers check" to list them.
+
+dependencies:
++ @deepseek-ai/dsh-cua-mcp 0.3.0-rc.2
+
+
+--- stderr ---
+Error: ERR_PNPM_IGNORED_BUILDS
+
+  × adding a new package
+  ╰─▶ Ignored build scripts: @deepseek-ai/dsh-subprocess-local@0.3.0-rc.2,
+      koffi@3.1.1, node-pty@1.2.0-beta.15
+  help: Run "pnpm approve-builds" to pick which dependencies should be allowed
+        to run scripts.
+
+Command failed with exit code 1: pnpm add '@deepseek-ai/dsh-cua-mcp@0.3.0-rc.2'dsh: plugin command failed; diagnostics: /tmp/hcb030-GAL39q/rows/official-cua-mcp/dsh-home/profiles/hcb/.plugin-manager/logs/operation-zOTt4o/pnpm.log

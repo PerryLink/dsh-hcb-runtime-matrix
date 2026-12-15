@@ -1,0 +1,128 @@
+{
+  "id": "community-pet",
+  "role": "core",
+  "class": "community-high-download",
+  "spec": "dsh-pet@0.4.14",
+  "name": "dsh-pet",
+  "requestedVersion": "0.4.14",
+  "selection": "Top-6 community bundle by weekly downloads (53682 weekly, npm search API keywords:dsh-plugin, observed 2026-12-15): 吃白饭的蓝色大肥鱼，赖在 DeepSeek Harness 里不走了。平时爱玩魔方、爱吃各种零食、偶尔打个盹，闲不住就在桌面上溜达两圈，被你拖来甩去也照旧赖着；你忙起来它跟着忙前忙后，也会帮你打理余额钱包，闲下来爱碎碎念，还乐意陪你唠两句。. Pinned to observed latest 0.4.14 (published 2026-12-12).",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/dsh-pet",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-15T10:23:52.659Z",
+  "resolved": {
+    "name": "dsh-pet",
+    "version": "0.4.14",
+    "description": "吃白饭的蓝色大肥鱼，赖在 DeepSeek Harness 里不走了。平时爱玩魔方、爱吃各种零食、偶尔打个盹，闲不住就在桌面上溜达两圈，被你拖来甩去也照旧赖着；你忙起来它跟着忙前忙后，也会帮你打理余额钱包，闲下来爱碎碎念，还乐意陪你唠两句。",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {
+      "node": ">=22.12.0"
+    },
+    "dshPeers": {
+      "@deepseek-ai/dsh-agent-default-model": ">=0.2.0-rc.1",
+      "@deepseek-ai/dsh-client-connection": ">=0.2.0-rc.1",
+      "@deepseek-ai/dsh-client-ui-primitives": ">=0.2.0-rc.1",
+      "@deepseek-ai/dsh-commands": ">=0.2.0-rc.1",
+      "@deepseek-ai/dsh-credentials": ">=0.2.0-rc.1",
+      "@deepseek-ai/dsh-home-paths": ">=0.2.0-rc.1",
+      "@deepseek-ai/dsh-host-webserver": ">=0.2.0-rc.1",
+      "@deepseek-ai/dsh-llm": ">=0.2.0-rc.1"
+    },
+    "dependencySpec": "0.4.14",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "dsh-pet"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 3895,
+    "command": "/tmp/hcb030-GAL39q/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-pet@0.4.14",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 149,
+    "layerPresent": true,
+    "layerLine": 1420,
+    "layerHeader": "# == dsh-pet",
+    "pluginRowMatches": 1,
+    "bundleDeclared": true,
+    "sha256": "56ee91a3a4e7abf177ef3e009f808aff2dd7fcf3f2ee0e1ea7818ddeb7534f0b",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 1519,
+    "durationMs": 3167,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:45253/?token=[REDACTED]",
+    "sha256": "95489646429d812ae4aabe7cdae7d69553b46282a20618a10c6093d31d109028",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [
+    "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/community-pet/install.log",
+      "sha256": "d118e27c15db62aa1d3d0b128d7554091aecb8206dbbccff5bd0f188379d4a47",
+      "bytes": 805
+    },
+    "profilePackageJson": {
+      "file": "evidence/community-pet/profile-package.json",
+      "sha256": "cc962e2a2ce94487b8735d3c3a877cc3f92c9a4641e511b529368c0e7c125de3",
+      "bytes": 253
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/community-pet/pnpm-workspace.yaml",
+      "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+      "bytes": 61
+    },
+    "pluginPackageJson": {
+      "file": "evidence/community-pet/plugin-package.json",
+      "sha256": "576d71ffd8b00fecee8f40a70d0bc1ba02a2d7c8d3cb9cab126c3387383a584b",
+      "bytes": 8226
+    },
+    "dumpConfig": {
+      "file": "evidence/community-pet/dump-config.yml",
+      "sha256": "56ee91a3a4e7abf177ef3e009f808aff2dd7fcf3f2ee0e1ea7818ddeb7534f0b",
+      "bytes": 50965
+    },
+    "bootLog": {
+      "file": "evidence/community-pet/boot.log",
+      "sha256": "95489646429d812ae4aabe7cdae7d69553b46282a20618a10c6093d31d109028",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 151,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-15T10:24:00.052Z",
+  "evidenceDigest": "c164f083955cb26d385fc2d67e3c47213b59dbd297022a28453d31c57180233a"
+}
