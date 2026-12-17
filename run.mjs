@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * HCB 0.3.0-rc.2 runtime-tested MVP slice.
+ * HCB runtime-tested matrix runner (used for 0.3.0-rc.2 and 0.3.0-rc.3).
  *
  * For every plugin in plugins.json (a list of real npm DSH plugin specs) this
  * script:
@@ -151,7 +151,7 @@ function derivedRowStatus(install, dump, boot, noBoot) {
 // ---------------------------------------------------------------------------
 
 function usage() {
-  return `HCB 0.3.0-rc.2 runtime-tested MVP runner
+  return `HCB runtime-tested matrix runner
 
 Usage:
   node run.mjs --dry-run [--plugins plugins.json] [--json]
@@ -1065,7 +1065,7 @@ function buildDryRunPlan(opts, plugins, meta) {
 
 function printDryRun(plan) {
   const lines = [];
-  lines.push('HCB 0.3.0-rc.2 runtime matrix — DRY RUN (no filesystem/network/runtime side effects)');
+  lines.push('HCB runtime matrix — DRY RUN (no filesystem/network/runtime side effects)');
   lines.push(`runtime: ${plan.runtime.source} ${plan.runtime.bin}${plan.runtime.command ? `  (${plan.runtime.command})` : ''}`);
   lines.push(`template: ${plan.template}; boot: ${plan.bootEnabled ? 'enabled' : 'disabled'}; model calls: none`);
   lines.push(`plugins: ${plan.pluginCount} (core=${plan.coreCount}, control=${plan.controlCount})`);
@@ -1240,7 +1240,7 @@ async function main(argv = process.argv.slice(2)) {
   const matrixPath = path.join(outDir, 'matrix.json');
   const buildMatrix = (currentRows, inProgress) => ({
     schema: 'hcb-runtime-matrix/0.3.0-mvp/1',
-    task: 'HCB 0.3.0-rc.2 runtime-tested MVP slice',
+    task: `HCB ${opts.dshVersion} runtime-tested slice`,
     generatedAt: new Date().toISOString(),
     runDurationMs: Date.now() - runStarted,
     ...(inProgress ? { inProgress: true } : {}),

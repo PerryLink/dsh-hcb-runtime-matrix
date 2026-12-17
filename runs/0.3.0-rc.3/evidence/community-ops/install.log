@@ -1,0 +1,10 @@
+$ /tmp/hcb030-LiR3pl/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-ops@0.5.8
+exit=1 timedOut=false durationMs=912
+--- stdout ---
+
+--- stderr ---
+
+dsh: installation rejected: Plugin dsh-ops@0.5.8 is incompatible with dsh 0.3.0-rc.3: requirements {"engines.dsh":"0.3.0-alpha.1 || 0.3.0-rc.1 || 0.3.0-rc.2"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk explicitly, grant the exact-version exemption for dsh-ops@0.5.8 on dsh 0.3.0-rc.3 with `dsh plugin allow-version` or the plugin manager, then retry the installation or restart dsh. Exact-version exemption: not active.
+dsh: nothing was installed.
+dsh: to accept the risk, run: dsh plugin --profile hcb allow-version dsh-ops@0.5.8 --dsh-version 0.3.0-rc.3 --accept-risk
+dsh: plugin command failed; diagnostics: /tmp/hcb030-LiR3pl/rows/community-ops/dsh-home/profiles/hcb/.plugin-manager/logs/operation-BlawL8/pnpm.log

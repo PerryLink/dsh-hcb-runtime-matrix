@@ -1,0 +1,7 @@
+$ /tmp/hcb030-LiR3pl/runtime/node_modules/.bin/dsh --profile hcb --no-open --port 0
+status=ok phase=settled startupMs=1691 exit=0 signal=
+--- stdout ---
+dsh web: http://127.0.0.1:45463/?token=[REDACTED]
+
+--- stderr ---
+[whale-balance] 宿主信任栅栏不可用（connection.requestRejection 缺失）：已启用插件自带的回环/同源校验，所有路由（含写接口）仍受它保护；若本机 dsh 部署在非回环地址（反代/局域网），请用环境变量 DSHW_TRUSTED_HOSTS 声明允许的 Host（逗号分隔，可带端口）。

@@ -1,0 +1,122 @@
+{
+  "id": "official-experimental-liveshare",
+  "role": "core",
+  "class": "official-experimental-bundle",
+  "spec": "@deepseek-ai/dsh-experimental-liveshare@0.3.0-rc.3",
+  "name": "@deepseek-ai/dsh-experimental-liveshare",
+  "requestedVersion": "0.3.0-rc.3",
+  "selection": "Official DSH 0.3.0-rc.3 official experimental feature bundle (Opt-in LiveShare host bundle: share a Session through a separate Relay at the view or bounded-write tier, with forking and attachment uploads as in...). Shipped in the 0.3.0-rc.3 bundle set; npm dist-tag latest is stale (0.2.2-alpha.2), so pinned to @0.3.0-rc.3. Weekly downloads snapshot: 288573.",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-experimental-liveshare",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-17T04:46:01.637Z",
+  "resolved": {
+    "name": "@deepseek-ai/dsh-experimental-liveshare",
+    "version": "0.3.0-rc.3",
+    "description": "Opt-in LiveShare host bundle: share a Session through a separate Relay at the view or bounded-write tier, with forking and attachment uploads as independent switches",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {},
+    "dshPeers": {
+      "@deepseek-ai/dsh-scope": "0.3.0-rc.3",
+      "@deepseek-ai/dsh-fs": "0.3.0-rc.3",
+      "@deepseek-ai/dsh-tools": "0.3.0-rc.3",
+      "@deepseek-ai/dsh-error": "0.3.0-rc.3"
+    },
+    "dependencySpec": "0.3.0-rc.3",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "@deepseek-ai/dsh-experimental-liveshare"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 1105,
+    "command": "/tmp/hcb030-LiR3pl/runtime/node_modules/.bin/dsh plugin --profile hcb add @deepseek-ai/dsh-experimental-liveshare@0.3.0-rc.3",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 149,
+    "layerPresent": true,
+    "layerLine": 1430,
+    "layerHeader": "# == @deepseek-ai/dsh-experimental-liveshare",
+    "pluginRowMatches": 1,
+    "bundleDeclared": true,
+    "sha256": "24067f01a735f064e194875f79dba6f453437c05dabd2d7f18ec4fc6bceb082c",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 1901,
+    "durationMs": 3519,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:45339/?token=[REDACTED]",
+    "sha256": "fa2cf6e5b4cda1811caae564ee5ea47c49ee69b984843e73933c03f86c9ccb78",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [
+    "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/official-experimental-liveshare/install.log",
+      "sha256": "ce95f4b3110bc66bc90fb3575ccae5d97da037123ef52674814a2210104a9454",
+      "bytes": 1290
+    },
+    "profilePackageJson": {
+      "file": "evidence/official-experimental-liveshare/profile-package.json",
+      "sha256": "f9f250dcf146d120953c5bcd23e65fb54cdd47a646df400240f78388210fb2c9",
+      "bytes": 321
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/official-experimental-liveshare/pnpm-workspace.yaml",
+      "sha256": "76c2b83c8d819823ec5f9f105b43104e245cf3bcfab8fe7ea241b6e447e3e031",
+      "bytes": 540
+    },
+    "pluginPackageJson": {
+      "file": "evidence/official-experimental-liveshare/plugin-package.json",
+      "sha256": "b0ef299eb3ebbe8487a0f7e7fc28382013d5a61cf9fab94cde26b294de28f6bb",
+      "bytes": 7658
+    },
+    "dumpConfig": {
+      "file": "evidence/official-experimental-liveshare/dump-config.yml",
+      "sha256": "24067f01a735f064e194875f79dba6f453437c05dabd2d7f18ec4fc6bceb082c",
+      "bytes": 51954
+    },
+    "bootLog": {
+      "file": "evidence/official-experimental-liveshare/boot.log",
+      "sha256": "fa2cf6e5b4cda1811caae564ee5ea47c49ee69b984843e73933c03f86c9ccb78",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 145,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-17T04:46:06.589Z",
+  "evidenceDigest": "673aed01b18d717c4aa63ca16b98a5a905ef044e4ce56f6cd15277e92f333e65"
+}

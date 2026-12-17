@@ -1,0 +1,8 @@
+$ /tmp/hcb030-LiR3pl/runtime/node_modules/.bin/dsh --profile hcb --no-open --port 0
+status=ok phase=settled startupMs=1499 exit=0 signal=
+--- stdout ---
+[dsh-cost-meter] 已加载,账本:/tmp/hcb030-LiR3pl/rows/control-cost-meter-unpinned/dsh-home/storages/cost-meter/ledger.json
+[dsh-cost-meter] 会话存储后端: jsonl 文件;回填/导入按 JSONL 读取
+dsh web: http://127.0.0.1:44771/?token=[REDACTED]
+
+--- stderr ---

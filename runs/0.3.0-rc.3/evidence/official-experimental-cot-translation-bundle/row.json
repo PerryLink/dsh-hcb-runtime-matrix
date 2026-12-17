@@ -1,0 +1,117 @@
+{
+  "id": "official-experimental-cot-translation-bundle",
+  "role": "core",
+  "class": "official-experimental-bundle",
+  "spec": "@deepseek-ai/dsh-experimental-cot-translation-bundle@0.3.0-rc.3",
+  "name": "@deepseek-ai/dsh-experimental-cot-translation-bundle",
+  "requestedVersion": "0.3.0-rc.3",
+  "selection": "Official DSH 0.3.0-rc.3 official experimental feature bundle (Experimental machine translation of expanded reasoning). Shipped in the 0.3.0-rc.3 bundle set; npm dist-tag latest is stale (0.2.1-alpha.2), so pinned to @0.3.0-rc.3. Weekly downloads snapshot: 404262.",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-experimental-cot-translation-bundle",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-17T04:46:06.605Z",
+  "resolved": {
+    "name": "@deepseek-ai/dsh-experimental-cot-translation-bundle",
+    "version": "0.3.0-rc.3",
+    "description": "Experimental machine translation of expanded reasoning",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {},
+    "dshPeers": {},
+    "dependencySpec": "0.3.0-rc.3",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "@deepseek-ai/dsh-experimental-cot-translation-bundle"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 1542,
+    "command": "/tmp/hcb030-LiR3pl/runtime/node_modules/.bin/dsh plugin --profile hcb add @deepseek-ai/dsh-experimental-cot-translation-bundle@0.3.0-rc.3",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 125,
+    "layerPresent": true,
+    "layerLine": 1430,
+    "layerHeader": "# == @deepseek-ai/dsh-experimental-cot-translation-bundle",
+    "pluginRowMatches": 0,
+    "bundleDeclared": true,
+    "sha256": "5e914c02fed2cc672be6a2357a3f52fc2b93c40a62a3ad1a5f93d8e74777f382",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 1534,
+    "durationMs": 3218,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:46205/?token=[REDACTED]",
+    "sha256": "b240b3fea76b1f5c7fb5e4c384bea56b9cb8c01519b1608522a5100e09fd1663",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [
+    "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/official-experimental-cot-translation-bundle/install.log",
+      "sha256": "378a766cd8dea50afeddc0dbfed2383a227ca28868d87d84e0a84884f5e49f02",
+      "bytes": 1210
+    },
+    "profilePackageJson": {
+      "file": "evidence/official-experimental-cot-translation-bundle/profile-package.json",
+      "sha256": "b94dbddf6d70c381a5415fc78f3622d4f93bf6cc3c57fa4dcd2c85295b7d4bff",
+      "bytes": 347
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/official-experimental-cot-translation-bundle/pnpm-workspace.yaml",
+      "sha256": "c7e1125cde22e156a379cd87bfbee7e051ba40897460671ae0d3d532273e60bf",
+      "bytes": 424
+    },
+    "pluginPackageJson": {
+      "file": "evidence/official-experimental-cot-translation-bundle/plugin-package.json",
+      "sha256": "db5d09f433b3d962720c1f55828b865f61c508df91b0216bb8111d43b6debb2b",
+      "bytes": 1433
+    },
+    "dumpConfig": {
+      "file": "evidence/official-experimental-cot-translation-bundle/dump-config.yml",
+      "sha256": "5e914c02fed2cc672be6a2357a3f52fc2b93c40a62a3ad1a5f93d8e74777f382",
+      "bytes": 51507
+    },
+    "bootLog": {
+      "file": "evidence/official-experimental-cot-translation-bundle/boot.log",
+      "sha256": "b240b3fea76b1f5c7fb5e4c384bea56b9cb8c01519b1608522a5100e09fd1663",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 127,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-17T04:46:11.649Z",
+  "evidenceDigest": "c203c8c96fb97e4591f872bcd8ed5055bf98346b2c89459f18c2eaf3b443bd37"
+}

@@ -1,0 +1,127 @@
+{
+  "id": "control-manage-session-unpinned",
+  "role": "control",
+  "class": "control-release-age-resolution",
+  "spec": "dsh-manage-session",
+  "name": "dsh-manage-session",
+  "requestedVersion": null,
+  "selection": "Control: bare-name install of dsh-manage-session. On 2026-12-14 pnpm's release-age policy resolved an older release whose engines.dsh rejects 0.3.0-rc.2, while pinned 2.1.8 (core row) passes.",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/dsh-manage-session",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-17T04:44:20.174Z",
+  "resolved": {
+    "name": "dsh-manage-session",
+    "version": "2.1.62",
+    "description": "会话控制台：统一管理活跃与已归档会话 —— 归档（archive）视图、按工作区搜索、恢复、删除进回收站（可还原）、按周期压缩归档、四门会话体检。Session console for active and archived sessions: archive view, workspace search, restore, recycle-bin delete, periodic .tar.zst compaction and a four-gate health check. 侧栏入口优先落在顶部工具槽位（插件行之后），否则回落底栏；首屏零 I/O 标题源 + 分帧流式补齐。（原名 dsh-session-steward）",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {
+      "node": ">=20",
+      "dsh": ">=0.1.0-rc.2 <0.4.0-0"
+    },
+    "dshPeers": {
+      "@deepseek-ai/dsh-client-locale": "0.1.0-rc.2 || 0.1.0-rc.3 || 0.1.0-rc.6 || 0.1.0-rc.7 || 0.1.0-rc.8 || 0.1.1-rc.1 || 0.1.1-rc.2 || 0.1.2-rc.1 || 0.1.5-rc.1 || 0.1.5-rc.2 || 0.1.5-rc.3 || 0.1.7-rc.1 || 0.1.7-rc.2 || 0.2.0-rc.1 || 0.2.0-rc.2 || 0.2.1-rc.1 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.4 || 0.2.2-rc.5 || 0.3.0-rc.1 || 0.3.0-rc.2",
+      "@deepseek-ai/dsh-client-ui-context-menu": ">=0.2.2-alpha.3 <0.4.0-0",
+      "@deepseek-ai/dsh-client-ui-settings": "0.1.0-rc.2 || 0.1.0-rc.3 || 0.1.0-rc.6 || 0.1.0-rc.7 || 0.1.0-rc.8 || 0.1.1-rc.1 || 0.1.1-rc.2 || 0.1.2-rc.1 || 0.1.5-rc.1 || 0.1.5-rc.2 || 0.1.5-rc.3 || 0.1.7-rc.1 || 0.1.7-rc.2 || 0.2.0-rc.1 || 0.2.0-rc.2 || 0.2.1-rc.1 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.4 || 0.2.2-rc.5 || 0.3.0-rc.1 || 0.3.0-rc.2",
+      "@deepseek-ai/dsh-client-ui-settings-general": "0.1.0-rc.2 || 0.1.0-rc.3 || 0.1.0-rc.6 || 0.1.0-rc.7 || 0.1.0-rc.8 || 0.1.1-rc.1 || 0.1.1-rc.2 || 0.1.2-rc.1 || 0.1.5-rc.1 || 0.1.5-rc.2 || 0.1.5-rc.3 || 0.1.7-rc.1 || 0.1.7-rc.2 || 0.2.0-rc.1 || 0.2.0-rc.2 || 0.2.1-rc.1 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.4 || 0.2.2-rc.5 || 0.3.0-rc.1 || 0.3.0-rc.2",
+      "@deepseek-ai/dsh-client-ui-slots": "0.1.0-rc.2 || 0.1.0-rc.3 || 0.1.0-rc.6 || 0.1.0-rc.7 || 0.1.0-rc.8 || 0.1.1-rc.1 || 0.1.1-rc.2 || 0.1.2-rc.1 || 0.1.5-rc.1 || 0.1.5-rc.2 || 0.1.5-rc.3 || 0.1.7-rc.1 || 0.1.7-rc.2 || 0.2.0-rc.1 || 0.2.0-rc.2 || 0.2.1-rc.1 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.4 || 0.2.2-rc.5 || 0.3.0-rc.1 || 0.3.0-rc.2",
+      "@deepseek-ai/dsh-session": "0.1.0-rc.2 || 0.1.0-rc.3 || 0.1.0-rc.6 || 0.1.0-rc.7 || 0.1.0-rc.8 || 0.1.1-rc.1 || 0.1.1-rc.2 || 0.1.2-rc.1 || 0.1.5-rc.1 || 0.1.5-rc.2 || 0.1.5-rc.3 || 0.1.7-rc.1 || 0.1.7-rc.2 || 0.2.0-rc.1 || 0.2.0-rc.2 || 0.2.1-rc.1 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.4 || 0.2.2-rc.5 || 0.3.0-rc.1 || 0.3.0-rc.2"
+    },
+    "dependencySpec": "^2.1.62",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "dsh-manage-session"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 1308,
+    "command": "/tmp/hcb030-LiR3pl/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-manage-session",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 165,
+    "layerPresent": true,
+    "layerLine": 1430,
+    "layerHeader": "# == dsh-manage-session",
+    "pluginRowMatches": 1,
+    "bundleDeclared": true,
+    "sha256": "1517bc9ab23c2d8189429388f78e92f7fd7f9a464153bfebb6677ee8c4f81d1a",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 1517,
+    "durationMs": 3139,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:45341/?token=[REDACTED]",
+    "sha256": "ae3bc865c14dac239fdeb6fb4fac869e23e3ee252ff5f0a8c39cdfc9825bcacf",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [
+    "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/control-manage-session-unpinned/install.log",
+      "sha256": "fbc0a1defaca39c27aa1e879bcae3caf43cbcc67437eb14f6e0f43be46d2dfe0",
+      "bytes": 660
+    },
+    "profilePackageJson": {
+      "file": "evidence/control-manage-session-unpinned/profile-package.json",
+      "sha256": "4d948d28c19e86ac9352cc5012572075d793e3f3e034d53b785226fc165cbc3c",
+      "bytes": 276
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/control-manage-session-unpinned/pnpm-workspace.yaml",
+      "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+      "bytes": 61
+    },
+    "pluginPackageJson": {
+      "file": "evidence/control-manage-session-unpinned/plugin-package.json",
+      "sha256": "bf8a53359f4758ecd5fd5a7b1b2f0ac86190ccd4c43d6227a67424553fcf53db",
+      "bytes": 7207
+    },
+    "dumpConfig": {
+      "file": "evidence/control-manage-session-unpinned/dump-config.yml",
+      "sha256": "1517bc9ab23c2d8189429388f78e92f7fd7f9a464153bfebb6677ee8c4f81d1a",
+      "bytes": 51315
+    },
+    "bootLog": {
+      "file": "evidence/control-manage-session-unpinned/boot.log",
+      "sha256": "ae3bc865c14dac239fdeb6fb4fac869e23e3ee252ff5f0a8c39cdfc9825bcacf",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 135,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-17T04:44:24.957Z",
+  "evidenceDigest": "796a59c09a47ca507f57c9487ba421804a37e51c04dfd12cebb8d5bbb0d30344"
+}

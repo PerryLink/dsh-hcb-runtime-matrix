@@ -1,0 +1,121 @@
+{
+  "id": "official-wecom",
+  "role": "core",
+  "class": "official-connector",
+  "spec": "@deepseek-ai/dsh-wecom@0.3.0-rc.3",
+  "name": "@deepseek-ai/dsh-wecom",
+  "requestedVersion": "0.3.0-rc.3",
+  "selection": "Official WeCom connector; pinned to 0.3.0-rc.3 because npm latest is 0.2.3-alpha.1.",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-wecom",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-17T04:43:06.746Z",
+  "resolved": {
+    "name": "@deepseek-ai/dsh-wecom",
+    "version": "0.3.0-rc.3",
+    "description": "WeCom plugin: the official wecom-cli with its skills, and authorization from the Plugins page",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {},
+    "dshPeers": {
+      "@deepseek-ai/dsh-cli-account": "0.3.0-rc.3",
+      "@deepseek-ai/dsh-upstream-skills": "0.3.0-rc.3"
+    },
+    "dependencySpec": "0.3.0-rc.3",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "@deepseek-ai/dsh-wecom"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 978,
+    "command": "/tmp/hcb030-LiR3pl/runtime/node_modules/.bin/dsh plugin --profile hcb add @deepseek-ai/dsh-wecom@0.3.0-rc.3",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 129,
+    "layerPresent": true,
+    "layerLine": 1430,
+    "layerHeader": "# == @deepseek-ai/dsh-wecom",
+    "pluginRowMatches": 1,
+    "bundleDeclared": true,
+    "sha256": "d4dd4bc714504fc831e30481b408c6b817f47cb18f07013be9f9f50c95e8e9f4",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 1543,
+    "durationMs": 3257,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:45845/?token=[REDACTED]",
+    "sha256": "1a84fd1b0988396206c9666c13a77b54df9e85d5ceaaa6419b89baa0529f62d3",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [
+    "install: Agent skills awaiting approval: @deepseek-ai/dsh-wecom.",
+    "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/official-wecom/install.log",
+      "sha256": "e5e2a92561279e0cf10a2db746efc978f048152fa06ef1ca95492f19e3638c30",
+      "bytes": 999
+    },
+    "profilePackageJson": {
+      "file": "evidence/official-wecom/profile-package.json",
+      "sha256": "5a94e58bd16d89786be5efda42debc005838cc008f51eb8bfe27fd9ad2239d05",
+      "bytes": 287
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/official-wecom/pnpm-workspace.yaml",
+      "sha256": "b4378d7b6905edc3013dc057a66e7eaf2e824a011a1ce32974a956c5893f94fa",
+      "bytes": 173
+    },
+    "pluginPackageJson": {
+      "file": "evidence/official-wecom/plugin-package.json",
+      "sha256": "452354feb68504553b3cc7e0d297cc887732830086c99e58e4e568fc3984f208",
+      "bytes": 1877
+    },
+    "dumpConfig": {
+      "file": "evidence/official-wecom/dump-config.yml",
+      "sha256": "d4dd4bc714504fc831e30481b408c6b817f47cb18f07013be9f9f50c95e8e9f4",
+      "bytes": 51312
+    },
+    "bootLog": {
+      "file": "evidence/official-wecom/boot.log",
+      "sha256": "1a84fd1b0988396206c9666c13a77b54df9e85d5ceaaa6419b89baa0529f62d3",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 128,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-17T04:43:11.275Z",
+  "evidenceDigest": "5220eaa64d329c899e386004bbb432390d7854025fc2fd78f260f1343a48dfd6"
+}

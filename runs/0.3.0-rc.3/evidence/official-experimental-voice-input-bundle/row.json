@@ -1,0 +1,117 @@
+{
+  "id": "official-experimental-voice-input-bundle",
+  "role": "core",
+  "class": "official-experimental-bundle",
+  "spec": "@deepseek-ai/dsh-experimental-voice-input-bundle@0.3.0-rc.3",
+  "name": "@deepseek-ai/dsh-experimental-voice-input-bundle",
+  "requestedVersion": "0.3.0-rc.3",
+  "selection": "Official DSH 0.3.0-rc.3 official experimental feature bundle (Experimental voice input with DeepSeek cloud recognition through a DeepSeek account or API key, and optional local SenseVoice). Shipped in the 0.3.0-rc.3 bundle set; npm dist-tag latest is stale (0.1.7-alpha.1), so pinned to @0.3.0-rc.3. Weekly downloads snapshot: 632125.",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-experimental-voice-input-bundle",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-17T04:45:48.215Z",
+  "resolved": {
+    "name": "@deepseek-ai/dsh-experimental-voice-input-bundle",
+    "version": "0.3.0-rc.3",
+    "description": "Experimental voice input with DeepSeek cloud recognition through a DeepSeek account or API key, and optional local SenseVoice",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {},
+    "dshPeers": {},
+    "dependencySpec": "0.3.0-rc.3",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "@deepseek-ai/dsh-experimental-voice-input-bundle"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 1122,
+    "command": "/tmp/hcb030-LiR3pl/runtime/node_modules/.bin/dsh plugin --profile hcb add @deepseek-ai/dsh-experimental-voice-input-bundle@0.3.0-rc.3",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 133,
+    "layerPresent": true,
+    "layerLine": 1430,
+    "layerHeader": "# == @deepseek-ai/dsh-experimental-voice-input-bundle",
+    "pluginRowMatches": 0,
+    "bundleDeclared": true,
+    "sha256": "2df2125b64a5642dbc02d233aa76de83ce7419ea9d93bbc5af5df3e1f28c7b7c",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 1426,
+    "durationMs": 3046,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:45299/?token=[REDACTED]",
+    "sha256": "996e882f2864171e959213051555bfba6ad4e4e3250c016647600754cb189fa7",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [
+    "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/official-experimental-voice-input-bundle/install.log",
+      "sha256": "b126beee9d7f4eb7e7b04c2bae70f318e6397cf5baa5b883297bb177fa7c4c77",
+      "bytes": 1380
+    },
+    "profilePackageJson": {
+      "file": "evidence/official-experimental-voice-input-bundle/profile-package.json",
+      "sha256": "e62fdb0dd4268f3169df5f8ecb67392b052075dd4cae0a6baed08f8ba962fe87",
+      "bytes": 339
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/official-experimental-voice-input-bundle/pnpm-workspace.yaml",
+      "sha256": "b85852c231e74e4a2f0c09f6640bebbd37122a3039683b6b2496020918ebaeb4",
+      "bytes": 609
+    },
+    "pluginPackageJson": {
+      "file": "evidence/official-experimental-voice-input-bundle/plugin-package.json",
+      "sha256": "1b04175ffe7dfdd5eec0723dc39b5f818cb00ba8d8795dd4c9925ba95460b140",
+      "bytes": 1705
+    },
+    "dumpConfig": {
+      "file": "evidence/official-experimental-voice-input-bundle/dump-config.yml",
+      "sha256": "2df2125b64a5642dbc02d233aa76de83ce7419ea9d93bbc5af5df3e1f28c7b7c",
+      "bytes": 51885
+    },
+    "bootLog": {
+      "file": "evidence/official-experimental-voice-input-bundle/boot.log",
+      "sha256": "996e882f2864171e959213051555bfba6ad4e4e3250c016647600754cb189fa7",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 148,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-17T04:45:52.692Z",
+  "evidenceDigest": "e60132eac4452cf69b2fecf8abcfb34b96447ad39a6b2237ffffd5eaf3785522"
+}

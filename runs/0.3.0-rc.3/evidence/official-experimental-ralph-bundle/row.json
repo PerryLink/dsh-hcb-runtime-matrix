@@ -1,0 +1,117 @@
+{
+  "id": "official-experimental-ralph-bundle",
+  "role": "core",
+  "class": "official-experimental-bundle",
+  "spec": "@deepseek-ai/dsh-experimental-ralph-bundle@0.3.0-rc.3",
+  "name": "@deepseek-ai/dsh-experimental-ralph-bundle",
+  "requestedVersion": "0.3.0-rc.3",
+  "selection": "Official DSH 0.3.0-rc.3 official experimental feature bundle (Run explicitly requested repeated work with fresh agents.). Shipped in the 0.3.0-rc.3 bundle set; npm dist-tag latest is stale (0.2.1-alpha.2), so pinned to @0.3.0-rc.3. Weekly downloads snapshot: 403181.",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-experimental-ralph-bundle",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-17T04:45:57.180Z",
+  "resolved": {
+    "name": "@deepseek-ai/dsh-experimental-ralph-bundle",
+    "version": "0.3.0-rc.3",
+    "description": "Run explicitly requested repeated work with fresh agents.",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {},
+    "dshPeers": {},
+    "dependencySpec": "0.3.0-rc.3",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "@deepseek-ai/dsh-experimental-ralph-bundle"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 1031,
+    "command": "/tmp/hcb030-LiR3pl/runtime/node_modules/.bin/dsh plugin --profile hcb add @deepseek-ai/dsh-experimental-ralph-bundle@0.3.0-rc.3",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 132,
+    "layerPresent": true,
+    "layerLine": 1430,
+    "layerHeader": "# == @deepseek-ai/dsh-experimental-ralph-bundle",
+    "pluginRowMatches": 0,
+    "bundleDeclared": true,
+    "sha256": "7b9251d8cca6538db6b85a846aa18401078645694f65a92ebd352521d24ebad6",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 1432,
+    "durationMs": 3125,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:46557/?token=[REDACTED]",
+    "sha256": "18f92221176d00aa358b631ba1b401d4fb193f740feaa48907f28f18ba32fbfc",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [
+    "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/official-experimental-ralph-bundle/install.log",
+      "sha256": "7ae9de5ddb76133b600dbff13865a489910df88dbda94268a8e0ed1986b7c66c",
+      "bytes": 1090
+    },
+    "profilePackageJson": {
+      "file": "evidence/official-experimental-ralph-bundle/profile-package.json",
+      "sha256": "214952ec2cb56e3b1905412efedb0ffdd8aeed5472a9d9d6909d94d95e399c41",
+      "bytes": 327
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/official-experimental-ralph-bundle/pnpm-workspace.yaml",
+      "sha256": "308d32c2741e392953daffbf3caf85ce34729141d079738c845657e828fde95b",
+      "bytes": 325
+    },
+    "pluginPackageJson": {
+      "file": "evidence/official-experimental-ralph-bundle/plugin-package.json",
+      "sha256": "2a796066658cbd49b3f4583d00883c6ac024cef7951ac8e4f79cdeb96763c565",
+      "bytes": 1332
+    },
+    "dumpConfig": {
+      "file": "evidence/official-experimental-ralph-bundle/dump-config.yml",
+      "sha256": "7b9251d8cca6538db6b85a846aa18401078645694f65a92ebd352521d24ebad6",
+      "bytes": 51636
+    },
+    "bootLog": {
+      "file": "evidence/official-experimental-ralph-bundle/boot.log",
+      "sha256": "18f92221176d00aa358b631ba1b401d4fb193f740feaa48907f28f18ba32fbfc",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 125,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-17T04:46:01.622Z",
+  "evidenceDigest": "090065b8723f0b275ed5d09dce6eea45facae775c977d63af4dbb1187504ba13"
+}

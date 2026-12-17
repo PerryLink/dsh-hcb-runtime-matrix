@@ -1,0 +1,14 @@
+packages:
+  - .
+
+nodeLinker: hoisted
+autoInstallPeers: false
+minimumReleaseAgeExclude:
+  - '@deepseek-ai/dsh-brand@0.3.0-rc.3'
+  - '@deepseek-ai/dsh-client-ui-read-aloud@0.3.0-rc.3'
+  - '@deepseek-ai/dsh-read-aloud-bundle@0.3.0-rc.3'
+  - '@deepseek-ai/dsh-read-aloud@0.3.0-rc.3'
+  - '@deepseek-ai/dsh-text-to-speech-deepseek@0.3.0-rc.3'
+  - '@deepseek-ai/dsh-text-to-speech@0.3.0-rc.3'
+  - '@deepseek-ai/dsh-timeout@0.3.0-rc.3'
+  - '@deepseek-ai/dsh-util-values@0.3.0-rc.3'

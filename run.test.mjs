@@ -207,6 +207,26 @@ test('filterPlugins filters by id, name or spec and rejects unknown tokens', () 
   assert.throws(() => filterPlugins(plugins, ['does-not-exist']), /matched no plugin/);
 });
 
+test('0.3.0-rc.3 input list keeps the 83 rows and only moves official pins to rc.3', () => {
+  const { plugins, meta } = loadPlugins(path.join(TEST_DIR, 'plugins.0.3.0-rc.3.json'));
+  const rc2 = loadPlugins(PLUGINS_FILE).plugins;
+  assert.equal(plugins.length, rc2.length);
+  assert.deepEqual(plugins.map((plugin) => plugin.id), rc2.map((plugin) => plugin.id));
+  for (const plugin of plugins) {
+    const before = rc2.find((candidate) => candidate.id === plugin.id);
+    const repinned = (plugin.class.startsWith('official-') && plugin.role === 'core')
+      || plugin.id === 'control-tencent-meeting-build-gate';
+    if (repinned) {
+      assert.match(plugin.spec, /@0\.3\.0-rc\.3$/, `${plugin.id} should be re-pinned to 0.3.0-rc.3`);
+    } else {
+      assert.equal(plugin.spec, before.spec, `${plugin.id} should keep its 0.3.0-rc.2 list spec`);
+    }
+  }
+  assert.equal(meta.observedAt, '2026-12-15');
+  assert.equal(meta.updatedAt, '2026-12-17');
+  assert.match(meta.notes, /0\.3\.0-rc\.3/);
+});
+
 test('dry-run CLI is side-effect free and reports the full plan', () => {
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'hcb030-test-'));
   const outDir = path.join(tmp, 'out');

@@ -1,0 +1,10 @@
+packages:
+  - .
+
+nodeLinker: hoisted
+autoInstallPeers: false
+minimumReleaseAgeExclude:
+  - '@deepseek-ai/dsh-experimental-tool-worktree@0.3.0-rc.3'
+  - '@deepseek-ai/dsh-experimental-worktree@0.3.0-rc.3'
+  - '@deepseek-ai/dsh-sandbox-policy-git@0.3.0-rc.3'
+  - '@deepseek-ai/dsh-timeout@0.3.0-rc.3'

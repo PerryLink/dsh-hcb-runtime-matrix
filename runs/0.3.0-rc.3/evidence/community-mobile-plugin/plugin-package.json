@@ -1,0 +1,141 @@
+{
+  "name": "dsh-mobile-plugin",
+  "version": "0.5.187",
+  "description": "Mobile API (/api/mobile/v1) and relay client for the DSH mobile app — desktop profile build (dsh 0.2.x / 0.3.x, peers resolved by the host)",
+  "license": "MIT",
+  "icon": "./icon.png",
+  "engines": {
+    "dsh": ">=0.2.0-0 || ^0.3.0-alpha.1"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "bin": {
+    "dsh-mobile-plugin": "host.js",
+    "dsh-mobile-plugin-pair": "lib/cli/pair.cjs"
+  },
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/WNLUO/dsh-mobile-plugin.git"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "deepseek-harness-plugin",
+    "cordis-plugin",
+    "plugin",
+    "mobile",
+    "remote-control",
+    "headless",
+    "relay",
+    "tunnel",
+    "lan",
+    "android",
+    "ios"
+  ],
+  "files": [
+    "host.js",
+    "cordis.patch.yml",
+    "cordis.mobile-host.yml",
+    "config/**/*.yml",
+    "config/**/skills/**",
+    "lib/**/*.js",
+    "lib/**/*.cjs",
+    "lib/**/*.html",
+    "lib/**/package.json",
+    "native/**",
+    "dsh-mobile-credentials",
+    "locale/*.json",
+    "icon.png",
+    "skills/**",
+    "extensions/**",
+    "extension-registry/index.json",
+    "docs/extension-authoring.md",
+    "docs/chat-embed.md",
+    "docs/extension-distribution.md",
+    "docs/extension-balance-cutover.md",
+    "docs/extension-sample/**",
+    "README.md"
+  ],
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/",
+    "access": "public"
+  },
+  "scripts": {
+    "start": "node host.js",
+    "test": "node --test --test-concurrency=1 test/*.test.cjs && node test/lan-direct-e2e.cjs && node test/sidecar-facade.cjs",
+    "sync:author-docs": "node scripts/sync-author-docs.mjs",
+    "check:author-docs": "node scripts/sync-author-docs.mjs --check",
+    "release:check": "node scripts/preflight-release.mjs"
+  },
+  "dependencies": {
+    "bonjour-service": "1.4.4",
+    "qrcode": "1.5.4",
+    "ws": "8.23.1"
+  },
+  "optionalDependencies": {
+    "dsh-mobile-shell-darwin-arm64": "0.1.3",
+    "dsh-mobile-shell-darwin-x64": "0.1.3",
+    "dsh-mobile-shell-linux-arm64": "0.1.3",
+    "dsh-mobile-shell-linux-x64": "0.1.3",
+    "dsh-mobile-shell-win32-x64": "0.1.3",
+    "dsh-mobile-tailcat-darwin-arm64": "1.1.12",
+    "dsh-mobile-tailcat-darwin-x64": "1.1.12",
+    "dsh-mobile-tailcat-linux-arm64": "1.1.12",
+    "dsh-mobile-tailcat-linux-x64": "1.1.12",
+    "dsh-mobile-tailcat-win32-x64": "1.1.12",
+    "dsh-mobile-tailcat-win32-arm64": "1.1.12"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": ">=4.0.1 || >=4.0.1-rc.1 <4.0.2-0 || >=4.0.5-alpha.1 <4.0.6-0 || >=4.0.6-alpha.1 <4.0.7-0 || >=4.2.0-alpha.1 <4.2.1-0",
+    "@deepseek-ai/dsh-client-locale": "^0.1.1-rc.2 || ^0.2.0-rc.1 || ^0.2.1-rc.2 || ^0.2.2-rc.1 || ^0.2.3-alpha.1 || ^0.3.0-alpha.1",
+    "@deepseek-ai/dsh-settings": "^0.1.1-rc.2 || ^0.2.0-rc.1 || ^0.2.1-rc.2 || ^0.2.2-rc.1 || ^0.2.3-alpha.1 || ^0.3.0-alpha.1",
+    "@deepseek-ai/dsh-tools": "^0.1.1-rc.2 || ^0.2.0-rc.1 || ^0.2.1-rc.2 || ^0.2.2-rc.1 || ^0.2.3-alpha.1 || ^0.3.0-alpha.1",
+    "@deepseek-ai/schemastery": ">=3.18.1 || >=3.18.1-rc.1 <3.18.2-0 || >=3.18.5-alpha.1 <3.18.6-0 || >=3.18.6-alpha.1 <3.18.7-0 || >=3.20.0-alpha.1 <3.20.1-0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-renderer"
+      ]
+    }
+  },
+  "devDependencies": {
+    "@deepseek-ai/dsh-host-directory-picker-browse": "^0.2.1-rc.3 || ^0.2.2-rc.1 || ^0.2.3-alpha.1 || ^0.3.0-alpha.1",
+    "@deepseek-ai/dsh-tool-ask-user": "^0.2.1-rc.3 || ^0.2.2-rc.1 || ^0.2.3-alpha.1 || ^0.3.0-alpha.1",
+    "@deepseek-ai/dsh-tool-present": "^0.2.1-rc.3 || ^0.2.2-rc.1 || ^0.2.3-alpha.1 || ^0.3.0-alpha.1",
+    "yaml": "2.9.1"
+  },
+  "dshMobileReleaseNotes": {
+    "version": "0.5.187",
+    "kinds": [
+      "feature",
+      "fix"
+    ],
+    "notes": {
+      "zh-Hans": "- relay.json 里 mqttFallback 设为 false 就能彻底关掉 MQTT 保底，不再拉远端 broker 清单、不连公共 broker\n- 手机读过会话后同步宿主已读水位，桌面上的已读绿点不再对不上\n- 三个平台各只留一个下载入口，下载按钮点击直达",
+      "zh-Hant": "- relay.json 裡把 mqttFallback 設為 false 就能徹底關掉 MQTT 保底，不再拉遠端 broker 清單、不連公共 broker\n- 手機讀過工作階段後同步宿主已讀水位，桌面上的已讀綠點不再對不上\n- 三個平台各只留一個下載入口，下載按鈕點擊直達",
+      "en": "- Set mqttFallback to false in relay.json to fully turn off the MQTT fallback: no remote broker list is fetched and no public broker is contacted.\n- Reading a session on the phone now syncs the host's last-read watermark, so the read indicator on the desktop stays in sync.\n- Each platform now shows a single download entry, and the download button opens it directly.",
+      "ja": "- relay.json で mqttFallback を false にすると MQTT 保回線を完全に停止でき、リモート broker 一覧の取得も公共 broker への接続も行われません。\n- スマホでセッションを読むとホストの既読水位が同期され、デスクトップの既読表示がずれなくなりました。\n- 各プラットフォームのダウンロード導線を一つに絞り、ボタンを押すと直接開くようになりました。",
+      "ko": "- relay.json에서 mqttFallback을 false로 설정하면 MQTT 백업 회선을 완전히 끌 수 있습니다. 원격 broker 목록을 가져오거나 공용 broker에 연결하지 않습니다.\n- 휴대전화에서 세션을 읽으면 호스트의 읽음 상태가 동기화되어 데스크톱의 읽음 표시가 더 이상 어긋나지 않습니다.\n- 각 플랫폼마다 다운로드 진입점을 하나만 남겼고, 버튼을 누르면 바로 열립니다.",
+      "de": "- Wenn du mqttFallback in der relay.json auf false setzt, wird die MQTT-Ersatzverbindung vollständig abgeschaltet: Es wird keine entfernte Broker-Liste geladen und kein öffentlicher Broker kontaktiert.\n- Das Lesen einer Sitzung auf dem Telefon synchronisiert jetzt den Lesestand des Hosts, sodass die Gelesen-Anzeige auf dem Desktop nicht mehr auseinanderläuft.\n- Für jede Plattform gibt es jetzt nur noch einen Download-Einstieg, und der Button öffnet direkt.",
+      "es": "- Pon mqttFallback en false en relay.json para desactivar por completo el respaldo MQTT: no se descarga la lista remota de brokers ni se contacta a ningún broker público.\n- Leer una sesión en el teléfono ahora sincroniza el marcador de lectura del host, así que el indicador de leído en el escritorio ya no se desajusta.\n- Cada plataforma tiene ahora una sola entrada de descarga y el botón abre directamente.",
+      "fr": "- Définissez mqttFallback sur false dans relay.json pour désactiver complètement le secours MQTT : aucune liste distante de brokers n'est récupérée et aucun broker public n'est contacté.\n- La lecture d'une session sur le téléphone synchronise désormais le curseur de lecture de l'hôte, donc l'indicateur « lu » sur le bureau ne se désynchronise plus.\n- Chaque plateforme n'affiche plus qu'une seule entrée de téléchargement, et le bouton l'ouvre directement.",
+      "pt": "- Defina mqttFallback como false no relay.json para desativar completamente o fallback MQTT: a lista remota de brokers não é carregada e nenhum broker público é contatado.\n- Ler uma sessão no celular agora sincroniza o marcador de leitura do host, então o indicador de lido na área de trabalho não fica mais divergente.\n- Cada plataforma agora tem apenas uma entrada de download, e o botão abre diretamente.",
+      "ru": "- Установите mqttFallback в false в relay.json, чтобы полностью отключить резервный канал MQTT: список удалённых брокеров не загружается и публичные брокеры не используются.\n- При чтении сессии на телефоне теперь синхронизируется отметка прочитанного на хосте, и индикатор прочтения на рабочем столе больше не расходится.\n- Для каждой платформы остался один пункт скачивания, и кнопка открывает его напрямую.",
+      "tr": "- MQTT yedeğini tamamen kapatmak için relay.json içinde mqttFallback değerini false yapın: uzak broker listesi indirilmez ve herkese açık broker'a bağlanılmaz.\n- Telefonda bir oturum okunduğunda artık ana bilgisayarın okunma işareti eşitlenir, masaüstündeki okundu göstergesi bozulmaz.\n- Her platformda tek bir indirme girişi kaldı ve düğme doğrudan açılıyor."
+    }
+  }
+}

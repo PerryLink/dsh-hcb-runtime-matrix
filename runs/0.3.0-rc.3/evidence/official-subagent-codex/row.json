@@ -1,0 +1,124 @@
+{
+  "id": "official-subagent-codex",
+  "role": "core",
+  "class": "official-on-demand",
+  "spec": "@deepseek-ai/dsh-subagent-codex@0.3.0-rc.3",
+  "name": "@deepseek-ai/dsh-subagent-codex",
+  "requestedVersion": "0.3.0-rc.3",
+  "selection": "Official on-demand Codex subagent provider bundle; pinned to 0.3.0-rc.3 (npm latest tag is 0.0.1-rc.1).",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-subagent-codex",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-17T04:42:57.762Z",
+  "resolved": {
+    "name": "@deepseek-ai/dsh-subagent-codex",
+    "version": "0.3.0-rc.3",
+    "description": "One-shot Codex subagent provider over the official app-server protocol",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {},
+    "dshPeers": {
+      "@deepseek-ai/dsh-error": "0.3.0-rc.3",
+      "@deepseek-ai/dsh-llm": "0.3.0-rc.3",
+      "@deepseek-ai/dsh-session": "0.3.0-rc.3",
+      "@deepseek-ai/dsh-subagent": "0.3.0-rc.3",
+      "@deepseek-ai/dsh-subprocess": "0.3.0-rc.3",
+      "@deepseek-ai/dsh-timeout": "0.3.0-rc.3"
+    },
+    "dependencySpec": "0.3.0-rc.3",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "@deepseek-ai/dsh-subagent-codex"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 1115,
+    "command": "/tmp/hcb030-LiR3pl/runtime/node_modules/.bin/dsh plugin --profile hcb add @deepseek-ai/dsh-subagent-codex@0.3.0-rc.3",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 130,
+    "layerPresent": true,
+    "layerLine": 1430,
+    "layerHeader": "# == @deepseek-ai/dsh-subagent-codex",
+    "pluginRowMatches": 1,
+    "bundleDeclared": true,
+    "sha256": "69d79a9b56d4ce7f0a06c4c07ef1955d934ea0ca37ab17e1d51f10371546906d",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 1393,
+    "durationMs": 3020,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:45521/?token=[REDACTED]",
+    "sha256": "dd998466e8b6ec01afd1003f5455929744192b8d2d27660711b0e228a227a6a9",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [
+    "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/official-subagent-codex/install.log",
+      "sha256": "06f4101caf253910fca093f3934b6ac63652b126ce16e385e3fef469dab1375a",
+      "bytes": 1019
+    },
+    "profilePackageJson": {
+      "file": "evidence/official-subagent-codex/profile-package.json",
+      "sha256": "8ce801c050e6999378e6d2ce90c95d4638ccc46a015657aff8ce4ee73c5ab18a",
+      "bytes": 305
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/official-subagent-codex/pnpm-workspace.yaml",
+      "sha256": "f4a4e2024ec21ff47ca557623538ed9e0b1559552db3e08373c2187eea792186",
+      "bytes": 271
+    },
+    "pluginPackageJson": {
+      "file": "evidence/official-subagent-codex/plugin-package.json",
+      "sha256": "76048cebdf4a8d2064040c6c938d7963b45b08c432563e96ccb29333f72fcf21",
+      "bytes": 2596
+    },
+    "dumpConfig": {
+      "file": "evidence/official-subagent-codex/dump-config.yml",
+      "sha256": "69d79a9b56d4ce7f0a06c4c07ef1955d934ea0ca37ab17e1d51f10371546906d",
+      "bytes": 51496
+    },
+    "bootLog": {
+      "file": "evidence/official-subagent-codex/boot.log",
+      "sha256": "dd998466e8b6ec01afd1003f5455929744192b8d2d27660711b0e228a227a6a9",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 145,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-17T04:43:02.205Z",
+  "evidenceDigest": "158ab5cabef177fe9d280e5bcac4f2fc77489af0cfa90718f5d6bc5f3009bd19"
+}

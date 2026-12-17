@@ -1,0 +1,117 @@
+{
+  "id": "official-im-bundle",
+  "role": "core",
+  "class": "official-experimental-bundle",
+  "spec": "@deepseek-ai/dsh-im-bundle@0.3.0-rc.3",
+  "name": "@deepseek-ai/dsh-im-bundle",
+  "requestedVersion": "0.3.0-rc.3",
+  "selection": "Official DSH 0.3.0-rc.3 official experimental feature bundle (Experimental IM automation: Feishu/Lark and QQ bots created from the plugin page, each with its own agent session). Shipped in the 0.3.0-rc.3 bundle set; npm dist-tag latest is stale (0.2.3-alpha.3), so pinned to @0.3.0-rc.3. Weekly downloads snapshot: 1674.",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-im-bundle",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-17T04:44:51.282Z",
+  "resolved": {
+    "name": "@deepseek-ai/dsh-im-bundle",
+    "version": "0.3.0-rc.3",
+    "description": "Experimental IM automation: Feishu/Lark and QQ bots created from the plugin page, each with its own agent session",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {},
+    "dshPeers": {},
+    "dependencySpec": "0.3.0-rc.3",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "@deepseek-ai/dsh-im-bundle"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 1104,
+    "command": "/tmp/hcb030-LiR3pl/runtime/node_modules/.bin/dsh plugin --profile hcb add @deepseek-ai/dsh-im-bundle@0.3.0-rc.3",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 122,
+    "layerPresent": true,
+    "layerLine": 1430,
+    "layerHeader": "# == @deepseek-ai/dsh-im-bundle",
+    "pluginRowMatches": 0,
+    "bundleDeclared": true,
+    "sha256": "6867a8ea25053fea3f1af6c93bf98765cc0e94ec732e5f9e2d0541c01e1d8ffe",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 1635,
+    "durationMs": 3269,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:44695/?token=[REDACTED]",
+    "sha256": "3c965727bd0b429a287cd0862c7928b46855eec8a0693158fca099086fcc0af2",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [
+    "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/official-im-bundle/install.log",
+      "sha256": "7a7a096d8fadfd30504bce3495361c01d95d59d6a29c4dba9ee3129d924a604b",
+      "bytes": 1359
+    },
+    "profilePackageJson": {
+      "file": "evidence/official-im-bundle/profile-package.json",
+      "sha256": "d28a26bcbe99ed8fa6240b9d3181912fe480ac7632c36df284c98643ec278fac",
+      "bytes": 295
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/official-im-bundle/pnpm-workspace.yaml",
+      "sha256": "8876984c991589b4b9f492015a35bb258be4dcc5fe828ff3c1b257916842c667",
+      "bytes": 564
+    },
+    "pluginPackageJson": {
+      "file": "evidence/official-im-bundle/plugin-package.json",
+      "sha256": "c0d06d13019faeef6026a36225117a601bcecd334393e63c547b1da7dd187442",
+      "bytes": 2849
+    },
+    "dumpConfig": {
+      "file": "evidence/official-im-bundle/dump-config.yml",
+      "sha256": "6867a8ea25053fea3f1af6c93bf98765cc0e94ec732e5f9e2d0541c01e1d8ffe",
+      "bytes": 52004
+    },
+    "bootLog": {
+      "file": "evidence/official-im-bundle/boot.log",
+      "sha256": "3c965727bd0b429a287cd0862c7928b46855eec8a0693158fca099086fcc0af2",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 144,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-17T04:44:55.951Z",
+  "evidenceDigest": "d799a380be62671e87600e276487a278dfbe932c44f0b9b1fa47727169d62168"
+}

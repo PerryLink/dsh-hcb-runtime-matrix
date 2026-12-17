@@ -1,0 +1,105 @@
+{
+  "id": "perrylink-hcb",
+  "role": "core",
+  "class": "perrylink-hcb-roster",
+  "spec": "dsh-hcb@0.14.0",
+  "name": "dsh-hcb",
+  "requestedVersion": "0.14.0",
+  "selection": "HCB/PerryLink roster evaluated on 0.3.0-rc.2 (> **HCB is the data/gate subproject of [dsh-standards](https://github.com/PerryLink/dsh-standards).** > Rules, checker and ENTRY/FLOW/BOOST definit...). Pinned to observed latest 0.14.0 (published 2026-11-15); weekly downloads snapshot 285.",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/dsh-hcb",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-17T04:48:23.055Z",
+  "resolved": {
+    "name": "dsh-hcb",
+    "version": "0.14.0",
+    "description": null,
+    "license": "MIT",
+    "bundleDeclared": false,
+    "engines": {
+      "node": ">=20"
+    },
+    "dshPeers": {},
+    "dependencySpec": "0.14.0",
+    "enabled": false,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 625,
+    "command": "/tmp/hcb030-LiR3pl/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-hcb@0.14.0",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 135,
+    "layerPresent": false,
+    "layerLine": null,
+    "layerHeader": null,
+    "pluginRowMatches": 0,
+    "bundleDeclared": false,
+    "sha256": "e9398f2d17375d8a7dd341b4c861a8bec81e5862cae8ebc766e3af4dd36edd5f",
+    "error": null
+  },
+  "boot": {
+    "status": "skipped",
+    "reason": "plugin is not a bundle"
+  },
+  "status": "pass-install-dump",
+  "errors": [],
+  "warnings": [
+    "install: dsh: warning: dsh-hcb declares no dsh.bundle — installed as a plain dependency, not a profile layer",
+    "package declares no dsh.bundle; installed as plain dependency (no layer)"
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/perrylink-hcb/install.log",
+      "sha256": "2132f835f26b908e08a04a880d712d2007746d151b1452708ddd5da824c41044",
+      "bytes": 665
+    },
+    "profilePackageJson": {
+      "file": "evidence/perrylink-hcb/profile-package.json",
+      "sha256": "d13adc77710ed9b5a4557832d45d41e1d1fb2f54fda2c1e2ba972198007de252",
+      "bytes": 234
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/perrylink-hcb/pnpm-workspace.yaml",
+      "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+      "bytes": 61
+    },
+    "pluginPackageJson": {
+      "file": "evidence/perrylink-hcb/plugin-package.json",
+      "sha256": "09ac9ce789cd5b03707f09f5d363e1c8272fcf6ae1401958ffbcaf726dc290dc",
+      "bytes": 988
+    },
+    "dumpConfig": {
+      "file": "evidence/perrylink-hcb/dump-config.yml",
+      "sha256": "e9398f2d17375d8a7dd341b4c861a8bec81e5862cae8ebc766e3af4dd36edd5f",
+      "bytes": 51239
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 143,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-17T04:48:23.985Z",
+  "evidenceDigest": "06ca46e340f0d4aa06fa08721ad6711b731d459a796c1e6c4d1f832fc5e965de"
+}

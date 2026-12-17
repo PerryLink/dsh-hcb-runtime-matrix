@@ -1,0 +1,17 @@
+packages:
+  - .
+
+nodeLinker: hoisted
+autoInstallPeers: false
+minimumReleaseAgeExclude:
+  - '@deepseek-ai/dsh-app-boot@0.3.0-rc.3'
+  - '@deepseek-ai/dsh-atomic-write@0.3.0-rc.3'
+  - '@deepseek-ai/dsh-client-ui-slot-inspector@0.3.0-rc.3'
+  - '@deepseek-ai/dsh-experimental-client-ui-stats@0.3.0-rc.3'
+  - '@deepseek-ai/dsh-experimental-inspector-profile@0.3.0-rc.3'
+  - '@deepseek-ai/dsh-experimental-inspector@0.3.0-rc.3'
+  - '@deepseek-ai/dsh-experimental-session-inspector@0.3.0-rc.3'
+  - '@deepseek-ai/dsh-native-command@0.3.0-rc.3'
+  - '@deepseek-ai/dsh-official-bundles@0.3.0-rc.3'
+  - '@deepseek-ai/dsh-package-manifest@0.3.0-rc.3'
+  - '@deepseek-ai/dsh-util-crypto@0.3.0-rc.3'

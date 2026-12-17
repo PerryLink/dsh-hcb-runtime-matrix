@@ -1,0 +1,8 @@
+packages:
+  - .
+
+nodeLinker: hoisted
+autoInstallPeers: false
+minimumReleaseAgeExclude:
+  - '@deepseek-ai/dsh-util-values@0.3.0-rc.3'
+  - '@deepseek-ai/dsh-wecom@0.3.0-rc.3'

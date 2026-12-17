@@ -1,0 +1,117 @@
+{
+  "id": "official-experimental-terminal-bundle",
+  "role": "core",
+  "class": "official-experimental-bundle",
+  "spec": "@deepseek-ai/dsh-experimental-terminal-bundle@0.3.0-rc.3",
+  "name": "@deepseek-ai/dsh-experimental-terminal-bundle",
+  "requestedVersion": "0.3.0-rc.3",
+  "selection": "Official DSH 0.3.0-rc.3 official experimental feature bundle (Let the agent run long-lived commands in terminals you can watch in the sidebar.). Shipped in the 0.3.0-rc.3 bundle set; npm dist-tag latest is stale (0.2.1-alpha.2), so pinned to @0.3.0-rc.3. Weekly downloads snapshot: 407512.",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-experimental-terminal-bundle",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-17T04:45:08.786Z",
+  "resolved": {
+    "name": "@deepseek-ai/dsh-experimental-terminal-bundle",
+    "version": "0.3.0-rc.3",
+    "description": "Let the agent run long-lived commands in terminals you can watch in the sidebar.",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {},
+    "dshPeers": {},
+    "dependencySpec": "0.3.0-rc.3",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "@deepseek-ai/dsh-experimental-terminal-bundle"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 852,
+    "command": "/tmp/hcb030-LiR3pl/runtime/node_modules/.bin/dsh plugin --profile hcb add @deepseek-ai/dsh-experimental-terminal-bundle@0.3.0-rc.3",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 133,
+    "layerPresent": true,
+    "layerLine": 1430,
+    "layerHeader": "# == @deepseek-ai/dsh-experimental-terminal-bundle",
+    "pluginRowMatches": 0,
+    "bundleDeclared": true,
+    "sha256": "15949d30c3e5da8cb7af0fb1c473d2d427d54fd399c68058e3aa42adcd546d42",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 1454,
+    "durationMs": 3073,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:45679/?token=[REDACTED]",
+    "sha256": "ec235c812eacb373d5441aed10675596d50a6ce4a4e1288a22cdafeb2f6e0802",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [
+    "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/official-experimental-terminal-bundle/install.log",
+      "sha256": "24b2f4c783bd112d2a15118e2dcf50695b1e760835a8ffd545b6f80bd6908f86",
+      "bytes": 1100
+    },
+    "profilePackageJson": {
+      "file": "evidence/official-experimental-terminal-bundle/profile-package.json",
+      "sha256": "6be4f57d2b1e1546a103edccd4d87cc35b7baa964552c42cf69e6c1127dddf39",
+      "bytes": 333
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/official-experimental-terminal-bundle/pnpm-workspace.yaml",
+      "sha256": "ceef6fd5458e1831eb9618bf282b5e318435d720874da3d952d091e4abbb8c5e",
+      "bytes": 330
+    },
+    "pluginPackageJson": {
+      "file": "evidence/official-experimental-terminal-bundle/plugin-package.json",
+      "sha256": "17d28329f96aff498e9730df2a2e2bff91523212a4eb4c12d28af9d5ba966e2d",
+      "bytes": 1381
+    },
+    "dumpConfig": {
+      "file": "evidence/official-experimental-terminal-bundle/dump-config.yml",
+      "sha256": "15949d30c3e5da8cb7af0fb1c473d2d427d54fd399c68058e3aa42adcd546d42",
+      "bytes": 51742
+    },
+    "bootLog": {
+      "file": "evidence/official-experimental-terminal-bundle/boot.log",
+      "sha256": "ec235c812eacb373d5441aed10675596d50a6ce4a4e1288a22cdafeb2f6e0802",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 143,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-17T04:45:13.015Z",
+  "evidenceDigest": "bef38256154cab511726cfa3a7ce8c2fde31221100c94b01d92dac79f0b1e0de"
+}

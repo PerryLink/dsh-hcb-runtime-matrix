@@ -1,0 +1,117 @@
+{
+  "id": "community-windows-mcp",
+  "role": "core",
+  "class": "community-high-download",
+  "spec": "dsh-windows-mcp@0.2.23",
+  "name": "dsh-windows-mcp",
+  "requestedVersion": "0.2.23",
+  "selection": "Top weekly-download community plugin (~694k/week observed 2026-12-14); Windows desktop automation bundle run on this Linux host to see whether install and Loader mount are platform-gated; pinned to observed latest.",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/dsh-windows-mcp",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-17T04:43:16.639Z",
+  "resolved": {
+    "name": "dsh-windows-mcp",
+    "version": "0.2.23",
+    "description": "Windows desktop automation for DeepSeek Harness — plugs CursorTouch/Windows-MCP (screenshot, UI automation, input, clipboard, processes, registry) into DSH through the official MCP client bridge.",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {
+      "node": ">=22"
+    },
+    "dshPeers": {},
+    "dependencySpec": "0.2.23",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "dsh-windows-mcp"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 681,
+    "command": "/tmp/hcb030-LiR3pl/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-windows-mcp@0.2.23",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 128,
+    "layerPresent": true,
+    "layerLine": 1430,
+    "layerHeader": "# == dsh-windows-mcp",
+    "pluginRowMatches": 1,
+    "bundleDeclared": true,
+    "sha256": "adb771c026e45f8a7d2777ebf8f4ba398fe528c0e825c025e724521d9decbf13",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 1860,
+    "durationMs": 3496,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:45761/?token=[REDACTED]",
+    "sha256": "7c318f91b8876a51fa48d08bc962927ddce0c292bf3cc1ab3516b5bea0c840ae",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/community-windows-mcp/install.log",
+      "sha256": "928323247e529ef51d5ce7ae293845f50eb0ce96950b45814aaf50d63f5d7053",
+      "bytes": 578
+    },
+    "profilePackageJson": {
+      "file": "evidence/community-windows-mcp/profile-package.json",
+      "sha256": "582e9a09e799321fcb352fa349f5aa81bd46c2d3afb1d0882da8088623050f9d",
+      "bytes": 269
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/community-windows-mcp/pnpm-workspace.yaml",
+      "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+      "bytes": 61
+    },
+    "pluginPackageJson": {
+      "file": "evidence/community-windows-mcp/plugin-package.json",
+      "sha256": "756ec47a7efd79cca5d3a85d7c46d510fdbffcfa9a8df5d330456e75503f5203",
+      "bytes": 1490
+    },
+    "dumpConfig": {
+      "file": "evidence/community-windows-mcp/dump-config.yml",
+      "sha256": "adb771c026e45f8a7d2777ebf8f4ba398fe528c0e825c025e724521d9decbf13",
+      "bytes": 51861
+    },
+    "bootLog": {
+      "file": "evidence/community-windows-mcp/boot.log",
+      "sha256": "7c318f91b8876a51fa48d08bc962927ddce0c292bf3cc1ab3516b5bea0c840ae",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 143,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-17T04:43:21.133Z",
+  "evidenceDigest": "38b39025f59765a7b296ac28d1c8e3e54ff58c74343dafd35afc65927a94fe3a"
+}

@@ -1,0 +1,134 @@
+{
+  "id": "community-tidy-display",
+  "role": "core",
+  "class": "community-high-download",
+  "spec": "dsh-tidy-display@0.9.101",
+  "name": "dsh-tidy-display",
+  "requestedVersion": "0.9.101",
+  "selection": "Top-14 community bundle by weekly downloads (27585 weekly, npm search API keywords:dsh-plugin, observed 2026-12-15): One plugin for a calmer DeepSeek Harness: reading view + message rail + smart history loading, for Harness 0.1.0-0.2.1 (all rc).. Pinned to observed latest 0.9.101 (published 2026-12-15).",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/dsh-tidy-display",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-17T04:47:20.980Z",
+  "resolved": {
+    "name": "dsh-tidy-display",
+    "version": "0.9.101",
+    "description": "One plugin for a calmer DeepSeek Harness: reading view + message rail + smart history loading, for Harness 0.1.0-0.2.1 (all rc).",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {
+      "node": "^22.19.0 || >=24.0.0",
+      "dsh": ">=0.1.0-rc.2 <0.4.0-0"
+    },
+    "dshPeers": {
+      "@deepseek-ai/dsh-api-session-controller": ">=0.1.0-rc.2 <0.4.0-0",
+      "@deepseek-ai/dsh-attachment": ">=0.1.0-rc.2 <0.4.0-0",
+      "@deepseek-ai/dsh-client-store": ">=0.1.0-rc.2 <0.4.0-0",
+      "@deepseek-ai/dsh-client-ui-chat": ">=0.1.0-rc.2 <0.4.0-0",
+      "@deepseek-ai/dsh-client-ui-conversation": ">=0.1.0-rc.2 <0.4.0-0",
+      "@deepseek-ai/dsh-client-ui-primitives": ">=0.1.0-rc.2 <0.4.0-0",
+      "@deepseek-ai/dsh-client-ui-renderer": ">=0.1.0-rc.2 <0.4.0-0",
+      "@deepseek-ai/dsh-client-ui-session": ">=0.1.0-rc.2 <0.4.0-0",
+      "@deepseek-ai/dsh-client-ui-slots": ">=0.1.0-rc.2 <0.4.0-0",
+      "@deepseek-ai/dsh-client-ui-tool": ">=0.1.0-rc.2 <0.4.0-0",
+      "@deepseek-ai/dsh-session": ">=0.1.0-rc.2 <0.4.0-0",
+      "@deepseek-ai/dsh-util-workspace-path": ">=0.1.0-rc.2 <0.4.0-0"
+    },
+    "dependencySpec": "0.9.101",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "dsh-tidy-display"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 924,
+    "command": "/tmp/hcb030-LiR3pl/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-tidy-display@0.9.101",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 140,
+    "layerPresent": true,
+    "layerLine": 1430,
+    "layerHeader": "# == dsh-tidy-display",
+    "pluginRowMatches": 1,
+    "bundleDeclared": true,
+    "sha256": "fc46fef566aeaee4f9a87120ffcbec773d005ef994ac25d56a3aea3d13644378",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 1509,
+    "durationMs": 3175,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:45769/?token=[REDACTED]",
+    "sha256": "8497489b6c5fdd78305b817965624d642a7a8146fbdb7df4306e576e9b821acd",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [
+    "install: Agent skills awaiting approval: dsh-tidy-display.",
+    "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/community-tidy-display/install.log",
+      "sha256": "cc885529f0aae4625dfe09ad1f1faffee1e42cd6465553943354050d227a1a4f",
+      "bytes": 831
+    },
+    "profilePackageJson": {
+      "file": "evidence/community-tidy-display/profile-package.json",
+      "sha256": "43fa0bac740631ce5ac95fd91da081afc91f7385e52ab2c038ef8110b7d8b01b",
+      "bytes": 272
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/community-tidy-display/pnpm-workspace.yaml",
+      "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+      "bytes": 61
+    },
+    "pluginPackageJson": {
+      "file": "evidence/community-tidy-display/plugin-package.json",
+      "sha256": "0dcd9a7cdc02add15f5dda6c75ee9006fdb6f98c9b9404653617c0a1891aafa9",
+      "bytes": 6732
+    },
+    "dumpConfig": {
+      "file": "evidence/community-tidy-display/dump-config.yml",
+      "sha256": "fc46fef566aeaee4f9a87120ffcbec773d005ef994ac25d56a3aea3d13644378",
+      "bytes": 51305
+    },
+    "bootLog": {
+      "file": "evidence/community-tidy-display/boot.log",
+      "sha256": "8497489b6c5fdd78305b817965624d642a7a8146fbdb7df4306e576e9b821acd",
+      "bytes": 256
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 140,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-17T04:47:25.389Z",
+  "evidenceDigest": "729daa121fee0977630d85f9ee3c7e8fb9213cbd24603a5b0674f3b5fcfc25d4"
+}

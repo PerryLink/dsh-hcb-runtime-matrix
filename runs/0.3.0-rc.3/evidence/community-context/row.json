@@ -1,0 +1,123 @@
+{
+  "id": "community-context",
+  "role": "core",
+  "class": "community-high-download",
+  "spec": "dsh-context@0.95.1",
+  "name": "dsh-context",
+  "requestedVersion": "0.95.1",
+  "selection": "~116k weekly downloads observed 2026-12-14; context insight/management bundle; pinned to observed latest.",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/dsh-context",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-17T04:43:29.612Z",
+  "resolved": {
+    "name": "dsh-context",
+    "version": "0.95.1",
+    "description": "A DeepSeek Harness plugin for context insight and management, with context dashboard and context command, for understanding how the context is made of, and how it evolves.",
+    "license": "Apache-2.0",
+    "bundleDeclared": true,
+    "engines": {
+      "node": "^22.19.0 || >=24.0.0",
+      "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1 || >=0.3.0-rc.2"
+    },
+    "dshPeers": {
+      "@deepseek-ai/dsh-client-ui-primitives": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1 || >=0.3.0-rc.2",
+      "@deepseek-ai/dsh-session": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1 || >=0.3.0-rc.2"
+    },
+    "dependencySpec": "0.95.1",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "dsh-context"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 551,
+    "command": "/tmp/hcb030-LiR3pl/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-context@0.95.1",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 146,
+    "layerPresent": true,
+    "layerLine": 1430,
+    "layerHeader": "# == dsh-context",
+    "pluginRowMatches": 1,
+    "bundleDeclared": true,
+    "sha256": "2818b17badb6c32b39bf53bff8dae6f764f4144d8e281d08773a9e34a9103cbf",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 1575,
+    "durationMs": 3242,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:45899/?token=[REDACTED]",
+    "sha256": "4a9fb6041f9ec9edf16dcb70ffeb5f16c042e5d78bd5fdc87db3ab6a05d4ada0",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [
+    "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/community-context/install.log",
+      "sha256": "e1e333ce74f69eb9e8dda3b43f9ec13615d364256d8a28518bcb3124883dbd1d",
+      "bytes": 652
+    },
+    "profilePackageJson": {
+      "file": "evidence/community-context/profile-package.json",
+      "sha256": "2de7c3d5af8ebd13008b1a16b8ffb6edee00b64847a66124617006e9e4beaa79",
+      "bytes": 261
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/community-context/pnpm-workspace.yaml",
+      "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+      "bytes": 61
+    },
+    "pluginPackageJson": {
+      "file": "evidence/community-context/plugin-package.json",
+      "sha256": "a717af2123c297fbec8b36053757fb3de5e061087fe35eb51b07f5cc71b97d1d",
+      "bytes": 5003
+    },
+    "dumpConfig": {
+      "file": "evidence/community-context/dump-config.yml",
+      "sha256": "2818b17badb6c32b39bf53bff8dae6f764f4144d8e281d08773a9e34a9103cbf",
+      "bytes": 51294
+    },
+    "bootLog": {
+      "file": "evidence/community-context/boot.log",
+      "sha256": "4a9fb6041f9ec9edf16dcb70ffeb5f16c042e5d78bd5fdc87db3ab6a05d4ada0",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 147,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-17T04:43:33.746Z",
+  "evidenceDigest": "2ddda1993d8ff1063a7a6eef26e6430cbdf80aa426a2ef708d4fc8c69cff0f45"
+}

@@ -1,0 +1,18 @@
+$ /tmp/hcb030-LiR3pl/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-plugin-catalog@2026.1215.35449
+exit=0 timedOut=false durationMs=659
+--- stdout ---
+Progress: resolved 0, reused 1, downloaded 0, added 0
+Packages are hard linked from the content-addressable store to the virtual store.
+  Content-addressable store is at: /home/yy/.local/share/pnpm/store/v11
+  Virtual store is at:             node_modules/.pnpm
+Packages: +1
++
+Progress: resolved 1, reused 1, downloaded 0, added 1, done
+
+dependencies:
++ dsh-plugin-catalog 2026.1215.35449
+
+Done in 30ms using pnpm v12.21.0
+
+--- stderr ---
+dsh: warning: dsh-plugin-catalog declares no dsh.bundle — installed as a plain dependency, not a profile layer

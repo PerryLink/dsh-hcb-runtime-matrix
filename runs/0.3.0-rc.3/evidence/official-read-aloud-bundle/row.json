@@ -1,0 +1,117 @@
+{
+  "id": "official-read-aloud-bundle",
+  "role": "core",
+  "class": "official-experimental-bundle",
+  "spec": "@deepseek-ai/dsh-read-aloud-bundle@0.3.0-rc.3",
+  "name": "@deepseek-ai/dsh-read-aloud-bundle",
+  "requestedVersion": "0.3.0-rc.3",
+  "selection": "Official DSH 0.3.0-rc.3 official experimental feature bundle (Experimental read-aloud of assistant replies with DeepSeek cloud speech synthesis). Shipped in the 0.3.0-rc.3 bundle set; npm dist-tag latest is stale (0.2.3-alpha.3), so pinned to @0.3.0-rc.3. Weekly downloads snapshot: 51851.",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-read-aloud-bundle",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-17T04:45:52.705Z",
+  "resolved": {
+    "name": "@deepseek-ai/dsh-read-aloud-bundle",
+    "version": "0.3.0-rc.3",
+    "description": "Experimental read-aloud of assistant replies with DeepSeek cloud speech synthesis",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {},
+    "dshPeers": {},
+    "dependencySpec": "0.3.0-rc.3",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "@deepseek-ai/dsh-read-aloud-bundle"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 1000,
+    "command": "/tmp/hcb030-LiR3pl/runtime/node_modules/.bin/dsh plugin --profile hcb add @deepseek-ai/dsh-read-aloud-bundle@0.3.0-rc.3",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 129,
+    "layerPresent": true,
+    "layerLine": 1430,
+    "layerHeader": "# == @deepseek-ai/dsh-read-aloud-bundle",
+    "pluginRowMatches": 0,
+    "bundleDeclared": true,
+    "sha256": "dc5ce0b1ae58fbe10abe8bc72caa98c7c0a4b87682199b530a9edad5413e93e4",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 1524,
+    "durationMs": 3169,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:45743/?token=[REDACTED]",
+    "sha256": "a858561c607526f59ab2dffb302b5077b1bf46e6778a5ed5de9587c985a3a0d1",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [
+    "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/official-read-aloud-bundle/install.log",
+      "sha256": "c21e279fc635b6014db0ba4e67269aec7ddab1b2ff85b30bbcf51156197e4da3",
+      "bytes": 1218
+    },
+    "profilePackageJson": {
+      "file": "evidence/official-read-aloud-bundle/profile-package.json",
+      "sha256": "de388d216b2b48e157db9d8818af558d2336d3a908896e17f0b142e54a550ab9",
+      "bytes": 311
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/official-read-aloud-bundle/pnpm-workspace.yaml",
+      "sha256": "aed5f2451fc47ef88595cd947114df10b69feabfd0cae96c9dca8636764a7b34",
+      "bytes": 474
+    },
+    "pluginPackageJson": {
+      "file": "evidence/official-read-aloud-bundle/plugin-package.json",
+      "sha256": "11419162f0bc1abc7a1d3d8c6dd2aae997f695d5ae20e156bf7c0d3cbfc9dfdb",
+      "bytes": 1521
+    },
+    "dumpConfig": {
+      "file": "evidence/official-read-aloud-bundle/dump-config.yml",
+      "sha256": "dc5ce0b1ae58fbe10abe8bc72caa98c7c0a4b87682199b530a9edad5413e93e4",
+      "bytes": 51590
+    },
+    "bootLog": {
+      "file": "evidence/official-read-aloud-bundle/boot.log",
+      "sha256": "a858561c607526f59ab2dffb302b5077b1bf46e6778a5ed5de9587c985a3a0d1",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 129,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-17T04:45:57.164Z",
+  "evidenceDigest": "648e150e254a9e90816b687989fe6caab5bef3210602ae49b7b429c4348b8f4e"
+}

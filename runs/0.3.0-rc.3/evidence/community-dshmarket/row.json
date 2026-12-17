@@ -1,0 +1,119 @@
+{
+  "id": "community-dshmarket",
+  "role": "core",
+  "class": "community-high-download",
+  "spec": "dshmarket@1.88.2",
+  "name": "dshmarket",
+  "requestedVersion": "1.88.2",
+  "selection": "Top-1 community bundle by weekly downloads (204143 weekly, npm search API keywords:dsh-plugin, observed 2026-12-15): Visual plugin market inside DeepSeek Harness — browse, search, and one-click install community plugins. · DSH 可视化插件市场：逛一逛，点一下，装好。. Pinned to observed latest 1.88.2 (published 2026-12-14).",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/dshmarket",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-17T04:46:17.897Z",
+  "resolved": {
+    "name": "dshmarket",
+    "version": "1.88.2",
+    "description": "Visual plugin market inside DeepSeek Harness — browse, search, and one-click install community plugins. · DSH 可视化插件市场：逛一逛，点一下，装好。",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {},
+    "dshPeers": {
+      "@deepseek-ai/dsh-settings": "^0.1.0-rc.7 || ^0.1.1-rc.2 || ^0.1.2-alpha.2 || ^0.2.0-rc.1 || ^0.2.1-alpha.3 || ^0.2.1-rc.1 || ^0.2.2-rc.1 || ^0.2.3-alpha.1 || ^0.3.0-alpha.1"
+    },
+    "dependencySpec": "1.88.2",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "dshmarket"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 585,
+    "command": "/tmp/hcb030-LiR3pl/runtime/node_modules/.bin/dsh plugin --profile hcb add dshmarket@1.88.2",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 141,
+    "layerPresent": true,
+    "layerLine": 1430,
+    "layerHeader": "# == dshmarket",
+    "pluginRowMatches": 1,
+    "bundleDeclared": true,
+    "sha256": "f8810467fbdfc47cadeb14d7d5e970e1ab92d367059ec92e737e45f75e5f66fe",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 1519,
+    "durationMs": 3135,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:45995/?token=[REDACTED]",
+    "sha256": "86d94fe6fca7dc6b2bee3ef6b6f7420dba1ab9b10845aad291796583ee2cdaa2",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [
+    "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/community-dshmarket/install.log",
+      "sha256": "a7d1d9ccb332b0a6c6f611470b1f27f26974751bc65fded768cccd678fe5e530",
+      "bytes": 650
+    },
+    "profilePackageJson": {
+      "file": "evidence/community-dshmarket/profile-package.json",
+      "sha256": "a615eeaf9d0dbbc4ec18713a6575f786b14efa45a8dd7c76d9016257dfa82a8e",
+      "bytes": 257
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/community-dshmarket/pnpm-workspace.yaml",
+      "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+      "bytes": 61
+    },
+    "pluginPackageJson": {
+      "file": "evidence/community-dshmarket/plugin-package.json",
+      "sha256": "5858aa1cbd0ddcb2ce97593d1d81c14e1cb80af1aeebd5f82eb4d6679e0e9992",
+      "bytes": 3911
+    },
+    "dumpConfig": {
+      "file": "evidence/community-dshmarket/dump-config.yml",
+      "sha256": "f8810467fbdfc47cadeb14d7d5e970e1ab92d367059ec92e737e45f75e5f66fe",
+      "bytes": 51289
+    },
+    "bootLog": {
+      "file": "evidence/community-dshmarket/boot.log",
+      "sha256": "86d94fe6fca7dc6b2bee3ef6b6f7420dba1ab9b10845aad291796583ee2cdaa2",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 127,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-17T04:46:21.919Z",
+  "evidenceDigest": "f77de925db6a0a9ff39cb7cb04115e107e69713173abcba16992255ec2c55cbb"
+}

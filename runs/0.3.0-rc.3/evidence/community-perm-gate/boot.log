@@ -1,0 +1,9 @@
+$ /tmp/hcb030-LiR3pl/runtime/node_modules/.bin/dsh --profile hcb --no-open --port 0
+status=ok phase=settled startupMs=1578 exit=0 signal=
+--- stdout ---
+dsh web: http://127.0.0.1:45187/?token=[REDACTED]
+[dsh-perm-gate] preset deny table seeded via settings (+71 rules)
+
+--- stderr ---
+[dsh-perm-gate] settings generation = rc1.loader (rc.1+: loader 自动注册 ns,update 直接成功;register-retry 兜底永不命中)
+[dsh-perm-gate] session sweep skipped: ENOENT: no such file or directory, open '/tmp/hcb030-LiR3pl/rows/community-perm-gate/dsh-home/storages/workspace.json'

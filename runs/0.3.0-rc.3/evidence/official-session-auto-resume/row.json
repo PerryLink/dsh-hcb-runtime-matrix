@@ -1,0 +1,117 @@
+{
+  "id": "official-session-auto-resume",
+  "role": "core",
+  "class": "official-optional-bundle",
+  "spec": "@deepseek-ai/dsh-session-auto-resume@0.3.0-rc.3",
+  "name": "@deepseek-ai/dsh-session-auto-resume",
+  "requestedVersion": "0.3.0-rc.3",
+  "selection": "Official DSH 0.3.0-rc.3 official optional feature bundle (Resume the Sessions a Host restart interrupted, asking first when the previous Host process stopped soon after starting). Shipped in the 0.3.0-rc.3 bundle set; npm dist-tag latest is stale (0.2.3-alpha.4), so pinned to @0.3.0-rc.3. Weekly downloads snapshot: 40362.",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-session-auto-resume",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-17T04:44:47.189Z",
+  "resolved": {
+    "name": "@deepseek-ai/dsh-session-auto-resume",
+    "version": "0.3.0-rc.3",
+    "description": "Resume the Sessions a Host restart interrupted, asking first when the previous Host process stopped soon after starting",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {},
+    "dshPeers": {},
+    "dependencySpec": "0.3.0-rc.3",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "@deepseek-ai/dsh-session-auto-resume"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 741,
+    "command": "/tmp/hcb030-LiR3pl/runtime/node_modules/.bin/dsh plugin --profile hcb add @deepseek-ai/dsh-session-auto-resume@0.3.0-rc.3",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 128,
+    "layerPresent": true,
+    "layerLine": 1430,
+    "layerHeader": "# == @deepseek-ai/dsh-session-auto-resume",
+    "pluginRowMatches": 1,
+    "bundleDeclared": true,
+    "sha256": "72a41a9caa1ed81c4057f740f48251d14d91852a24c2766b9551e388f9f6aaf7",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 1362,
+    "durationMs": 3039,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:44939/?token=[REDACTED]",
+    "sha256": "08e51555f2e10595c22f36a5d5a1faeb3510510c9fbc728b4741feebf98ed6e8",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [
+    "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/official-session-auto-resume/install.log",
+      "sha256": "25fb6725b8d1497e61ca9df40ab4e7b4df3310f1b2fcf356b4fe6372b8745af8",
+      "bytes": 1200
+    },
+    "profilePackageJson": {
+      "file": "evidence/official-session-auto-resume/profile-package.json",
+      "sha256": "dd63c5bc7caf9e9a551aa4f121e1eaea1a0de4b8c878da67d7364c1c57dae2eb",
+      "bytes": 315
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/official-session-auto-resume/pnpm-workspace.yaml",
+      "sha256": "e12ff17aa9307fe12bb1ca974ee9d5c96202def83c39ae86e3e9bb2702778864",
+      "bytes": 452
+    },
+    "pluginPackageJson": {
+      "file": "evidence/official-session-auto-resume/plugin-package.json",
+      "sha256": "16269c21df13e1b50ec8c7591701cbae8f1ee814ea1dfda2eb3b0469a266c2dc",
+      "bytes": 3886
+    },
+    "dumpConfig": {
+      "file": "evidence/official-session-auto-resume/dump-config.yml",
+      "sha256": "72a41a9caa1ed81c4057f740f48251d14d91852a24c2766b9551e388f9f6aaf7",
+      "bytes": 51354
+    },
+    "bootLog": {
+      "file": "evidence/official-session-auto-resume/boot.log",
+      "sha256": "08e51555f2e10595c22f36a5d5a1faeb3510510c9fbc728b4741feebf98ed6e8",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 138,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-17T04:44:51.267Z",
+  "evidenceDigest": "1105d57ca2741776f3d10b460c24deb87d42a0913fb4202a2238f3bfc7605ccf"
+}

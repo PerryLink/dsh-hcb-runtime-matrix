@@ -1,0 +1,177 @@
+{
+  "name": "dsh-perm-gate",
+  "version": "5.10.83",
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org",
+    "tag": "latest"
+  },
+  "description": "DSH permission-gate for the DeepSeek Harness 0.1.5 line: a single self-sufficient, deterministic-first, fail-closed gate covering P0 hard-deny -> P1 session grant -> P2 static rule (allow/deny) chain -> P3 optional LLM semantic classifier -> P4 ask, with command whitelist/blacklist.",
+  "type": "module",
+  "files": [
+    "lib",
+    "locale",
+    "scripts/patch-permission-glyph.mjs",
+    "cordis.patch.yml",
+    "dsh.plugin.json",
+    "assets",
+    "docs",
+    "examples",
+    "README.md",
+    "README.zh.md",
+    "README.ja.md",
+    "README.ko.md",
+    "README.pt.md",
+    "INSTALL.md",
+    "INSTALL.zh.md",
+    "INSTALL.ja.md",
+    "INSTALL.ko.md",
+    "INSTALL.pt.md",
+    "CHANGELOG.md",
+    "CHANGELOG.ja.md",
+    "CHANGELOG.ko.md",
+    "CHANGELOG.pt.md",
+    "THIRD_PARTY_NOTICES.md",
+    "LICENSE",
+    "bdd"
+  ],
+  "main": "lib/index.js",
+  "types": "lib/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./engine": {
+      "types": "./lib/engine.d.ts",
+      "default": "./lib/engine.js"
+    },
+    "./shell": {
+      "types": "./lib/shell.d.ts",
+      "default": "./lib/shell.js"
+    },
+    "./grant": {
+      "types": "./lib/grant.d.ts",
+      "default": "./lib/grant.js"
+    },
+    "./classifier": {
+      "types": "./lib/classifier.d.ts",
+      "default": "./lib/classifier.js"
+    },
+    "./allowlist": {
+      "types": "./lib/allowlist.d.ts",
+      "default": "./lib/allowlist.js"
+    },
+    "./client": {
+      "default": "./lib/client.js"
+    },
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "dsh-perm-gate": "lib/cli.js",
+    "dsh-perm-gate-patch-glyph": "scripts/patch-permission-glyph.mjs"
+  },
+  "engines": {
+    "node": ">=24",
+    "dsh": ">=0.1.0-rc.2 <0.4.0-0"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.1",
+    "@deepseek-ai/dsh-client-locale": ">=0.1.0-rc.2 <0.4.0-0",
+    "@deepseek-ai/dsh-client-ui-renderer": ">=0.1.0-rc.2 <0.4.0-0",
+    "@deepseek-ai/dsh-client-ui-settings": ">=0.1.0-rc.2 <0.4.0-0",
+    "@deepseek-ai/dsh-settings": ">=0.1.0-rc.2 <0.4.0-0",
+    "@deepseek-ai/dsh-client-ui-conversation": ">=0.1.0-rc.2 <0.4.0-0"
+  },
+  "dependencies": {
+    "@deepseek-ai/schemastery": "^3.18.4",
+    "chokidar": "^5.0.0",
+    "yaml": "^2.5.0"
+  },
+  "devDependencies": {
+    "@deepseek-ai/cordis": "^4.0.1",
+    "@deepseek-ai/dsh-client-locale": "0.2.1-rc.5",
+    "@deepseek-ai/dsh-client-ui-renderer": "0.2.1-rc.5",
+    "@deepseek-ai/dsh-client-ui-settings": "0.2.1-rc.5",
+    "@deepseek-ai/dsh-client-ui-slots": "0.2.1-rc.5",
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^22.0.0",
+    "@types/react": "~18.3.1",
+    "eslint": "^10.9.1",
+    "react": "^18.3.1",
+    "tsdown": "^0.22.14",
+    "typescript": "^5.6.0",
+    "typescript-eslint": "^8.69.0",
+    "vitest": "^3.0.0",
+    "@deepseek-ai/dsh-settings": "0.1.1-rc.2"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json && tsdown",
+    "prepack": "npm run build",
+    "prepublishOnly": "npm run build",
+    "typecheck": "tsc --noEmit && tsc -p tsconfig.client.json --noEmit",
+    "lint": "eslint src test scripts tsdown.config.ts eslint.config.mjs",
+    "test": "vitest run",
+    "patch:glyph": "node scripts/patch-permission-glyph.mjs",
+    "patch:glyph:check": "node scripts/patch-permission-glyph.mjs --check",
+    "verify:line": "node scripts/verify-line.mjs new",
+    "verify:lines": "node scripts/verify-line.mjs both",
+    "check:line": "node scripts/sync-0.1.5-line.mjs check",
+    "release:latest": "npm publish --tag latest",
+    "release:2x": "npm publish --tag 2.x",
+    "release:legacy": "npm publish --tag legacy",
+    "release:3x": "npm publish --tag dsh-0.1.5",
+    "check:version": "node scripts/star-version.mjs --check",
+    "prebuild": "node scripts/star-version.mjs"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/drscrewdriver/dsh-perm-gate.git"
+  },
+  "homepage": "https://github.com/drscrewdriver/dsh-perm-gate#readme",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "permission",
+    "permission-gate",
+    "allowlist",
+    "denylist",
+    "sandbox",
+    "permissive",
+    "approval",
+    "ai-safety"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ],
+      "platform": "web"
+    }
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh-client-locale": {
+      "optional": true
+    },
+    "@deepseek-ai/dsh-client-ui-renderer": {
+      "optional": true
+    },
+    "@deepseek-ai/dsh-client-ui-settings": {
+      "optional": true
+    },
+    "@deepseek-ai/dsh-client-ui-conversation": {
+      "optional": true
+    },
+    "@deepseek-ai/dsh-settings": {
+      "optional": true
+    }
+  }
+}

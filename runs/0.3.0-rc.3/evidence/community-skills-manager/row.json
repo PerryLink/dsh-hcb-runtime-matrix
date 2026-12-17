@@ -1,0 +1,129 @@
+{
+  "id": "community-skills-manager",
+  "role": "core",
+  "class": "community-high-download",
+  "spec": "@michengai/dsh-skills-manager@1.5.14",
+  "name": "@michengai/dsh-skills-manager",
+  "requestedVersion": "1.5.14",
+  "selection": "Top-21 community bundle by weekly downloads (23473 weekly, npm search API keywords:dsh-plugin, observed 2026-12-15): DSH Skills Manager — 在 DeepSeek Harness 中统一加载并安全管理本机 Agent Skills · Load and safely manage local Agent Skills in DSH. Pinned to observed latest 1.5.14 (published 2026-12-15).",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/@michengai/dsh-skills-manager",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-17T04:47:54.741Z",
+  "resolved": {
+    "name": "@michengai/dsh-skills-manager",
+    "version": "1.5.14",
+    "description": "DSH Skills Manager — 在 DeepSeek Harness 中统一加载并安全管理本机 Agent Skills · Load and safely manage local Agent Skills in DSH",
+    "license": "Apache-2.0",
+    "bundleDeclared": true,
+    "engines": {
+      "node": "^22.19.0 || >=24.0.0",
+      "dsh": ">=0.2.2-rc.1 <0.4.0-0"
+    },
+    "dshPeers": {
+      "@deepseek-ai/dsh-client-locale": ">=0.2.2-rc.1 <0.4.0-0",
+      "@deepseek-ai/dsh-client-ui-primitives": ">=0.2.2-rc.1 <0.4.0-0",
+      "@deepseek-ai/dsh-client-ui-slots": ">=0.2.2-rc.1 <0.4.0-0",
+      "@deepseek-ai/dsh-host-webserver": ">=0.2.2-rc.1 <0.4.0-0",
+      "@deepseek-ai/dsh-session": ">=0.2.2-rc.1 <0.4.0-0",
+      "@deepseek-ai/dsh-skill": ">=0.2.2-rc.1 <0.4.0-0",
+      "@deepseek-ai/dsh-tools": ">=0.2.2-rc.1 <0.4.0-0",
+      "@deepseek-ai/dsh-web-app": ">=0.2.2-rc.1 <0.4.0-0"
+    },
+    "dependencySpec": "1.5.14",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "@michengai/dsh-skills-manager"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 473,
+    "command": "/tmp/hcb030-LiR3pl/runtime/node_modules/.bin/dsh plugin --profile hcb add @michengai/dsh-skills-manager@1.5.14",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 156,
+    "layerPresent": true,
+    "layerLine": 1430,
+    "layerHeader": "# == @michengai/dsh-skills-manager",
+    "pluginRowMatches": 1,
+    "bundleDeclared": true,
+    "sha256": "8f0288c6f3933c2e7c7ee009f93963b7bec84193f2dc1dd54f59e7fec78c0479",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 1649,
+    "durationMs": 3303,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:45841/?token=[REDACTED]",
+    "sha256": "0de71a2da8cf6168ac1c448182474e0401ed547b73ca725a40814fbf01dfa0ee",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [
+    "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/community-skills-manager/install.log",
+      "sha256": "b6f73f0419352e12688fdb575a1e68fc8a63de855710182108badd6258f6c0d1",
+      "bytes": 688
+    },
+    "profilePackageJson": {
+      "file": "evidence/community-skills-manager/profile-package.json",
+      "sha256": "e07b4d7d6e512ff0d5146a632c6c4f699105db30cc2be20dc19ddd44cea08260",
+      "bytes": 297
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/community-skills-manager/pnpm-workspace.yaml",
+      "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+      "bytes": 61
+    },
+    "pluginPackageJson": {
+      "file": "evidence/community-skills-manager/plugin-package.json",
+      "sha256": "e07ec2a2c45c281f62317d3170d07452732ef9407dc966f3aa4446874173e53a",
+      "bytes": 6414
+    },
+    "dumpConfig": {
+      "file": "evidence/community-skills-manager/dump-config.yml",
+      "sha256": "8f0288c6f3933c2e7c7ee009f93963b7bec84193f2dc1dd54f59e7fec78c0479",
+      "bytes": 51335
+    },
+    "bootLog": {
+      "file": "evidence/community-skills-manager/boot.log",
+      "sha256": "0de71a2da8cf6168ac1c448182474e0401ed547b73ca725a40814fbf01dfa0ee",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 125,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-17T04:47:58.833Z",
+  "evidenceDigest": "a177c3bd4ade8c46fe88a074a587f3d99da51d0e4f6cf7298e41105b6c01ec88"
+}

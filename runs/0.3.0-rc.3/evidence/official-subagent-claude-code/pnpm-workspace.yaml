@@ -1,0 +1,9 @@
+packages:
+  - .
+
+nodeLinker: hoisted
+autoInstallPeers: false
+minimumReleaseAgeExclude:
+  - '@deepseek-ai/dsh-brand@0.3.0-rc.3'
+  - '@deepseek-ai/dsh-subagent-claude-code@0.3.0-rc.3'
+  - '@deepseek-ai/dsh-tool-subagent@0.3.0-rc.3'

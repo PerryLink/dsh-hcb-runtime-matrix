@@ -1,0 +1,124 @@
+{
+  "id": "community-progress-union",
+  "role": "core",
+  "class": "community-high-download",
+  "spec": "dsh-progress-union@0.26.47",
+  "name": "dsh-progress-union",
+  "requestedVersion": "0.26.47",
+  "selection": "Top-11 community bundle by weekly downloads (31862 weekly, npm search API keywords:dsh-plugin, observed 2026-12-15): 进度结合原型：dsh-progress-board 槽位真相源 × 鲸程 widget 时间/ETA 引擎；向压缩插件暴露只读三层进度锚点（service + HTTP 双平面）；0.6.0 起每回合落一版会话归档（handoff + 重启注入一次）。基于 l3j3y3/dsh-progres.... Pinned to observed latest 0.26.47 (published 2026-12-14).",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/dsh-progress-union",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-17T04:47:08.748Z",
+  "resolved": {
+    "name": "dsh-progress-union",
+    "version": "0.26.47",
+    "description": "进度结合原型：dsh-progress-board 槽位真相源 × 鲸程 widget 时间/ETA 引擎；向压缩插件暴露只读三层进度锚点（service + HTTP 双平面）；0.6.0 起每回合落一版会话归档（handoff + 重启注入一次）。基于 l3j3y3/dsh-progress-board (MIT) 与 uuhihj/task-progress-bar dsh-progress-widget (MIT)。",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {
+      "node": ">=22.19.0",
+      "dsh": ">=0.2.0-0 <0.4.0-0"
+    },
+    "dshPeers": {
+      "@deepseek-ai/dsh-client-locale": ">=0.2.0-0 <0.4.0-0",
+      "@deepseek-ai/dsh-client-ui-conversation": ">=0.2.0-0 <0.4.0-0",
+      "@deepseek-ai/dsh-client-ui-layout": ">=0.2.0-0 <0.4.0-0",
+      "@deepseek-ai/dsh-client-ui-sidebar": ">=0.2.0-0 <0.4.0-0",
+      "@deepseek-ai/dsh-client-ui-sidebar-right": ">=0.2.0-0 <0.4.0-0"
+    },
+    "dependencySpec": "0.26.47",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "dsh-progress-union"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 679,
+    "command": "/tmp/hcb030-LiR3pl/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-progress-union@0.26.47",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 130,
+    "layerPresent": true,
+    "layerLine": 1430,
+    "layerHeader": "# == dsh-progress-union",
+    "pluginRowMatches": 1,
+    "bundleDeclared": true,
+    "sha256": "9fcbdf51c4b837fbde0ca28b6b12daab3706ab422961d29d17d078a9465fc9a7",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 1411,
+    "durationMs": 3032,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:45149/?token=[REDACTED]",
+    "sha256": "cb6789cd04bac965b3c4d95e3c2af11af23ec7b011195b8c7cde2cdebf7791b9",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/community-progress-union/install.log",
+      "sha256": "54877661ccaf3b6d6abd5f69a4beaf71cb54c8b56b73153f37c55ac21ad7677a",
+      "bytes": 589
+    },
+    "profilePackageJson": {
+      "file": "evidence/community-progress-union/profile-package.json",
+      "sha256": "4c586aa3f77dafeb180cc578d78bda0aa13b7c4c4ef94e6ebdb272c20a174fe4",
+      "bytes": 276
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/community-progress-union/pnpm-workspace.yaml",
+      "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+      "bytes": 61
+    },
+    "pluginPackageJson": {
+      "file": "evidence/community-progress-union/plugin-package.json",
+      "sha256": "84887929e13edc24da13fb38924f01804b898101655e294eabfe6eab91d84fd6",
+      "bytes": 4255
+    },
+    "dumpConfig": {
+      "file": "evidence/community-progress-union/dump-config.yml",
+      "sha256": "9fcbdf51c4b837fbde0ca28b6b12daab3706ab422961d29d17d078a9465fc9a7",
+      "bytes": 51311
+    },
+    "bootLog": {
+      "file": "evidence/community-progress-union/boot.log",
+      "sha256": "cb6789cd04bac965b3c4d95e3c2af11af23ec7b011195b8c7cde2cdebf7791b9",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 142,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-17T04:47:12.768Z",
+  "evidenceDigest": "fa23a70960a5c7f43b1bf6378621967824682b58940d1ee218e521eec17789d3"
+}

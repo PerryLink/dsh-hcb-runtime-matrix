@@ -2,12 +2,14 @@
   "name": "dsh-hcb-runtime-matrix",
   "version": "0.1.0",
   "private": false,
-  "description": "HCB 0.3.0-rc.2 runtime-tested MVP slice for DeepSeek Harness plugins (isolated install + dump-config + web boot).",
+  "description": "HCB 0.3.0-rc.2/0.3.0-rc.3 runtime-tested matrix for DeepSeek Harness plugins (isolated install + dump-config + web boot).",
   "type": "module",
   "scripts": {
     "dry-run": "node run.mjs --dry-run",
     "test": "node --test run.test.mjs",
     "matrix": "node run.mjs --bootstrap-runtime",
+    "matrix:rc.3": "node run.mjs --bootstrap-runtime --dsh-version 0.3.0-rc.3 --plugins runs/0.3.0-rc.3/plugins.json --out runs/0.3.0-rc.3 --checkpoint --install-timeout-ms 120000",
+    "verify:rc3": "node verify.mjs --matrix runs/0.3.0-rc.3/matrix.json",
     "verify": "node verify.mjs"
   },
   "license": "Apache-2.0",
@@ -31,8 +33,10 @@
     "verify.mjs",
     "run.test.mjs",
     "plugins.json",
+    "plugins.0.3.0-rc.3.json",
     "matrix.json",
     "evidence",
+    "runs",
     "README.md",
     "LICENSE"
   ],

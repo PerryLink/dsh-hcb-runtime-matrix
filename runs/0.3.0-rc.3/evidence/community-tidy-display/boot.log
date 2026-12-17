@@ -1,0 +1,7 @@
+$ /tmp/hcb030-LiR3pl/runtime/node_modules/.bin/dsh --profile hcb --no-open --port 0
+status=ok phase=settled startupMs=1509 exit=0 signal=
+--- stdout ---
+[my-plugins/dsh-tidy-display] loaded
+dsh web: http://127.0.0.1:45769/?token=[REDACTED]
+
+--- stderr ---

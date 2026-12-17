@@ -1,0 +1,131 @@
+{
+  "id": "community-connect-workbuddy",
+  "role": "core",
+  "class": "community-high-download",
+  "spec": "dsh-connect-workbuddy@5.40.1",
+  "name": "dsh-connect-workbuddy",
+  "requestedVersion": "5.40.1",
+  "selection": "Top-8 community bundle by weekly downloads (41616 weekly, npm search API keywords:dsh-plugin, observed 2026-12-15): 把本机登录的 WorkBuddy 模型（国内版与国际版）接入 DeepSeek Harness：每次刷新按上游目录自动读取每个模型的积分倍率，支持逐模型图片输入开关、多账号切换与账号池自动换号，并提供每日签到、卡片与输入框里的胶囊积分读数等只读积分概览。. Pinned to observed latest 5.40.1 (published 2026-12-15).",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/dsh-connect-workbuddy",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-17T04:46:56.110Z",
+  "resolved": {
+    "name": "dsh-connect-workbuddy",
+    "version": "5.40.1",
+    "description": "把本机登录的 WorkBuddy 模型（国内版与国际版）接入 DeepSeek Harness：每次刷新按上游目录自动读取每个模型的积分倍率，支持逐模型图片输入开关、多账号切换与账号池自动换号，并提供每日签到、卡片与输入框里的胶囊积分读数等只读积分概览。",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {
+      "node": "^22.19.0 || >=24.0.0",
+      "dsh": ">=0.1.7-rc.1 <0.4.0-0"
+    },
+    "dshPeers": {
+      "@deepseek-ai/dsh-atomic-write": ">=0.1.7-rc.1 <0.4.0-0",
+      "@deepseek-ai/dsh-attachment": ">=0.1.7-rc.1 <0.4.0-0",
+      "@deepseek-ai/dsh-client-ui-primitives": ">=0.1.7-rc.1 <0.4.0-0",
+      "@deepseek-ai/dsh-client-ui-renderer": ">=0.1.7-rc.1 <0.4.0-0",
+      "@deepseek-ai/dsh-client-ui-settings": ">=0.1.7-rc.1 <0.4.0-0",
+      "@deepseek-ai/dsh-home-paths": ">=0.1.7-rc.1 <0.4.0-0",
+      "@deepseek-ai/dsh-host-webserver": ">=0.1.7-rc.1 <0.4.0-0",
+      "@deepseek-ai/dsh-llm": ">=0.1.7-rc.1 <0.4.0-0",
+      "@deepseek-ai/dsh-llm-pi-ai": ">=0.1.7-rc.1 <0.4.0-0",
+      "@deepseek-ai/dsh-settings": ">=0.1.7-rc.1 <0.4.0-0"
+    },
+    "dependencySpec": "5.40.1",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "dsh-connect-workbuddy"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 635,
+    "command": "/tmp/hcb030-LiR3pl/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-connect-workbuddy@5.40.1",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 131,
+    "layerPresent": true,
+    "layerLine": 1430,
+    "layerHeader": "# == dsh-connect-workbuddy",
+    "pluginRowMatches": 1,
+    "bundleDeclared": true,
+    "sha256": "8ba802ba9c85d99f003dc76cf28d1179b8cbbf0c84b530461d343b9b20f62d5f",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 1597,
+    "durationMs": 3274,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:45237/?token=[REDACTED]",
+    "sha256": "da632c48680e870a4bd0820fa0ac8950b870d7fc46c175b8763ff7e81ef747d6",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [
+    "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/community-connect-workbuddy/install.log",
+      "sha256": "8b93882fa5afba6469a201a495bee5d6f5dd6c7ecffac5a5c4fda63e75783e63",
+      "bytes": 674
+    },
+    "profilePackageJson": {
+      "file": "evidence/community-connect-workbuddy/profile-package.json",
+      "sha256": "6aa38852f033aa773a6dffdda2902647ddb5c4b7e4bfe1651c1ecf452094784c",
+      "bytes": 281
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/community-connect-workbuddy/pnpm-workspace.yaml",
+      "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+      "bytes": 61
+    },
+    "pluginPackageJson": {
+      "file": "evidence/community-connect-workbuddy/plugin-package.json",
+      "sha256": "43da9175dd64c6eb57c48e3f5c764574a730aa5e8118671a010fc17da313e91a",
+      "bytes": 5156
+    },
+    "dumpConfig": {
+      "file": "evidence/community-connect-workbuddy/dump-config.yml",
+      "sha256": "8ba802ba9c85d99f003dc76cf28d1179b8cbbf0c84b530461d343b9b20f62d5f",
+      "bytes": 51324
+    },
+    "bootLog": {
+      "file": "evidence/community-connect-workbuddy/boot.log",
+      "sha256": "da632c48680e870a4bd0820fa0ac8950b870d7fc46c175b8763ff7e81ef747d6",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 137,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-17T04:47:00.325Z",
+  "evidenceDigest": "475912ea6a0ba784c55298d17af1b6e7493a322ff4e1a682ee8aa14ecc90a28a"
+}

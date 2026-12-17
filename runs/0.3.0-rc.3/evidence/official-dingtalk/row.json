@@ -1,0 +1,121 @@
+{
+  "id": "official-dingtalk",
+  "role": "core",
+  "class": "official-connector",
+  "spec": "@deepseek-ai/dsh-dingtalk@0.3.0-rc.3",
+  "name": "@deepseek-ai/dsh-dingtalk",
+  "requestedVersion": "0.3.0-rc.3",
+  "selection": "Official DSH 0.3.0-rc.3 official connector (DingTalk plugin: the official dws CLI with its skills, and sign-in from the Plugins page). Shipped in the 0.3.0-rc.3 bundle set; npm dist-tag latest is stale (0.2.3-alpha.1), so pinned to @0.3.0-rc.3. Weekly downloads snapshot: 1091.",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-dingtalk",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-17T04:44:29.649Z",
+  "resolved": {
+    "name": "@deepseek-ai/dsh-dingtalk",
+    "version": "0.3.0-rc.3",
+    "description": "DingTalk plugin: the official dws CLI with its skills, and sign-in from the Plugins page",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {},
+    "dshPeers": {
+      "@deepseek-ai/dsh-cli-account": "0.3.0-rc.3",
+      "@deepseek-ai/dsh-skill": "0.3.0-rc.3"
+    },
+    "dependencySpec": "0.3.0-rc.3",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "@deepseek-ai/dsh-dingtalk"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 876,
+    "command": "/tmp/hcb030-LiR3pl/runtime/node_modules/.bin/dsh plugin --profile hcb add @deepseek-ai/dsh-dingtalk@0.3.0-rc.3",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 151,
+    "layerPresent": true,
+    "layerLine": 1430,
+    "layerHeader": "# == @deepseek-ai/dsh-dingtalk",
+    "pluginRowMatches": 1,
+    "bundleDeclared": true,
+    "sha256": "eeef2afc1413353cdadc7512724696ab4509ff23ba9ac6380514c96742ac4b3a",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 1543,
+    "durationMs": 3165,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:45823/?token=[REDACTED]",
+    "sha256": "b800bf973d1b8cffde8359435f48d5aaf8680675e6bea03412d82f79bb68f7f5",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [
+    "install: Agent skills awaiting approval: @deepseek-ai/dsh-dingtalk.",
+    "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/official-dingtalk/install.log",
+      "sha256": "44b0c6b850ac91722bb15de780118efee3fb0cde8a79629ac69bef9e2a3cafbd",
+      "bytes": 1289
+    },
+    "profilePackageJson": {
+      "file": "evidence/official-dingtalk/profile-package.json",
+      "sha256": "a55e9c10ae8fde6ff29136c8e51858984114f14faeeefedb8cd3c745be437a36",
+      "bytes": 293
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/official-dingtalk/pnpm-workspace.yaml",
+      "sha256": "f9d9d635d37bc56727e1a12b05d6bec46750cff2ee3ff4f8395557f31c5b5cce",
+      "bytes": 459
+    },
+    "pluginPackageJson": {
+      "file": "evidence/official-dingtalk/plugin-package.json",
+      "sha256": "2e4624c7d7635568d60bbcc31138d2d74437020e9f7a868ae2edd6ab3d29f4b1",
+      "bytes": 2050
+    },
+    "dumpConfig": {
+      "file": "evidence/official-dingtalk/dump-config.yml",
+      "sha256": "eeef2afc1413353cdadc7512724696ab4509ff23ba9ac6380514c96742ac4b3a",
+      "bytes": 51321
+    },
+    "bootLog": {
+      "file": "evidence/official-dingtalk/boot.log",
+      "sha256": "b800bf973d1b8cffde8359435f48d5aaf8680675e6bea03412d82f79bb68f7f5",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 127,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-17T04:44:34.000Z",
+  "evidenceDigest": "b5c224bbc49d32b2a69a4a9f5c40e174ca1c9cc0b5ec3ccd41e18322a1c4ea74"
+}

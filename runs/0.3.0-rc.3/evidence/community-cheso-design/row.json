@@ -1,0 +1,121 @@
+{
+  "id": "community-cheso-design",
+  "role": "core",
+  "class": "community-high-download",
+  "spec": "dsh-cheso-design@0.1.9",
+  "name": "dsh-cheso-design",
+  "requestedVersion": "0.1.9",
+  "selection": "~182k weekly downloads observed 2026-12-14; presentation/design bundle; pinned to observed latest (0.1.9 supports 0.3.0-rc.2; bare-name resolution is a control row).",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/dsh-cheso-design",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-17T04:43:25.573Z",
+  "resolved": {
+    "name": "dsh-cheso-design",
+    "version": "0.1.9",
+    "description": "Turn your ideas, files, and research into presentations (PPT), images, posters, videos and motion with Cheso",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {
+      "dsh": ">=0.2.1-rc.1"
+    },
+    "dshPeers": {
+      "@deepseek-ai/dsh-tools": ">=0.2.1-rc.1 || >=0.2.2-rc.1 || >=0.3.0-rc.1"
+    },
+    "dependencySpec": "0.1.9",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "dsh-cheso-design"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 505,
+    "command": "/tmp/hcb030-LiR3pl/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-cheso-design@0.1.9",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 154,
+    "layerPresent": true,
+    "layerLine": 1430,
+    "layerHeader": "# == dsh-cheso-design",
+    "pluginRowMatches": 1,
+    "bundleDeclared": true,
+    "sha256": "f3689bf2c66a08d5647d9199e4c89acba7987c1cbf6ead3c9fb677801e1adba2",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 1542,
+    "durationMs": 3180,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:44621/?token=[REDACTED]",
+    "sha256": "a4d7bf8be2645f31f884d5b0d969a40bd540a64925d95eb2426feb425496c65b",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [
+    "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/community-cheso-design/install.log",
+      "sha256": "3c7ada808ffb35ec27d8b381f7bb19b0459fa71ae19d0baf6e82ffb12c7b622d",
+      "bytes": 659
+    },
+    "profilePackageJson": {
+      "file": "evidence/community-cheso-design/profile-package.json",
+      "sha256": "a05f663436b8e135e242694ed7eec6ba08bf98686e7c83a26843d1bba8b85c00",
+      "bytes": 270
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/community-cheso-design/pnpm-workspace.yaml",
+      "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+      "bytes": 61
+    },
+    "pluginPackageJson": {
+      "file": "evidence/community-cheso-design/plugin-package.json",
+      "sha256": "43d96677c41f688b172087224c2c775a0888d72defd0f3bbfa7ca7821d9ade0d",
+      "bytes": 2137
+    },
+    "dumpConfig": {
+      "file": "evidence/community-cheso-design/dump-config.yml",
+      "sha256": "f3689bf2c66a08d5647d9199e4c89acba7987c1cbf6ead3c9fb677801e1adba2",
+      "bytes": 51298
+    },
+    "bootLog": {
+      "file": "evidence/community-cheso-design/boot.log",
+      "sha256": "a4d7bf8be2645f31f884d5b0d969a40bd540a64925d95eb2426feb425496c65b",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 130,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-17T04:43:29.593Z",
+  "evidenceDigest": "c5f04d4a736b0dc823066bce2e155025fc1f77e06a36d055b0df9c9892e1d92e"
+}

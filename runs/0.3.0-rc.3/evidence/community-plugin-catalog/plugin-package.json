@@ -1,0 +1,28 @@
+{
+  "name": "dsh-plugin-catalog",
+  "version": "2026.1215.35449",
+  "description": "The DeepSeek Harness plugin catalog (15714 entries) · DeepSeek Harness 插件目录",
+  "homepage": "https://awesome-dsh-plugin.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/awesome-dsh-plugin/awesome-dsh-plugin.git"
+  },
+  "license": "CC0-1.0",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "deepseek",
+    "catalog",
+    "registry"
+  ],
+  "catalogSha": "506d5ed018868be256ea809d52af573d9cfda4f3165a547dfba82a6a9f17ccd3",
+  "exports": {
+    "./plugins.json": "./plugins.json",
+    "./index.json": "./index.json"
+  },
+  "files": [
+    "plugins.json",
+    "index.json"
+  ]
+}

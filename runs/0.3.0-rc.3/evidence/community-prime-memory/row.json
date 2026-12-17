@@ -1,0 +1,130 @@
+{
+  "id": "community-prime-memory",
+  "role": "core",
+  "class": "community-high-download",
+  "spec": "dsh-prime-memory@0.32.2",
+  "name": "dsh-prime-memory",
+  "requestedVersion": "0.32.2",
+  "selection": "~76k weekly downloads observed 2026-12-14; layered memory bundle; pinned to observed latest.",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/dsh-prime-memory",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-17T04:43:38.737Z",
+  "resolved": {
+    "name": "dsh-prime-memory",
+    "version": "0.32.2",
+    "description": "L0~L3 分层蒸馏记忆插件 for DeepSeek Harness：自动捕获对话（L0）、抽取原子记忆（L1）、整合场景块（L2）、蒸馏核心画像/团队方法论（L3），并在模型步骤前自动召回注入。移植自 MemoryCore (TencentDB Agent Memory) 的管线设计。",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {
+      "node": ">=22.16.0",
+      "dsh": ">=0.1.0-rc.2 <0.4.0-0"
+    },
+    "dshPeers": {
+      "@deepseek-ai/dsh-agent": ">=0.1.0-rc.2 <0.4.0-0",
+      "@deepseek-ai/dsh-client-connection": ">=0.1.0-rc.2 <0.4.0-0",
+      "@deepseek-ai/dsh-client-ui-primitives": ">=0.1.0-rc.2 <0.4.0-0",
+      "@deepseek-ai/dsh-home-paths": ">=0.1.0-rc.2 <0.4.0-0",
+      "@deepseek-ai/dsh-llm": ">=0.1.0-rc.2 <0.4.0-0",
+      "@deepseek-ai/dsh-session": ">=0.1.0-rc.2 <0.4.0-0",
+      "@deepseek-ai/dsh-settings": ">=0.1.0-rc.2 <0.4.0-0",
+      "@deepseek-ai/dsh-system-prompt": ">=0.1.0-rc.2 <0.4.0-0",
+      "@deepseek-ai/dsh-tools": ">=0.1.0-rc.2 <0.4.0-0"
+    },
+    "dependencySpec": "0.32.2",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "dsh-prime-memory"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 1555,
+    "command": "/tmp/hcb030-LiR3pl/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-prime-memory@0.32.2",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 130,
+    "layerPresent": true,
+    "layerLine": 1430,
+    "layerHeader": "# == dsh-prime-memory",
+    "pluginRowMatches": 1,
+    "bundleDeclared": true,
+    "sha256": "38d0e1cdb8ad5372128580037e134a953a32bd094f36d911c5446c55b12a7fa3",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 1798,
+    "durationMs": 3465,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:46523/?token=[REDACTED]",
+    "sha256": "e7549b5a8eadcbc151ff2271e5c81a8790fa4bfe2d88be721cbb03649784b62f",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [
+    "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/community-prime-memory/install.log",
+      "sha256": "425b37bad5310fcc877257f8642179a0effc22ea538af12325774cab060aaf42",
+      "bytes": 674
+    },
+    "profilePackageJson": {
+      "file": "evidence/community-prime-memory/profile-package.json",
+      "sha256": "82cfc95fb60a230914b7b0912e20e75b88cf34840742e0569e50ebf8923a1dd7",
+      "bytes": 271
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/community-prime-memory/pnpm-workspace.yaml",
+      "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+      "bytes": 61
+    },
+    "pluginPackageJson": {
+      "file": "evidence/community-prime-memory/plugin-package.json",
+      "sha256": "c9c1ca2cb2ab7ff77fc0953893bdc92354931c4bca27af45a5ead5e6879cd5bc",
+      "bytes": 5465
+    },
+    "dumpConfig": {
+      "file": "evidence/community-prime-memory/dump-config.yml",
+      "sha256": "38d0e1cdb8ad5372128580037e134a953a32bd094f36d911c5446c55b12a7fa3",
+      "bytes": 51303
+    },
+    "bootLog": {
+      "file": "evidence/community-prime-memory/boot.log",
+      "sha256": "e7549b5a8eadcbc151ff2271e5c81a8790fa4bfe2d88be721cbb03649784b62f",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 145,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-17T04:43:44.076Z",
+  "evidenceDigest": "c3fcb0f8d798ad4b8fbed323b891866873d09f989bdc0c48b88bb522e4bbcdc2"
+}

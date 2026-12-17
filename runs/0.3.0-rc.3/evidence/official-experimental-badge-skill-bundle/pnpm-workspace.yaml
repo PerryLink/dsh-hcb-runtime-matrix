@@ -1,0 +1,8 @@
+packages:
+  - .
+
+nodeLinker: hoisted
+autoInstallPeers: false
+minimumReleaseAgeExclude:
+  - '@deepseek-ai/dsh-experimental-badge-skill-bundle@0.3.0-rc.3'
+  - '@deepseek-ai/dsh-skill-badge@0.3.0-rc.3'

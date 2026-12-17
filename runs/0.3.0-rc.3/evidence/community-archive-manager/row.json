@@ -1,0 +1,136 @@
+{
+  "id": "community-archive-manager",
+  "role": "core",
+  "class": "community-high-download",
+  "spec": "@michengai/dsh-archive-manager@1.8.3",
+  "name": "@michengai/dsh-archive-manager",
+  "requestedVersion": "1.8.3",
+  "selection": "Top-13 community bundle by weekly downloads (27768 weekly, npm search API keywords:dsh-plugin, observed 2026-12-15): 归档、恢复、收藏和永久删除会话，并诊断损坏的会话日志。 · Archive, restore, favorite, and permanently delete sessions, and diagnose damaged session logs.. Pinned to observed latest 1.8.3 (published 2026-12-14).",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/@michengai/dsh-archive-manager",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-17T04:47:16.830Z",
+  "resolved": {
+    "name": "@michengai/dsh-archive-manager",
+    "version": "1.8.3",
+    "description": "归档、恢复、收藏和永久删除会话，并诊断损坏的会话日志。 · Archive, restore, favorite, and permanently delete sessions, and diagnose damaged session logs.",
+    "license": "Apache-2.0",
+    "bundleDeclared": true,
+    "engines": {
+      "node": "^22.19.0 || >=24.0.0",
+      "dsh": ">=0.2.2-rc.1 <0.4.0-0"
+    },
+    "dshPeers": {
+      "@deepseek-ai/dsh-client-connection": ">=0.2.2-rc.1 <0.4.0-0",
+      "@deepseek-ai/dsh-client-locale": ">=0.2.2-rc.1 <0.4.0-0",
+      "@deepseek-ai/dsh-client-ui-conversation": ">=0.2.2-rc.1 <0.4.0-0",
+      "@deepseek-ai/dsh-client-ui-primitives": ">=0.2.2-rc.1 <0.4.0-0",
+      "@deepseek-ai/dsh-client-ui-sidebar": ">=0.2.2-rc.1 <0.4.0-0",
+      "@deepseek-ai/dsh-client-ui-workspace": ">=0.2.2-rc.1 <0.4.0-0",
+      "@deepseek-ai/dsh-host-webserver": ">=0.2.2-rc.1 <0.4.0-0",
+      "@deepseek-ai/dsh-session": ">=0.2.2-rc.1 <0.4.0-0",
+      "@deepseek-ai/dsh-session-format-catalog": ">=0.2.2-rc.1 <0.4.0-0",
+      "@deepseek-ai/dsh-session-projection-cache": ">=0.2.2-rc.1 <0.4.0-0",
+      "@deepseek-ai/dsh-spill-local": ">=0.2.2-rc.1 <0.4.0-0",
+      "@deepseek-ai/dsh-storage-domain": ">=0.2.2-rc.1 <0.4.0-0",
+      "@deepseek-ai/dsh-typert-protocol": ">=0.2.2-rc.1 <0.4.0-0",
+      "@deepseek-ai/dsh-typert-registry": ">=0.2.2-rc.1 <0.4.0-0",
+      "@deepseek-ai/dsh-workspace": ">=0.2.2-rc.1 <0.4.0-0"
+    },
+    "dependencySpec": "1.8.3",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "@michengai/dsh-archive-manager"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 528,
+    "command": "/tmp/hcb030-LiR3pl/runtime/node_modules/.bin/dsh plugin --profile hcb add @michengai/dsh-archive-manager@1.8.3",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 134,
+    "layerPresent": true,
+    "layerLine": 1433,
+    "layerHeader": "# == @michengai/dsh-archive-manager",
+    "pluginRowMatches": 1,
+    "bundleDeclared": true,
+    "sha256": "142fc589178bbd95d4aa1fb154e0ed772b2ac49d696c562223aca6fa06629b79",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 1571,
+    "durationMs": 3302,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:45449/?token=[REDACTED]",
+    "sha256": "dc4bc7294838ec9f56cf53766cd3fa009ac8995b71f0b2f3187838d0cfe0c186",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [
+    "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/community-archive-manager/install.log",
+      "sha256": "1a227ce054d7d1d973f690c4313f7ad9cbd2217346e5b968c23f126e2523977f",
+      "bytes": 687
+    },
+    "profilePackageJson": {
+      "file": "evidence/community-archive-manager/profile-package.json",
+      "sha256": "03a074a709237dea9e8235c53901aa945a737f2522032b187fa2add9b577541d",
+      "bytes": 298
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/community-archive-manager/pnpm-workspace.yaml",
+      "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+      "bytes": 61
+    },
+    "pluginPackageJson": {
+      "file": "evidence/community-archive-manager/plugin-package.json",
+      "sha256": "6a77aafdcd6cda71e8822a73aa4de1b4590e460a9cf1cb83a05a7fd1a5b4ecb3",
+      "bytes": 5934
+    },
+    "dumpConfig": {
+      "file": "evidence/community-archive-manager/dump-config.yml",
+      "sha256": "142fc589178bbd95d4aa1fb154e0ed772b2ac49d696c562223aca6fa06629b79",
+      "bytes": 51472
+    },
+    "bootLog": {
+      "file": "evidence/community-archive-manager/boot.log",
+      "sha256": "dc4bc7294838ec9f56cf53766cd3fa009ac8995b71f0b2f3187838d0cfe0c186",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 125,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-17T04:47:20.957Z",
+  "evidenceDigest": "5cc89a4950bc81f5ca7f04bd7520c83183b7996ce16dbebce62efac73d0fbb4c"
+}

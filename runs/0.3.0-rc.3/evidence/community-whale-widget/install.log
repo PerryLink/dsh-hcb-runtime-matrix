@@ -1,0 +1,17 @@
+$ /tmp/hcb030-LiR3pl/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-whale-widget@0.4.3
+exit=0 timedOut=false durationMs=546
+--- stdout ---
+Progress: resolved 0, reused 1, downloaded 0, added 0
+Packages are hard linked from the content-addressable store to the virtual store.
+  Content-addressable store is at: /home/yy/.local/share/pnpm/store/v11
+  Virtual store is at:             node_modules/.pnpm
+Packages: +1
++
+Progress: resolved 1, reused 1, downloaded 0, added 1, done
+
+dependencies:
++ dsh-whale-widget 0.4.3
+
+Done in 92ms using pnpm v12.21.0
+
+--- stderr ---

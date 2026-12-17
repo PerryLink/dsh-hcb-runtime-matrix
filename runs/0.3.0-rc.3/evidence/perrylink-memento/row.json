@@ -1,0 +1,124 @@
+{
+  "id": "perrylink-memento",
+  "role": "core",
+  "class": "perrylink-hcb-roster",
+  "spec": "dsh-memento@0.5.35",
+  "name": "dsh-memento",
+  "requestedVersion": "0.5.35",
+  "selection": "HCB roster / PerryLink memory asset (147 stars per 2026-12-14 research); engines.dsh allows <0.4.0-0; pinned to observed latest.",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/dsh-memento",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-17T04:44:01.364Z",
+  "resolved": {
+    "name": "dsh-memento",
+    "version": "0.5.35",
+    "description": "Bounded, layered, approval-gated, auditable cross-session memory for DeepSeek Harness — a capability seam (ctx.memory service + local SQLite provider + memory tool + frozen snapshot injection), not another memory warehouse",
+    "license": "Apache-2.0",
+    "bundleDeclared": true,
+    "engines": {
+      "node": "^22.19.0 || >=24.9.0",
+      "dsh": ">=0.2.0-0 <0.4.0-0"
+    },
+    "dshPeers": {
+      "@deepseek-ai/dsh-session": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+      "@deepseek-ai/dsh-settings": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0",
+      "@deepseek-ai/dsh-tools": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+    },
+    "dependencySpec": "0.5.35",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "dsh-memento"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 617,
+    "command": "/tmp/hcb030-LiR3pl/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-memento@0.5.35",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 134,
+    "layerPresent": true,
+    "layerLine": 1430,
+    "layerHeader": "# == dsh-memento",
+    "pluginRowMatches": 1,
+    "bundleDeclared": true,
+    "sha256": "6cb23c6aa6f0fa8ea7473bc41da31dfcaedf264e4e0e674a12e7c3518751630a",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 1456,
+    "durationMs": 3100,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:44845/?token=[REDACTED]",
+    "sha256": "41443a3c96e9ea27df80a115eaf3659082c805a5abc4a53cebe2215b5088fc56",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [
+    "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/perrylink-memento/install.log",
+      "sha256": "bed6f04e7e4110027750b01b7c7331f6a44e7e905b57f82b3fdcd6db30207917",
+      "bytes": 651
+    },
+    "profilePackageJson": {
+      "file": "evidence/perrylink-memento/profile-package.json",
+      "sha256": "e27ce7e5ad397033cac2d7f672fb59ffad620b1a1a44dfb841c129b5fd67dc46",
+      "bytes": 261
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/perrylink-memento/pnpm-workspace.yaml",
+      "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+      "bytes": 61
+    },
+    "pluginPackageJson": {
+      "file": "evidence/perrylink-memento/plugin-package.json",
+      "sha256": "952a68ad6392ff89cc33b26771c20f740e5e43b93800294ff3818296b9fd304e",
+      "bytes": 6213
+    },
+    "dumpConfig": {
+      "file": "evidence/perrylink-memento/dump-config.yml",
+      "sha256": "6cb23c6aa6f0fa8ea7473bc41da31dfcaedf264e4e0e674a12e7c3518751630a",
+      "bytes": 51290
+    },
+    "bootLog": {
+      "file": "evidence/perrylink-memento/boot.log",
+      "sha256": "41443a3c96e9ea27df80a115eaf3659082c805a5abc4a53cebe2215b5088fc56",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 132,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-17T04:44:05.388Z",
+  "evidenceDigest": "597ef1ea8403fe8b70abf4074c1228d3f55f06971b924296eadd98eb7c3d6ee3"
+}

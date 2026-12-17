@@ -1,10 +1,23 @@
 # HCB 0.3.0-rc.2 运行时实测矩阵（83 行）
 
+> **已并入 HCB / 保留为上游数据（2026-12-17）**：本仓 0.3.0-rc.2 的 83 行 `matrix.json`、`plugins.json` 与 `evidence/` 已按 `name@version` 原样并入 [PerryLink/dsh-hcb](https://github.com/PerryLink/dsh-hcb) 的 `data/runtime/0.3.0-rc.2/`（含 provenance、逐文件 SHA-256 与状态）。0.3.0-rc.3 的同清单 83 行复跑结果保存在本仓 `runs/0.3.0-rc.3/`，并同步并入 HCB 的 `data/runtime/0.3.0-rc.3/`。本仓继续作为**上游 runner 与数据源**保留；本仓根的 `matrix.json`/`evidence/` 仍是 0.3.0-rc.2 的原始 83 行，不改写为 rc.3。HCB 中的“声明兼容矩阵”（143 行、latestHost=0.2.2-rc.3）与“runtime-tested 数据”是两层，只有 7 个名字重叠且没有相同 `name@version`，不宣称 143 行都已验证。详见下方 §0 与 HCB 的 `data/runtime/index.json`。
+>
 > **发布状态（2026-12-15）**：GitHub https://github.com/PerryLink/dsh-hcb-runtime-matrix 已发布的是 **26 行 MVP**（tag v0.1.0）；npm https://www.npmjs.com/package/dsh-hcb-runtime-matrix 尚未发布。**本目录 2026-12-15 的 83 行扩展已推送至 GitHub main（npm 未发布）**；对外发布仍需沿用 PUBLISHING.md 的流程。
 >
 > 运行时间：原 MVP 2026-12-14 23:30:50–23:33:21（Asia/Shanghai）；本次扩展 **2026-12-15 18:18:56–18:26:28**（整轮 7m22s，含 bootstrap 32.6s）  
 > 目标：把 HCB 的 0.3.0-rc.2 真实 install + dump-config + boot 数据从 26 行扩展到 ≥60 行，每行带可复算证据。  
 > 结果：**83 行真实结果 = 76 core（73 pass、2 pass-install-dump、1 fail）+ 7 对照行（3 pass、4 fail）**；install ok 78/83，所有 install 成功且声明 `dsh.bundle` 的 76 行都成功 boot（bootFailed=0，partial=0）；0 次模型/API 调用；已推送 GitHub main（npm 未发布）、未改宿主 checkout、未把真实 `~/.dsh` 当作 DSH_HOME。
+
+## 0. 已并入 HCB 与 0.3.0-rc.3 复跑（2026-12-17）
+
+- **并入 HCB**：0.3.0-rc.2 的 83 行 `matrix.json` / `plugins.json` / 567 个证据文件已原样复制到 HCB `data/runtime/0.3.0-rc.2/`；HCB 侧由 `scripts/import-runtime.mjs` 先校验再导入，并写入 `provenance.json` 与 `data/runtime/index.json`。rc.2 的矩阵、证据和状态字节不变，没有被改写成 rc.3。
+- **rc.3 复跑**：同一份 83 行清单在 DSH `0.3.0-rc.3` 上重跑（官方 31 个 spec 重新钉到 `@0.3.0-rc.3`，含 `control-tencent-meeting-build-gate`；社区/PerryLink/HCB 行沿用 2026-12-15 的钉版本以便对照）。输入在 `plugins.0.3.0-rc.3.json`，完整输出在 `runs/0.3.0-rc.3/`，并同步并入 HCB 的 `data/runtime/0.3.0-rc.3/`。
+- **命令**：`node run.mjs --bootstrap-runtime --dsh-version 0.3.0-rc.3 --plugins runs/0.3.0-rc.3/plugins.json --out runs/0.3.0-rc.3 --checkpoint --install-timeout-ms 120000`。运行窗口 2026-12-17 04:42:12–04:48:58 UTC；`runDurationMs=394012`（6m34s，bootstrap 32057ms）。环境：Node v24.22.3 / npm 11.19.1 / pnpm 12.21.0 / WSL2 Linux x64 / npmmirror。
+- **结果**：83 行（76 core + 7 control），install ok 77，dump ok 77，boot ok 75（bootFailed=0，bootSkipped=8），**pass=75、pass-install-dump=2、partial=0、fail=6**；corePassed=70/76。证据 564 个文件 / 4,823,233 bytes，`node verify.mjs --matrix runs/0.3.0-rc.3/matrix.json` 复算 647 个哈希通过。
+- **6 个 fail**：`community-remote`（`dsh-remote@1.6.10` 的 `engines.dsh` 不含 rc.3）、`control-remote-unpinned`（裸名解析到 1.6.11，同样被拒）、`control-tencent-meeting-build-gate`（rc.3 的构建审批门仍拦 `@tencentcloud/tmeet@1.1.3`）、`official-cua-mcp`（构建审批门仍拦 3 个包）、`community-agent-compare`（4.0.0 只声明到 rc.2）、`community-ops`（0.5.8 只声明到 rc.2）。**0 次 boot 失败/超时**。
+- **相对 rc.2 的变化**：30 个官方 bundle 由 rc.2 改钉 rc.3（29 pass + cua-mcp fail）；状态变化 5 行：`community-remote` pass→fail、`community-agent-compare` pass→fail、`community-ops` pass→fail、`control-union-search-unpinned` fail→pass（裸名解析到 0.41.81）、`control-cost-meter-unpinned` fail→pass（裸名解析到 1.9.117）。`control-manage-session-unpinned` 裸名解析到 2.1.62 仍 pass；`control-notion-unpinned` 仍解析到 0.2.3-alpha.1 且 pass。
+- **rc.3 默认行为变化**：DSH 0.3.0-rc.3 起 CUA 默认开启，Chat preset 收紧为 web search/fetch（见 DSH 0.3.0-rc.3 的 computer-use 文档与源码）。本次只做 install+dump-config+web boot：75 个可 boot 行全部通过；`official-cua-mcp` 自身仍是安装审批门失败，所以这轮没有对 CUA 功能作结论；Chat 模式未做交互测试。以上均按实际 boot 结果记录，不把默认开关变化推断成插件失败。
+- **保留为上游**：本仓继续保存 runner、原始 rc.2 数据、rc.3 复跑输出与校验脚本；HCB 侧声明矩阵（143 行、latestHost 0.2.2-rc.3）没有因此重审，也不宣称已全部运行时验证。
 
 ## 1. 结果一句话
 
@@ -14,7 +27,7 @@
   - **27 个社区插件**：npm search API `keywords:dsh-plugin`（2026-12-15 观测）按周下载排序、去掉已覆盖后的 **top 26**（周下载 19,814–204,143）+ 腾讯官方 QQ connector `@tencent-connect/dsh-qqbot`。全部钉到观测到的最新版本。
   - **6 个 PerryLink/HCB roster**：`dsh-hcb`、`dsh-plugin-guide`、`dsh-locator`、`dsh-permission-rules`、`dsh-mcp-panel`、`dsh-session-sync`；加上原 2 个 HCB roster 行（auto-review/memento）共 8 行。
 - **证据**：`evidence/` 下 567 个文件、4,849,872 bytes（约 4.63 MiB），650 个 SHA-256 已由 `node verify.mjs` 复算通过；`matrix.json` 记录每步命令、耗时、状态、错误、层行号与哈希。
-- **测试**：`node --test run.test.mjs` 15 项全过（含新增的 83 行输入清单校验、multiline 构建拦截解析、`--checkpoint` 参数与 registry `installArgs` 断言）。
+- **测试**：`node --test run.test.mjs` 16 项全过（含 83 行输入清单校验、0.3.0-rc.3 输入清单校验、multiline 构建拦截解析、`--checkpoint` 参数与 registry `installArgs` 断言）。
 - **耗时**：install 456–3895ms（中位 1046ms）；dump 131–248ms（中位 150ms）；启动行 1434–3692ms（中位 1850ms）；整轮 7m22s。
 
 ### 分组与状态
@@ -107,6 +120,11 @@ cd 04-build/dsh-gap-mvp-2026-12-15/hcb-030
 
 # 本次产物的可复跑命令（WSL/Linux 下自动装 Linux 原生 0.3.0-rc.2 到临时目录；约 7–8 分钟）
 node run.mjs --bootstrap-runtime --checkpoint --install-timeout-ms 120000
+
+# 0.3.0-rc.3 复跑（2026-12-17；约 7 分钟，官方 spec 已在 plugins.0.3.0-rc.3.json 中改钉 rc.3）
+node run.mjs --bootstrap-runtime --dsh-version 0.3.0-rc.3 \
+  --plugins runs/0.3.0-rc.3/plugins.json --out runs/0.3.0-rc.3 \
+  --checkpoint --install-timeout-ms 120000
 
 # 若本机 dsh 可正常 boot（不带 --bootstrap-runtime）
 node run.mjs --runtime-bin "$(command -v dsh)"
@@ -283,9 +301,11 @@ node run.mjs --bootstrap-runtime \
 |---|---|
 | `run.mjs` | 可复跑 runner：临时 DSH_HOME / 安装 / dump / boot / 证据 / matrix 输出；支持 `--dry-run`、`--only`、`--no-boot`、`--bootstrap-runtime`、`--runtime-bin`、`--checkpoint`、`--install-timeout-ms` 等；含 `installArgs` 与多行 `blockedBuildScripts` 解析 |
 | `plugins.json` | 输入插件列表（83 条 = 76 core + 7 control），含选择口径、allowBuilds、installArgs、2026-12-14/15 观测数据；`sha256 = d39e94becf8caf2047fb366815750a05055ea94f876a660820439e2582d0f75a`（61962 bytes） |
+| `plugins.0.3.0-rc.3.json` | 0.3.0-rc.3 复跑输入（同一 83 行；30 个官方 core + tencent-meeting 控制行改钉 `@0.3.0-rc.3`；其余版本保持不变；`sha256 = b51375007007b3c646823d7221008d420fdcd7371ef123f502d8daef7940a4b7`，61951 bytes） |
 | `matrix.json` | 83 行结果 + 环境 + 方法 + 每行耗时/错误/证据哈希；`sha256 = 4d514ba8905c921a8b8426476c7921f039e40457b1de29085bfed9ed71c29711`（431224 bytes） |
 | `evidence/` | 567 个证据文件（83 个行目录内 566 个文件 + `runtime-install.log`），4,849,872 bytes（约 4.63 MiB）；每行 `install.log` / `dump-config.yml` / `boot.log` / manifests / `row.json` |
-| `run.test.mjs` | 15 项测试（纯函数 + dry-run CLI），`node --test run.test.mjs` 全过 |
+| `runs/0.3.0-rc.3/` | 0.3.0-rc.3 完整输出：`matrix.json`、`plugins.json`、564 个证据文件（4,823,233 bytes）与可复算哈希；`node verify.mjs --matrix runs/0.3.0-rc.3/matrix.json` 通过（647 hashes） |
+| `run.test.mjs` | 16 项测试（纯函数 + dry-run CLI + rc.2/rc.3 输入清单），`node --test run.test.mjs` 全过 |
 | `verify.mjs` | 复算 `matrix.json` 中 567 个证据文件 / 650 个哈希、summary 与行一致性；本次输出：`verify.mjs: OK — 83 rows, 567 evidence files / 650 hashes verified; 76 core rows (73 pass, 3 non-pass), 7 controls; statuses pass=76 partial=0 fail=5; matrix hcb-runtime-matrix/0.3.0-mvp/1` |
 | `package.json` | 便捷 scripts：`npm test` / `npm run dry-run` / `npm run matrix` / `npm run verify` |
 | `README.md` | 本文件 |
@@ -294,6 +314,8 @@ node run.mjs --bootstrap-runtime \
 复算：`node verify.mjs`（只读；任何文件被改动或缺失都会非零退出）。
 
 ## 10. 下一步（给 HCB / 0.3.0 数据落地）
+
+> 2026-12-17 更新：第 1 项已落地（HCB `data/runtime/0.3.0-rc.2/`、`data/runtime/0.3.0-rc.3/`，带 provenance 与逐文件哈希）；HCB 侧声明矩阵未重审，`data/runtime/index.json` 明确记录两层覆盖边界。
 
 1. 把这 **83 行**作为 HCB「0.3.0-rc.2 tested」种子写入矩阵/feed（原 0.3.0 为 0 行）：官方 30 + 社区 38 + PerryLink 8 = 76 core，另保留 7 对照行；保留 evidence SHA-256 与 boot 断言；非 bundle 行标注 `bootSkippedReason="not a bundle"`。
 2. 在 HCB 字段中显式增加：`resolvedVersion`、`pinnedSpec`、`registry`、`releaseAgeResolvedOldVersion`（对照行证据）、`buildScriptsApproved`、`blockedBuildScripts`、`warnings`、`bootTemplate`、`runTimestamp`、`installedAsDependencyOnly`。

@@ -1,0 +1,124 @@
+{
+  "id": "community-mobile-plugin",
+  "role": "core",
+  "class": "community-high-download",
+  "spec": "dsh-mobile-plugin@0.5.187",
+  "name": "dsh-mobile-plugin",
+  "requestedVersion": "0.5.187",
+  "selection": "Highest-download community plugin family (mobile API / relay client); ~365k weekly downloads observed 2026-12-14; pinned to the observed latest version.",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/dsh-mobile-plugin",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-17T04:43:11.298Z",
+  "resolved": {
+    "name": "dsh-mobile-plugin",
+    "version": "0.5.187",
+    "description": "Mobile API (/api/mobile/v1) and relay client for the DSH mobile app — desktop profile build (dsh 0.2.x / 0.3.x, peers resolved by the host)",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {
+      "dsh": ">=0.2.0-0 || ^0.3.0-alpha.1"
+    },
+    "dshPeers": {
+      "@deepseek-ai/dsh-client-locale": "^0.1.1-rc.2 || ^0.2.0-rc.1 || ^0.2.1-rc.2 || ^0.2.2-rc.1 || ^0.2.3-alpha.1 || ^0.3.0-alpha.1",
+      "@deepseek-ai/dsh-settings": "^0.1.1-rc.2 || ^0.2.0-rc.1 || ^0.2.1-rc.2 || ^0.2.2-rc.1 || ^0.2.3-alpha.1 || ^0.3.0-alpha.1",
+      "@deepseek-ai/dsh-tools": "^0.1.1-rc.2 || ^0.2.0-rc.1 || ^0.2.1-rc.2 || ^0.2.2-rc.1 || ^0.2.3-alpha.1 || ^0.3.0-alpha.1"
+    },
+    "dependencySpec": "0.5.187",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "dsh-mobile-plugin"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 1363,
+    "command": "/tmp/hcb030-LiR3pl/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-mobile-plugin@0.5.187",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 141,
+    "layerPresent": true,
+    "layerLine": 1430,
+    "layerHeader": "# == dsh-mobile-plugin",
+    "pluginRowMatches": 1,
+    "bundleDeclared": true,
+    "sha256": "4f0118c90cf8432d6d386924b72877c11437728bcf2527b9be41a89b557a2f80",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 1943,
+    "durationMs": 3600,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:46003/?token=[REDACTED]",
+    "sha256": "b8ef68687194f63253798a1b61e119b05650cfd525ef31c52e8dd8806223b204",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [
+    "install: Agent skills awaiting approval: dsh-mobile-plugin.",
+    "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/community-mobile-plugin/install.log",
+      "sha256": "6b39a34700bd692ba7a193f3c01efcf06f2020beeeb5a762599a4db77a70b293",
+      "bytes": 795
+    },
+    "profilePackageJson": {
+      "file": "evidence/community-mobile-plugin/profile-package.json",
+      "sha256": "fc6d73ff172473d46eadee66c7762094229a4b36deaf9793a1918fb03e7c08d0",
+      "bytes": 274
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/community-mobile-plugin/pnpm-workspace.yaml",
+      "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+      "bytes": 61
+    },
+    "pluginPackageJson": {
+      "file": "evidence/community-mobile-plugin/plugin-package.json",
+      "sha256": "0d2faca71dd146f8273e7a2c0923fd7a02d6edaed6d27b68612cbf0f7b169af5",
+      "bytes": 9121
+    },
+    "dumpConfig": {
+      "file": "evidence/community-mobile-plugin/dump-config.yml",
+      "sha256": "4f0118c90cf8432d6d386924b72877c11437728bcf2527b9be41a89b557a2f80",
+      "bytes": 51305
+    },
+    "bootLog": {
+      "file": "evidence/community-mobile-plugin/boot.log",
+      "sha256": "b8ef68687194f63253798a1b61e119b05650cfd525ef31c52e8dd8806223b204",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 166,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-17T04:43:16.621Z",
+  "evidenceDigest": "68ceb77c89601870bc157d09c73db5ce548332e3a2bb632ba666b909708b1057"
+}

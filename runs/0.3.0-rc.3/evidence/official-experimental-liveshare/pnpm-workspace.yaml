@@ -1,0 +1,15 @@
+packages:
+  - .
+
+nodeLinker: hoisted
+autoInstallPeers: false
+minimumReleaseAgeExclude:
+  - '@deepseek-ai/dsh-atomic-write@0.3.0-rc.3'
+  - '@deepseek-ai/dsh-brand@0.3.0-rc.3'
+  - '@deepseek-ai/dsh-experimental-liveshare-protocol@0.3.0-rc.3'
+  - '@deepseek-ai/dsh-experimental-liveshare@0.3.0-rc.3'
+  - '@deepseek-ai/dsh-http-proxy@0.3.0-rc.3'
+  - '@deepseek-ai/dsh-official-bundles@0.3.0-rc.3'
+  - '@deepseek-ai/dsh-package-manifest@0.3.0-rc.3'
+  - '@deepseek-ai/dsh-typert-protocol@0.3.0-rc.3'
+  - '@deepseek-ai/dsh-util-values@0.3.0-rc.3'

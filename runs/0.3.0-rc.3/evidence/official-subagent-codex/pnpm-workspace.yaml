@@ -1,0 +1,10 @@
+packages:
+  - .
+
+nodeLinker: hoisted
+autoInstallPeers: false
+minimumReleaseAgeExclude:
+  - '@deepseek-ai/dsh-brand@0.3.0-rc.3'
+  - '@deepseek-ai/dsh-sdk-protocol@0.3.0-rc.3'
+  - '@deepseek-ai/dsh-subagent-codex@0.3.0-rc.3'
+  - '@deepseek-ai/dsh-tool-subagent@0.3.0-rc.3'

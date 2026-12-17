@@ -1,0 +1,117 @@
+{
+  "id": "official-experimental-plugin-market-bundle",
+  "role": "core",
+  "class": "official-experimental-bundle",
+  "spec": "@deepseek-ai/dsh-experimental-plugin-market-bundle@0.3.0-rc.3",
+  "name": "@deepseek-ai/dsh-experimental-plugin-market-bundle",
+  "requestedVersion": "0.3.0-rc.3",
+  "selection": "Official DSH 0.3.0-rc.3 official experimental feature bundle (Experimental custom plugin indexes: a Discover tab that browses and installs bundles from plugin indexes). Shipped in the 0.3.0-rc.3 bundle set; npm dist-tag latest is stale (0.2.1-alpha.4), so pinned to @0.3.0-rc.3. Weekly downloads snapshot: 433719.",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-experimental-plugin-market-bundle",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-17T04:45:34.725Z",
+  "resolved": {
+    "name": "@deepseek-ai/dsh-experimental-plugin-market-bundle",
+    "version": "0.3.0-rc.3",
+    "description": "Experimental custom plugin indexes: a Discover tab that browses and installs bundles from plugin indexes",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {},
+    "dshPeers": {},
+    "dependencySpec": "0.3.0-rc.3",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "@deepseek-ai/dsh-experimental-plugin-market-bundle"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 1082,
+    "command": "/tmp/hcb030-LiR3pl/runtime/node_modules/.bin/dsh plugin --profile hcb add @deepseek-ai/dsh-experimental-plugin-market-bundle@0.3.0-rc.3",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 132,
+    "layerPresent": true,
+    "layerLine": 1430,
+    "layerHeader": "# == @deepseek-ai/dsh-experimental-plugin-market-bundle",
+    "pluginRowMatches": 0,
+    "bundleDeclared": true,
+    "sha256": "1dec6f907c4d3e6dfbeee14fa02faf68efe4e8666caf8f6e154163bb0ece95ae",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 1678,
+    "durationMs": 3349,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:45165/?token=[REDACTED]",
+    "sha256": "301778e45ec96abe1668b8432549e9affc939878a39d084267c22aa5ac3e0444",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [
+    "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/official-experimental-plugin-market-bundle/install.log",
+      "sha256": "60dc5f9b34727cd816597e3817fcaaf14f9a44efef763cefebc2544ac5b26448",
+      "bytes": 1528
+    },
+    "profilePackageJson": {
+      "file": "evidence/official-experimental-plugin-market-bundle/profile-package.json",
+      "sha256": "65897313184f9aa749dfe344f8d83f002497dc65b9f4ec2d84f31ed91eb5894b",
+      "bytes": 343
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/official-experimental-plugin-market-bundle/pnpm-workspace.yaml",
+      "sha256": "9b23580594faadd40ffa2d56ddbc31eb5a0697a67d7ea676459d741cfad775b1",
+      "bytes": 732
+    },
+    "pluginPackageJson": {
+      "file": "evidence/official-experimental-plugin-market-bundle/plugin-package.json",
+      "sha256": "8012c001bc8025583d7b547d27fbeda1138604768c05800db986d4ff91f2da99",
+      "bytes": 1377
+    },
+    "dumpConfig": {
+      "file": "evidence/official-experimental-plugin-market-bundle/dump-config.yml",
+      "sha256": "1dec6f907c4d3e6dfbeee14fa02faf68efe4e8666caf8f6e154163bb0ece95ae",
+      "bytes": 51476
+    },
+    "bootLog": {
+      "file": "evidence/official-experimental-plugin-market-bundle/boot.log",
+      "sha256": "301778e45ec96abe1668b8432549e9affc939878a39d084267c22aa5ac3e0444",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 119,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-17T04:45:39.436Z",
+  "evidenceDigest": "5af64b69a86cfffd90a98859de1ceea442f40344d3a91cb5f3b509a5c7b01bab"
+}

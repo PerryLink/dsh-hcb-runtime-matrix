@@ -1,0 +1,103 @@
+{
+  "id": "community-plugin-catalog",
+  "role": "core",
+  "class": "community-high-download",
+  "spec": "dsh-plugin-catalog@2026.1215.35449",
+  "name": "dsh-plugin-catalog",
+  "requestedVersion": "2026.1215.35449",
+  "selection": "Top-4 community bundle by weekly downloads (76924 weekly, npm search API keywords:dsh-plugin, observed 2026-12-15): The DeepSeek Harness plugin catalog (15714 entries) · DeepSeek Harness 插件目录. Pinned to observed latest 2026.1215.35449 (published 2026-12-15).",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/dsh-plugin-catalog",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-17T04:46:26.444Z",
+  "resolved": {
+    "name": "dsh-plugin-catalog",
+    "version": "2026.1215.35449",
+    "description": "The DeepSeek Harness plugin catalog (15714 entries) · DeepSeek Harness 插件目录",
+    "license": "CC0-1.0",
+    "bundleDeclared": false,
+    "engines": {},
+    "dshPeers": {},
+    "dependencySpec": "2026.1215.35449",
+    "enabled": false,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 659,
+    "command": "/tmp/hcb030-LiR3pl/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-plugin-catalog@2026.1215.35449",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 126,
+    "layerPresent": false,
+    "layerLine": null,
+    "layerHeader": null,
+    "pluginRowMatches": 0,
+    "bundleDeclared": false,
+    "sha256": "e9398f2d17375d8a7dd341b4c861a8bec81e5862cae8ebc766e3af4dd36edd5f",
+    "error": null
+  },
+  "boot": {
+    "status": "skipped",
+    "reason": "plugin is not a bundle"
+  },
+  "status": "pass-install-dump",
+  "errors": [],
+  "warnings": [
+    "install: dsh: warning: dsh-plugin-catalog declares no dsh.bundle — installed as a plain dependency, not a profile layer",
+    "package declares no dsh.bundle; installed as plain dependency (no layer)"
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/community-plugin-catalog/install.log",
+      "sha256": "9346bd11aba9e3a51c5ab3f8b3b7dddc470adc3165a71fa18553df27516a5be3",
+      "bytes": 715
+    },
+    "profilePackageJson": {
+      "file": "evidence/community-plugin-catalog/profile-package.json",
+      "sha256": "0cf9ef356f1c3c8755a452c04489d4c3b3a22e0b76c69060659646cd6404c470",
+      "bytes": 254
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/community-plugin-catalog/pnpm-workspace.yaml",
+      "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+      "bytes": 61
+    },
+    "pluginPackageJson": {
+      "file": "evidence/community-plugin-catalog/plugin-package.json",
+      "sha256": "028e15cad3fc480ffceb7fc39fdb3b9b57a980c615514953b8b7679974a01a6c",
+      "bytes": 718
+    },
+    "dumpConfig": {
+      "file": "evidence/community-plugin-catalog/dump-config.yml",
+      "sha256": "e9398f2d17375d8a7dd341b4c861a8bec81e5862cae8ebc766e3af4dd36edd5f",
+      "bytes": 51239
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 128,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-17T04:46:27.380Z",
+  "evidenceDigest": "76abf14fc94a5631889f6047929636e2fb728a342e6fa83b25ccd3269e78d6f7"
+}

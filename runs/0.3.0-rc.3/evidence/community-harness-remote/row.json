@@ -1,0 +1,129 @@
+{
+  "id": "community-harness-remote",
+  "role": "core",
+  "class": "community-high-download",
+  "spec": "ds-harness-remote@0.6.11",
+  "name": "ds-harness-remote",
+  "requestedVersion": "0.6.11",
+  "selection": "Top-19 community bundle by weekly downloads (24307 weekly, npm search API keywords:dsh-plugin, observed 2026-12-15): P2P-based, end-to-end encrypted remote access to DeepSeek Harness, CodeX, Claude Code, Pi, and other workspaces from web and mobile clients.. Pinned to observed latest 0.6.11 (published 2026-12-13).",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/ds-harness-remote",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-17T04:47:46.326Z",
+  "resolved": {
+    "name": "ds-harness-remote",
+    "version": "0.6.11",
+    "description": "P2P-based, end-to-end encrypted remote access to DeepSeek Harness, CodeX, Claude Code, Pi, and other workspaces from web and mobile clients.",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {},
+    "dshPeers": {
+      "@deepseek-ai/dsh-api-gateway": ">=0.2.0-rc.1 <0.3.0-0 || >=0.2.1-0 <0.2.2-0 || >=0.2.2-0 <0.2.3-0 || >=0.2.3-0 <0.2.4-0 || >=0.3.0-alpha.1",
+      "@deepseek-ai/dsh-client-connection": ">=0.2.0-rc.1 <0.3.0-0 || >=0.2.1-0 <0.2.2-0 || >=0.2.2-0 <0.2.3-0 || >=0.2.3-0 <0.2.4-0 || >=0.3.0-alpha.1",
+      "@deepseek-ai/dsh-client-file-upload": ">=0.2.0-rc.1 <0.3.0-0 || >=0.2.1-0 <0.2.2-0 || >=0.2.2-0 <0.2.3-0 || >=0.2.3-0 <0.2.4-0 || >=0.3.0-alpha.1",
+      "@deepseek-ai/dsh-client-locale": ">=0.2.0-rc.1 <0.3.0-0 || >=0.2.1-0 <0.2.2-0 || >=0.2.2-0 <0.2.3-0 || >=0.2.3-0 <0.2.4-0 || >=0.3.0-alpha.1",
+      "@deepseek-ai/dsh-client-ui-settings": ">=0.2.0-rc.1 <0.3.0-0 || >=0.2.1-0 <0.2.2-0 || >=0.2.2-0 <0.2.3-0 || >=0.2.3-0 <0.2.4-0 || >=0.3.0-alpha.1",
+      "@deepseek-ai/dsh-client-ui-sidebar": ">=0.2.0-rc.1 <0.3.0-0 || >=0.2.1-0 <0.2.2-0 || >=0.2.2-0 <0.2.3-0 || >=0.2.3-0 <0.2.4-0 || >=0.3.0-alpha.1",
+      "@deepseek-ai/dsh-client-ui-slots": ">=0.2.0-rc.1 <0.3.0-0 || >=0.2.1-0 <0.2.2-0 || >=0.2.2-0 <0.2.3-0 || >=0.2.3-0 <0.2.4-0 || >=0.3.0-alpha.1",
+      "@deepseek-ai/dsh-settings": ">=0.2.0-rc.1 <0.3.0-0 || >=0.2.1-0 <0.2.2-0 || >=0.2.2-0 <0.2.3-0 || >=0.2.3-0 <0.2.4-0 || >=0.3.0-alpha.1",
+      "@deepseek-ai/dsh-client-ui-settings-general": ">=0.2.0-rc.1 <0.3.0-0 || >=0.2.1-0 <0.2.2-0 || >=0.2.2-0 <0.2.3-0 || >=0.2.3-0 <0.2.4-0 || >=0.3.0-alpha.1",
+      "@deepseek-ai/dsh-client-ui-plugin-manager": ">=0.2.0-rc.1 <0.3.0-0 || >=0.2.1-0 <0.2.2-0 || >=0.2.2-0 <0.2.3-0 || >=0.2.3-0 <0.2.4-0 || >=0.3.0-alpha.1"
+    },
+    "dependencySpec": "0.6.11",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "ds-harness-remote"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 612,
+    "command": "/tmp/hcb030-LiR3pl/runtime/node_modules/.bin/dsh plugin --profile hcb add ds-harness-remote@0.6.11",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 135,
+    "layerPresent": true,
+    "layerLine": 1430,
+    "layerHeader": "# == ds-harness-remote",
+    "pluginRowMatches": 1,
+    "bundleDeclared": true,
+    "sha256": "24cf2c820bcafbede6f0c4661357edd8f7e3b80ef4b2f42c307fa82d340e22de",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 1728,
+    "durationMs": 3408,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:46007/?token=[REDACTED]",
+    "sha256": "da50c1892b8b5fc6fb444b43b8af6be132ca212205c85f927b1fdfa32ef47a66",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [
+    "install: [WARN] 1 deprecated subdependencies found: domexception@4.0.0",
+    "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/community-harness-remote/install.log",
+      "sha256": "4775cd5880df286735b26c9b14f575d7059b8d6e89de510228bcda89c391ef28",
+      "bytes": 770
+    },
+    "profilePackageJson": {
+      "file": "evidence/community-harness-remote/profile-package.json",
+      "sha256": "bec04bc747eeb3a8f261d938bcb7c35e14f3ae564570e925523bb2b0084e4c42",
+      "bytes": 273
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/community-harness-remote/pnpm-workspace.yaml",
+      "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+      "bytes": 61
+    },
+    "pluginPackageJson": {
+      "file": "evidence/community-harness-remote/plugin-package.json",
+      "sha256": "cc0dfd711287f2dc90210bb222f6fd774984b126c178fe25a39e4f653f60f8df",
+      "bytes": 6408
+    },
+    "dumpConfig": {
+      "file": "evidence/community-harness-remote/dump-config.yml",
+      "sha256": "24cf2c820bcafbede6f0c4661357edd8f7e3b80ef4b2f42c307fa82d340e22de",
+      "bytes": 51468
+    },
+    "bootLog": {
+      "file": "evidence/community-harness-remote/boot.log",
+      "sha256": "da50c1892b8b5fc6fb444b43b8af6be132ca212205c85f927b1fdfa32ef47a66",
+      "bytes": 1406
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 142,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-17T04:47:50.658Z",
+  "evidenceDigest": "7bfd3e133c4197a48f6ff0cc7d5d15fc36d57724ada3d29108ae20fe386e3ee5"
+}

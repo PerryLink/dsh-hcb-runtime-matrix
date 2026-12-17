@@ -1,0 +1,122 @@
+{
+  "id": "community-preset-doctor",
+  "role": "core",
+  "class": "community-high-download",
+  "spec": "dsh-preset-doctor@0.9.40",
+  "name": "dsh-preset-doctor",
+  "requestedVersion": "0.9.40",
+  "selection": "Top-9 community bundle by weekly downloads (38682 weekly, npm search API keywords:dsh-plugin, observed 2026-12-15): Preset doctor for DeepSeek Harness: auto-detects broken agent presets (legacy format, renamed packages, stale config keys) and mechanically repairs.... Pinned to observed latest 0.9.40 (published 2026-12-14).",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/dsh-preset-doctor",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-17T04:47:00.340Z",
+  "resolved": {
+    "name": "dsh-preset-doctor",
+    "version": "0.9.40",
+    "description": "Preset doctor for DeepSeek Harness: auto-detects broken agent presets (legacy format, renamed packages, stale config keys) and mechanically repairs them to the current 0.1.7+ syntax, with backup, atomic writes and idempotence. Also validates preset prompt injections (dsh-preset-studio `注入/*.md`) exactly the way the injector reads them.",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {
+      "node": "^22.19.0 || >=24.0.0",
+      "dsh": ">=0.1.0-rc.2 <0.4.0-0"
+    },
+    "dshPeers": {
+      "@deepseek-ai/dsh-client-ui-renderer": ">=0.1.0-rc.2 <0.4.0-0"
+    },
+    "dependencySpec": "0.9.40",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "dsh-preset-doctor"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 618,
+    "command": "/tmp/hcb030-LiR3pl/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-preset-doctor@0.9.40",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 144,
+    "layerPresent": true,
+    "layerLine": 1430,
+    "layerHeader": "# == dsh-preset-doctor",
+    "pluginRowMatches": 1,
+    "bundleDeclared": true,
+    "sha256": "2011d0b274ceb9c20adf663d5dcd864c7907e3900162765fb806a6d7c69c5935",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 1604,
+    "durationMs": 3334,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:45389/?token=[REDACTED]",
+    "sha256": "df4d21c9b7d0832d2a0dfd3b1bb9fa769e6243213afb1a3c624b8402b1abfe35",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [
+    "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/community-preset-doctor/install.log",
+      "sha256": "b695ec7f0201b37d8955a8d06d1f6de89860b8982599928050df76dd83ab4ff8",
+      "bytes": 667
+    },
+    "profilePackageJson": {
+      "file": "evidence/community-preset-doctor/profile-package.json",
+      "sha256": "58e774212aef45f79c2ac82127c9359fc454f9b733d3eeb19c155c48b1770c78",
+      "bytes": 273
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/community-preset-doctor/pnpm-workspace.yaml",
+      "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+      "bytes": 61
+    },
+    "pluginPackageJson": {
+      "file": "evidence/community-preset-doctor/plugin-package.json",
+      "sha256": "12d6f713e9049e166cd0ddbde98250c7938fbc0c161819aa4e52a846cb4120f9",
+      "bytes": 3242
+    },
+    "dumpConfig": {
+      "file": "evidence/community-preset-doctor/dump-config.yml",
+      "sha256": "2011d0b274ceb9c20adf663d5dcd864c7907e3900162765fb806a6d7c69c5935",
+      "bytes": 51309
+    },
+    "bootLog": {
+      "file": "evidence/community-preset-doctor/boot.log",
+      "sha256": "df4d21c9b7d0832d2a0dfd3b1bb9fa769e6243213afb1a3c624b8402b1abfe35",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 140,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-17T04:47:04.608Z",
+  "evidenceDigest": "87585ff26eaf91b983fe4db08cdff75761bed2d62f639becbe688600767d671d"
+}

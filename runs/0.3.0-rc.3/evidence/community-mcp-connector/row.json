@@ -1,0 +1,124 @@
+{
+  "id": "community-mcp-connector",
+  "role": "core",
+  "class": "community-high-download",
+  "spec": "dsh-mcp-connector@0.2.129",
+  "name": "dsh-mcp-connector",
+  "requestedVersion": "0.2.129",
+  "selection": "Top-5 community bundle by weekly downloads (68832 weekly, npm search API keywords:dsh-plugin, observed 2026-12-15): MCP Connector for DeepSeek Harness: a data marketplace connecting enterprise, financial, legal, patent and research data. Manage authorization, sea.... Pinned to observed latest 0.2.129 (published 2026-12-14).",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/dsh-mcp-connector",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-17T04:46:27.393Z",
+  "resolved": {
+    "name": "dsh-mcp-connector",
+    "version": "0.2.129",
+    "description": "MCP Connector for DeepSeek Harness: a data marketplace connecting enterprise, financial, legal, patent and research data. Manage authorization, search tools and troubleshoot MCP connections. Supports OAuth, API keys and HTTP/stdio.",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {
+      "node": ">=20"
+    },
+    "dshPeers": {
+      "@deepseek-ai/dsh-client-ui-conversation": "*",
+      "@deepseek-ai/dsh-client-ui-layout": "*",
+      "@deepseek-ai/dsh-mcp-client": "^0.1.1-rc.2 || >=0.2.0-rc.1 <0.3.0-0 || >=0.3.0-rc.1 <0.4.0-0",
+      "@deepseek-ai/dsh-storage-domain": "*"
+    },
+    "dependencySpec": "0.2.129",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "dsh-mcp-connector"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 611,
+    "command": "/tmp/hcb030-LiR3pl/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-mcp-connector@0.2.129",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 128,
+    "layerPresent": true,
+    "layerLine": 1430,
+    "layerHeader": "# == dsh-mcp-connector",
+    "pluginRowMatches": 1,
+    "bundleDeclared": true,
+    "sha256": "e5735ce895d94d63ea062bb62722171dda19079de815efcb5760c53a28bb6df3",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 17169,
+    "durationMs": 18872,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:44919/?token=[REDACTED]",
+    "sha256": "22642703a6d6d56b7b5b91c43dcd47f83b56db9a70ee9d14540d20cea56ba13b",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [
+    "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/community-mcp-connector/install.log",
+      "sha256": "a4c3393bc0700021651babf2939ac1a7828719527131e5d118a2df6da719b90e",
+      "bytes": 673
+    },
+    "profilePackageJson": {
+      "file": "evidence/community-mcp-connector/profile-package.json",
+      "sha256": "50dd0e7e0781281b548445e6b19e97d2f4962b9777330df3ce72a0caec955e9c",
+      "bytes": 274
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/community-mcp-connector/pnpm-workspace.yaml",
+      "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+      "bytes": 61
+    },
+    "pluginPackageJson": {
+      "file": "evidence/community-mcp-connector/plugin-package.json",
+      "sha256": "6387519e75aef93d989d0c1da903a1763c1676a97f3f36a0f6b5d68eff058567",
+      "bytes": 10631
+    },
+    "dumpConfig": {
+      "file": "evidence/community-mcp-connector/dump-config.yml",
+      "sha256": "e5735ce895d94d63ea062bb62722171dda19079de815efcb5760c53a28bb6df3",
+      "bytes": 51604
+    },
+    "bootLog": {
+      "file": "evidence/community-mcp-connector/boot.log",
+      "sha256": "22642703a6d6d56b7b5b91c43dcd47f83b56db9a70ee9d14540d20cea56ba13b",
+      "bytes": 220
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 122,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-17T04:46:47.160Z",
+  "evidenceDigest": "ee899e866575c8055de6ae6d49f177cf5e550c5f8039842c101cc08e6b6bf63d"
+}

@@ -1,0 +1,79 @@
+{
+  "id": "community-remote",
+  "role": "core",
+  "class": "community-high-download",
+  "spec": "dsh-remote@1.6.10",
+  "name": "dsh-remote",
+  "requestedVersion": "1.6.10",
+  "selection": "~99k weekly downloads observed 2026-12-14; SSH remote workspaces bundle; pinned to observed latest 1.6.10, whose engines.dsh includes 0.3.0-rc.2 (bare-name resolution is a control row).",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/dsh-remote",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-17T04:43:56.655Z",
+  "resolved": {
+    "name": "dsh-remote",
+    "version": "1.6.10",
+    "bundleDeclared": null,
+    "dependencySpec": null,
+    "enabled": false,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app"
+    ],
+    "installedManifest": false
+  },
+  "install": {
+    "status": "failed",
+    "exitCode": 1,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 512,
+    "command": "/tmp/hcb030-LiR3pl/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-remote@1.6.10",
+    "allowBuilds": [],
+    "attemptedVersion": "1.6.10",
+    "blockedBuildScripts": [],
+    "error": "dsh: installation rejected: Plugin dsh-remote@1.6.10 is incompatible with dsh 0.3.0-rc.3: requirements {\"engines.dsh\":\">=0.1.0-rc.6 <0.2.3-0 || >=0.1.5-0 <0.1.6 || >=0.1.7-0 <0.1.8 || >=0.2.0-0 <0.2.1 || >=0.2.1-0 <0.2.2 || >=0.2.2-0 <0.2.3-0 || 0.2.3-alpha.4 || 0.3.0-rc.1 || 0.3.0-rc.2\"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk explicitly, grant the exact-version exemption for dsh-remote@1.6.10 on dsh 0.3.0-rc.3 with `dsh plugin allow-version` or the plugin manager, then retry the installation or restart dsh. Exact-version exemption: not active.\ndsh: plugin command failed; diagnostics: /tmp/hcb030-LiR3pl/rows/community-remote/dsh-home/profiles/hcb/.plugin-manager/logs/operation-XHG2Sm/pnpm.log"
+  },
+  "dump": {
+    "status": "skipped",
+    "reason": "install failed"
+  },
+  "boot": {
+    "status": "skipped",
+    "reason": "install failed"
+  },
+  "status": "fail",
+  "errors": [
+    "install: dsh: installation rejected: Plugin dsh-remote@1.6.10 is incompatible with dsh 0.3.0-rc.3: requirements {\"engines.dsh\":\">=0.1.0-rc.6 <0.2.3-0 || >=0.1.5-0 <0.1.6 || >=0.1.7-0 <0.1.8 || >=0.2.0-0 <0.2.1 || >=0.2.1-0 <0.2.2 || >=0.2.2-0 <0.2.3-0 || 0.2.3-alpha.4 || 0.3.0-rc.1 || 0.3.0-rc.2\"}. Running it may cause crashes or data loss. Update the plugin or install a plugin version compatible with this dsh runtime. To accept this risk explicitly, grant the exact-version exemption for dsh-remote@1.6.10 on dsh 0.3.0-rc.3 with `dsh plugin allow-version` or the plugin manager, then retry the installation or restart dsh. Exact-version exemption: not active.\ndsh: plugin command failed; diagnostics: /tmp/hcb030-LiR3pl/rows/community-remote/dsh-home/profiles/hcb/.plugin-manager/logs/operation-XHG2Sm/pnpm.log"
+  ],
+  "warnings": [],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/community-remote/install.log",
+      "sha256": "6e2a6092d0bcec5a68d8afae87ee1afd4f72f1ba769daaf4bad896c1ef8726cd",
+      "bytes": 1124
+    },
+    "profilePackageJson": {
+      "file": "evidence/community-remote/profile-package.json",
+      "sha256": "f00a1f98dcf587ed50225f0dfe1ff7d3188d0ec96ea0484197ae4800287b8d2c",
+      "bytes": 207
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/community-remote/pnpm-workspace.yaml",
+      "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+      "bytes": 61
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 136,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-17T04:43:57.325Z",
+  "evidenceDigest": "78f2f44efb7fdc6c55e640f2f9d327b64cd6c853b2f2fe6af6e21595dc6cc1a2"
+}

@@ -1,0 +1,126 @@
+{
+  "id": "community-perm-gate",
+  "role": "core",
+  "class": "community-high-download",
+  "spec": "dsh-perm-gate@5.10.83",
+  "name": "dsh-perm-gate",
+  "requestedVersion": "5.10.83",
+  "selection": "~67k weekly downloads observed 2026-12-14; permission-gate bundle (description targets the 0.1.5 line but current engines.dsh allows 0.3.0-rc.2; tested as-is); pinned to observed latest.",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/dsh-perm-gate",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-17T04:43:44.095Z",
+  "resolved": {
+    "name": "dsh-perm-gate",
+    "version": "5.10.83",
+    "description": "DSH permission-gate for the DeepSeek Harness 0.1.5 line: a single self-sufficient, deterministic-first, fail-closed gate covering P0 hard-deny -> P1 session grant -> P2 static rule (allow/deny) chain -> P3 optional LLM semantic classifier -> P4 ask, with command whitelist/blacklist.",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {
+      "node": ">=24",
+      "dsh": ">=0.1.0-rc.2 <0.4.0-0"
+    },
+    "dshPeers": {
+      "@deepseek-ai/dsh-client-locale": ">=0.1.0-rc.2 <0.4.0-0",
+      "@deepseek-ai/dsh-client-ui-renderer": ">=0.1.0-rc.2 <0.4.0-0",
+      "@deepseek-ai/dsh-client-ui-settings": ">=0.1.0-rc.2 <0.4.0-0",
+      "@deepseek-ai/dsh-settings": ">=0.1.0-rc.2 <0.4.0-0",
+      "@deepseek-ai/dsh-client-ui-conversation": ">=0.1.0-rc.2 <0.4.0-0"
+    },
+    "dependencySpec": "5.10.83",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "dsh-perm-gate"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 674,
+    "command": "/tmp/hcb030-LiR3pl/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-perm-gate@5.10.83",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 130,
+    "layerPresent": true,
+    "layerLine": 1465,
+    "layerHeader": "# == dsh-perm-gate",
+    "pluginRowMatches": 1,
+    "bundleDeclared": true,
+    "sha256": "ca2c4e684a909bee05e2a7f00cbf7f489cc150dfe23fee87b8c5f7cbfde1a5f7",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 1578,
+    "durationMs": 3228,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:45187/?token=[REDACTED]",
+    "sha256": "52fad311372189d3d5bc261ae0be607df4b958ebe69a99e256743b3614c2f7f1",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [
+    "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/community-perm-gate/install.log",
+      "sha256": "b3e45492bd8ead2d63fa1222c5dd51b2f13b43ecc2bf2dece4e799a2f77f427e",
+      "bytes": 663
+    },
+    "profilePackageJson": {
+      "file": "evidence/community-perm-gate/profile-package.json",
+      "sha256": "d5019b27804be2a4dbe32d502e2153e054c94f95cfad4a06da0e208a85e33cf2",
+      "bytes": 266
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/community-perm-gate/pnpm-workspace.yaml",
+      "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+      "bytes": 61
+    },
+    "pluginPackageJson": {
+      "file": "evidence/community-perm-gate/plugin-package.json",
+      "sha256": "0be514ff112f16f5952ae62efe9dc2d39dddacd43bfa4c9fc26d719a33363be4",
+      "bytes": 5147
+    },
+    "dumpConfig": {
+      "file": "evidence/community-perm-gate/dump-config.yml",
+      "sha256": "ca2c4e684a909bee05e2a7f00cbf7f489cc150dfe23fee87b8c5f7cbfde1a5f7",
+      "bytes": 53837
+    },
+    "bootLog": {
+      "file": "evidence/community-perm-gate/boot.log",
+      "sha256": "52fad311372189d3d5bc261ae0be607df4b958ebe69a99e256743b3614c2f7f1",
+      "bytes": 578
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 131,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-17T04:43:48.309Z",
+  "evidenceDigest": "631b05319d7c6c18b5c7c1de060823fc7e4460cf8995c31a80296041fdadbe4d"
+}

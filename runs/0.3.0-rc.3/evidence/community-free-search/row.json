@@ -1,0 +1,125 @@
+{
+  "id": "community-free-search",
+  "role": "core",
+  "class": "community-high-download",
+  "spec": "dsh-free-search@1.2.2",
+  "name": "dsh-free-search",
+  "requestedVersion": "1.2.2",
+  "selection": "Top-10 community bundle by weekly downloads (38590 weekly, npm search API keywords:dsh-plugin, observed 2026-12-15): Free web search for DeepSeek Harness: 46 engines (Bing/DuckDuckGo/AnySearch/SearXNG/Exa/Tavily/Keenable/Firecrawl/Parallel/Brave/Zhipu/You.com keyl.... Pinned to observed latest 1.2.2 (published 2026-12-15).",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/dsh-free-search",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-17T04:47:04.627Z",
+  "resolved": {
+    "name": "dsh-free-search",
+    "version": "1.2.2",
+    "description": "Free web search for DeepSeek Harness: 46 engines (Bing/DuckDuckGo/AnySearch/SearXNG/Exa/Tavily/Keenable/Firecrawl/Parallel/Brave/Zhipu/You.com keyless; Zhihu global/site via MCP and Perplexity/SerpBase/DeepSeek (official + native tools/search)/Baidu/Kimi/Aliyun/Doubao/Google CSE/Metaso/Yandex/Yuanbao/SpecStream/Tapline/SearchApi/SerpApi with key; OpenAI/Gemini/Claude model built-in search, explicit-only) + auto smart routing + global engine enable/disable & fallback priority + editable zh/en language pools + multi mode (parallel full language-pool merge) + multi_search cross-source tool + failure-aware fallback (quota/auth cooldown, transient retry, fallbackOn) + time filtering + platform search + domain blocklist (blockedDomains) + web_fetch, with web settings UI, plus a standalone stdio MCP server.",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {
+      "node": ">=22",
+      "dsh": ">=0.2.1-rc.2 <0.4.0-0"
+    },
+    "dshPeers": {
+      "@deepseek-ai/dsh-client-ui-commands": "^0.1.7-rc.1 || ^0.2.0-rc.1 || ^0.3.0-0",
+      "@deepseek-ai/dsh-client-ui-plugin-manager": "^0.1.7-rc.1 || ^0.2.0-rc.1 || ^0.3.0-0",
+      "@deepseek-ai/dsh-client-ui-renderer": "^0.1.7-rc.1 || ^0.2.0-rc.1 || ^0.3.0-0",
+      "@deepseek-ai/dsh-settings": "^0.1.7-rc.1 || ^0.2.0-rc.1 || ^0.3.0-0",
+      "@deepseek-ai/dsh-tools": "^0.1.7-rc.1 || ^0.2.0-rc.1 || ^0.3.0-0",
+      "@deepseek-ai/dsh-client-ui-sidebar-right": "^0.1.7-rc.1 || ^0.2.0-rc.1 || ^0.3.0-0"
+    },
+    "dependencySpec": "1.2.2",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "dsh-free-search"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 494,
+    "command": "/tmp/hcb030-LiR3pl/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-free-search@1.2.2",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 132,
+    "layerPresent": true,
+    "layerLine": 1430,
+    "layerHeader": "# == dsh-free-search",
+    "pluginRowMatches": 1,
+    "bundleDeclared": true,
+    "sha256": "5f4030c9ec05b31f3c6bdec478e58ffa8ae4c093574fd9a951844c51607cfb7c",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 1596,
+    "durationMs": 3290,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:46393/?token=[REDACTED]",
+    "sha256": "1b1ac4c8e54e7a0b7eee9b81dadf40a33495fa3612fd4993260b78d95acb8d8a",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/community-free-search/install.log",
+      "sha256": "c3af59baeaa39245cc24fca498f204c3833baa155aa860f28c143a103d27aa49",
+      "bytes": 576
+    },
+    "profilePackageJson": {
+      "file": "evidence/community-free-search/profile-package.json",
+      "sha256": "747f7d8a90989ddfd3c58757f4fb275ab0743b6e7e0c5b17cd55d396e5def1f5",
+      "bytes": 268
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/community-free-search/pnpm-workspace.yaml",
+      "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+      "bytes": 61
+    },
+    "pluginPackageJson": {
+      "file": "evidence/community-free-search/plugin-package.json",
+      "sha256": "5b41ad5743a2158e2883c41a6215d0d184f0dc28d6f7424c31f24d65175f0ed8",
+      "bytes": 4663
+    },
+    "dumpConfig": {
+      "file": "evidence/community-free-search/dump-config.yml",
+      "sha256": "5f4030c9ec05b31f3c6bdec478e58ffa8ae4c093574fd9a951844c51607cfb7c",
+      "bytes": 51362
+    },
+    "bootLog": {
+      "file": "evidence/community-free-search/boot.log",
+      "sha256": "1b1ac4c8e54e7a0b7eee9b81dadf40a33495fa3612fd4993260b78d95acb8d8a",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 153,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-17T04:47:08.731Z",
+  "evidenceDigest": "5343c35116ca60a5c04a129d8fcd9a1e340c96be31a7acc644b925ab79c0388f"
+}

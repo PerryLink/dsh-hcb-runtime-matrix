@@ -1,0 +1,123 @@
+{
+  "id": "community-mnemon",
+  "role": "core",
+  "class": "community-high-download",
+  "spec": "dsh-mnemon@0.5.68",
+  "name": "dsh-mnemon",
+  "requestedVersion": "0.5.68",
+  "selection": "Top-12 community bundle by weekly downloads (30219 weekly, npm search API keywords:dsh-plugin, observed 2026-12-15): Composable, view-based context for DeepSeek Harness. Pluggable sources and strategies, with layered memory and self-evolving skills out of the box.. Pinned to observed latest 0.5.68 (published 2026-12-13).",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/dsh-mnemon",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-17T04:47:12.781Z",
+  "resolved": {
+    "name": "dsh-mnemon",
+    "version": "0.5.68",
+    "description": "Composable, view-based context for DeepSeek Harness. Pluggable sources and strategies, with layered memory and self-evolving skills out of the box.",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {
+      "node": ">=20",
+      "dsh": ">=0.2.0-rc.2 <0.2.1-0 || >=0.2.1-rc.1 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
+    },
+    "dshPeers": {
+      "@deepseek-ai/dsh-app-boot": ">=0.2.0-rc.2 <0.2.1-0 || >=0.2.1-rc.1 <0.3.0-0",
+      "@deepseek-ai/dsh-typert-protocol": ">=0.2.0-rc.2 <0.2.1-0 || >=0.2.1-rc.1 <0.3.0-0"
+    },
+    "dependencySpec": "0.5.68",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "dsh-mnemon"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 546,
+    "command": "/tmp/hcb030-LiR3pl/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-mnemon@0.5.68",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 132,
+    "layerPresent": true,
+    "layerLine": 1430,
+    "layerHeader": "# == dsh-mnemon",
+    "pluginRowMatches": 2,
+    "bundleDeclared": true,
+    "sha256": "19602cf5721e6b68ca7749138d420862f40de53a32d3ab33d61dc57eaf53341a",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 1552,
+    "durationMs": 3200,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:45365/?token=[REDACTED]",
+    "sha256": "2e4919a606e123dfdbc454ec7e1131a23cc524b340219946253e471b3c5b19c8",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [
+    "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/community-mnemon/install.log",
+      "sha256": "ffdc0d6165d44c14fb47af8f9a1cd9375c662efa92f36c7bae4c0c4a4aa254c9",
+      "bytes": 678
+    },
+    "profilePackageJson": {
+      "file": "evidence/community-mnemon/profile-package.json",
+      "sha256": "8faf77abd7d3bbddab83cc96228eadab9e5bd2c2d54a46e6d81a2990c76b0b98",
+      "bytes": 259
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/community-mnemon/pnpm-workspace.yaml",
+      "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+      "bytes": 61
+    },
+    "pluginPackageJson": {
+      "file": "evidence/community-mnemon/plugin-package.json",
+      "sha256": "0872c4d4a4cd6ecedc27ecddd5049b70433ce6244897d08c606b92c3c5f327a3",
+      "bytes": 9800
+    },
+    "dumpConfig": {
+      "file": "evidence/community-mnemon/dump-config.yml",
+      "sha256": "19602cf5721e6b68ca7749138d420862f40de53a32d3ab33d61dc57eaf53341a",
+      "bytes": 54203
+    },
+    "bootLog": {
+      "file": "evidence/community-mnemon/boot.log",
+      "sha256": "2e4919a606e123dfdbc454ec7e1131a23cc524b340219946253e471b3c5b19c8",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 126,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-17T04:47:16.815Z",
+  "evidenceDigest": "d71920c8203200b75cabbe965f1b03ce7cecea729a6bd864fc4ba549218afad7"
+}

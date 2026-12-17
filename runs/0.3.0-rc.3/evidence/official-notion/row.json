@@ -1,0 +1,117 @@
+{
+  "id": "official-notion",
+  "role": "core",
+  "class": "official-connector",
+  "spec": "@deepseek-ai/dsh-notion@0.3.0-rc.3",
+  "name": "@deepseek-ai/dsh-notion",
+  "requestedVersion": "0.3.0-rc.3",
+  "selection": "Official Notion connector; pinned to 0.3.0-rc.3 because npm latest is 0.2.3-alpha.1.",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/@deepseek-ai/dsh-notion",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-17T04:42:49.013Z",
+  "resolved": {
+    "name": "@deepseek-ai/dsh-notion",
+    "version": "0.3.0-rc.3",
+    "description": "Notion plugin: Notion's hosted MCP server, authorized through the shared MCP manager",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {},
+    "dshPeers": {},
+    "dependencySpec": "0.3.0-rc.3",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "@deepseek-ai/dsh-notion"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 989,
+    "command": "/tmp/hcb030-LiR3pl/runtime/node_modules/.bin/dsh plugin --profile hcb add @deepseek-ai/dsh-notion@0.3.0-rc.3",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 128,
+    "layerPresent": true,
+    "layerLine": 1430,
+    "layerHeader": "# == @deepseek-ai/dsh-notion",
+    "pluginRowMatches": 1,
+    "bundleDeclared": true,
+    "sha256": "8d26c3a0b055af67e5ef49038dd327c22c506582ccd03de1cbf79e3f6c15f0e4",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 1370,
+    "durationMs": 2990,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:44635/?token=[REDACTED]",
+    "sha256": "719de191c0e98927b9bfadfd0631b75fb2897ea7048b9d29dd28bf1be4fb4758",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [
+    "install: [WARN] Issues with peer dependencies found. Run \"pnpm peers check\" to list them."
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/official-notion/install.log",
+      "sha256": "2cfcbc5c6c44f2d7919b9eaf6b54f9d10328c2678037a7dd6a38c8a959bbdec4",
+      "bytes": 864
+    },
+    "profilePackageJson": {
+      "file": "evidence/official-notion/profile-package.json",
+      "sha256": "cfdab720dd9b6233675765ef5eae52f1856e52fd0459c2b305ec99243a780042",
+      "bytes": 289
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/official-notion/pnpm-workspace.yaml",
+      "sha256": "df45890ddd797e648778f7dc334437b931b1aa90b6b9165c2c017591b018dbca",
+      "bytes": 128
+    },
+    "pluginPackageJson": {
+      "file": "evidence/official-notion/plugin-package.json",
+      "sha256": "43e1c992912ed01af5279e15d09ad9ed8cb0f1b2a8d61e194832dca76d2c0046",
+      "bytes": 1817
+    },
+    "dumpConfig": {
+      "file": "evidence/official-notion/dump-config.yml",
+      "sha256": "8d26c3a0b055af67e5ef49038dd327c22c506582ccd03de1cbf79e3f6c15f0e4",
+      "bytes": 51315
+    },
+    "bootLog": {
+      "file": "evidence/official-notion/boot.log",
+      "sha256": "719de191c0e98927b9bfadfd0631b75fb2897ea7048b9d29dd28bf1be4fb4758",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 125,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-17T04:42:53.275Z",
+  "evidenceDigest": "fc125e92bc1a8eaa0680d9025a0ba868b21ef98a04a2d71872fdad199c845aff"
+}

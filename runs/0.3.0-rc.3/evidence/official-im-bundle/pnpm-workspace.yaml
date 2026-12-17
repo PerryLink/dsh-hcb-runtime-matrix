@@ -1,0 +1,16 @@
+packages:
+  - .
+
+nodeLinker: hoisted
+autoInstallPeers: false
+minimumReleaseAgeExclude:
+  - '@deepseek-ai/dsh-brand@0.3.0-rc.3'
+  - '@deepseek-ai/dsh-client-ui-im-connector@0.3.0-rc.3'
+  - '@deepseek-ai/dsh-im-bundle@0.3.0-rc.3'
+  - '@deepseek-ai/dsh-im-connector-lark@0.3.0-rc.3'
+  - '@deepseek-ai/dsh-im-connector-qq@0.3.0-rc.3'
+  - '@deepseek-ai/dsh-im-connector@0.3.0-rc.3'
+  - '@deepseek-ai/dsh-im-session-commands@0.3.0-rc.3'
+  - '@deepseek-ai/dsh-im@0.3.0-rc.3'
+  - '@deepseek-ai/dsh-typert-protocol@0.3.0-rc.3'
+  - '@deepseek-ai/dsh-util-values@0.3.0-rc.3'

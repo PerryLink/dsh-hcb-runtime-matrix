@@ -1,0 +1,126 @@
+{
+  "id": "community-union-search",
+  "role": "core",
+  "class": "community-high-download",
+  "spec": "dsh-union-search@0.41.58",
+  "name": "dsh-union-search",
+  "requestedVersion": "0.41.58",
+  "selection": "~99k weekly downloads observed 2026-12-14; union web-search bundle (former dsh-free-search); pinned to observed latest (0.41.58 supports 0.3.0-rc.2; bare-name resolution is a control row).",
+  "note": null,
+  "sourceUrl": "https://www.npmjs.com/package/dsh-union-search",
+  "buildPolicy": {
+    "allowBuilds": []
+  },
+  "startedAt": "2026-12-17T04:43:33.764Z",
+  "resolved": {
+    "name": "dsh-union-search",
+    "version": "0.41.58",
+    "description": "Union web search for DeepSeek Harness (renamed from dsh-free-search): free keyless engines + many professional paid search APIs — 68 usable engines across free-keyless / freemium / paid tiers (Bing/DuckDuckGo/360/Degoog/WeChat/Toutiao/SearXNG multi-instance union, Exa/Tavily/Keenable/Firecrawl/Parallel keyless; Zhihu global/site via MCP and Perplexity/SerpBase/Serply/DeepSeek official/You.com/Baidu/Kimi/Aliyun/Doubao/Zhipu/Bocha/Metaso with key; OpenAI/Gemini/Claude/Grok model built-in search, explicit-only) + auto smart routing + global engine enable/disable & fallback priority + multi mode (parallel top-3 merge) + multi_search cross-source tool + failure-aware fallback + block system built-in search toggle + experimental free advance_fetch (no API key, no billing; host-twin GitHub-Flavored Markdown conversion + CSS selector/fields structured extraction) + time filtering + platform search + web_fetch + vertical-slot engines (news/baike/wiki/image/video/dev: sogou-video, wikipedia, stackoverflow, csdn; 8 keyless external SERP engines yahoo/yahoojp/seznam/naver/daum/bilibili/googlenews/mwmbl; 10 browser-tier engines that borrow a logged-in browser via dsh-browser-cdp with no search API key: baidu/so360/sogou/yandex/mojeek/ecosia/brave/google/google-hk browser variants plus bing_browser (continuation-only: inserted once when the plain-HTTP bing path returns a degraded SERP)), with web settings UI.",
+    "license": "MIT",
+    "bundleDeclared": true,
+    "engines": {
+      "node": ">=20",
+      "dsh": ">=0.1.0-rc.2 <0.4.0-0"
+    },
+    "dshPeers": {
+      "@deepseek-ai/dsh-client-ui-commands": "0.1.0-rc.2 || 0.1.0-rc.3 || 0.1.0-rc.6 || 0.1.0-rc.7 || 0.1.0-rc.8 || 0.1.1-rc.1 || 0.1.1-rc.2 || 0.1.2-rc.1 || 0.1.5-rc.1 || 0.1.5-rc.2 || 0.1.5-rc.3 || 0.1.7-rc.1 || 0.1.7-rc.2 || 0.2.0-rc.1 || 0.2.0-rc.2 || 0.2.1-rc.1 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.4 || 0.2.2-rc.5 || 0.3.0-rc.1",
+      "@deepseek-ai/dsh-client-ui-plugin-manager": "0.1.0-rc.2 || 0.1.0-rc.3 || 0.1.0-rc.6 || 0.1.0-rc.7 || 0.1.0-rc.8 || 0.1.1-rc.1 || 0.1.1-rc.2 || 0.1.2-rc.1 || 0.1.5-rc.1 || 0.1.5-rc.2 || 0.1.5-rc.3 || 0.1.7-rc.1 || 0.1.7-rc.2 || 0.2.0-rc.1 || 0.2.0-rc.2 || 0.2.1-rc.1 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.4 || 0.2.2-rc.5 || 0.3.0-rc.1",
+      "@deepseek-ai/dsh-client-ui-renderer": "0.1.0-rc.2 || 0.1.0-rc.3 || 0.1.0-rc.6 || 0.1.0-rc.7 || 0.1.0-rc.8 || 0.1.1-rc.1 || 0.1.1-rc.2 || 0.1.2-rc.1 || 0.1.5-rc.1 || 0.1.5-rc.2 || 0.1.5-rc.3 || 0.1.7-rc.1 || 0.1.7-rc.2 || 0.2.0-rc.1 || 0.2.0-rc.2 || 0.2.1-rc.1 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.4 || 0.2.2-rc.5 || 0.3.0-rc.1",
+      "@deepseek-ai/dsh-settings": "0.1.0-rc.2 || 0.1.0-rc.3 || 0.1.0-rc.6 || 0.1.0-rc.7 || 0.1.0-rc.8 || 0.1.1-rc.1 || 0.1.1-rc.2 || 0.1.2-rc.1 || 0.1.5-rc.1 || 0.1.5-rc.2 || 0.1.5-rc.3 || 0.1.7-rc.1 || 0.1.7-rc.2 || 0.2.0-rc.1 || 0.2.0-rc.2 || 0.2.1-rc.1 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.4 || 0.2.2-rc.5 || 0.3.0-rc.1",
+      "@deepseek-ai/dsh-tools": "0.1.0-rc.2 || 0.1.0-rc.3 || 0.1.0-rc.6 || 0.1.0-rc.7 || 0.1.0-rc.8 || 0.1.1-rc.1 || 0.1.1-rc.2 || 0.1.2-rc.1 || 0.1.5-rc.1 || 0.1.5-rc.2 || 0.1.5-rc.3 || 0.1.7-rc.1 || 0.1.7-rc.2 || 0.2.0-rc.1 || 0.2.0-rc.2 || 0.2.1-rc.1 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.4 || 0.2.2-rc.5 || 0.3.0-rc.1"
+    },
+    "dependencySpec": "0.41.58",
+    "enabled": true,
+    "profileBundles": [
+      "@deepseek-ai/dsh-base",
+      "@deepseek-ai/dsh-web-app",
+      "dsh-union-search"
+    ]
+  },
+  "install": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 1065,
+    "command": "/tmp/hcb030-LiR3pl/runtime/node_modules/.bin/dsh plugin --profile hcb add dsh-union-search@0.41.58",
+    "allowBuilds": [],
+    "attemptedVersion": null,
+    "blockedBuildScripts": [],
+    "error": null
+  },
+  "dump": {
+    "status": "ok",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 136,
+    "layerPresent": true,
+    "layerLine": 1430,
+    "layerHeader": "# == dsh-union-search",
+    "pluginRowMatches": 1,
+    "bundleDeclared": true,
+    "sha256": "fe2cbac3d7966820c68b16683b793334b26af82c4a7c771038e486e2a6bee4c4",
+    "error": null
+  },
+  "boot": {
+    "status": "ok",
+    "phase": "settled",
+    "startupMs": 1916,
+    "durationMs": 3554,
+    "exitCode": 0,
+    "exitSignal": null,
+    "forcedKill": false,
+    "startupUrl": "http://127.0.0.1:45361/?token=[REDACTED]",
+    "sha256": "8aed8c711162fd1a6bc8b1fefaf419f89d7a46ef7f97a02551b2f569c1b89294",
+    "diagnostics": null,
+    "error": null
+  },
+  "status": "pass",
+  "errors": [],
+  "warnings": [
+    "install: [WARN] 1 deprecated subdependencies found: whatwg-encoding@3.1.1"
+  ],
+  "evidence": {
+    "installLog": {
+      "file": "evidence/community-union-search/install.log",
+      "sha256": "d3ea80ba740eb7b92840e11f81c45b33682a44550bea492e71e3d952be0e57da",
+      "bytes": 683
+    },
+    "profilePackageJson": {
+      "file": "evidence/community-union-search/profile-package.json",
+      "sha256": "cc6b459bdb79539b3e231340976f6a8b99bab9692ff56742f8d667adbca3e6a7",
+      "bytes": 272
+    },
+    "profilePnpmWorkspace": {
+      "file": "evidence/community-union-search/pnpm-workspace.yaml",
+      "sha256": "ae7c5b68e2f157528e62885804e69e88583897b775e03c86fcbe52feaf498aba",
+      "bytes": 61
+    },
+    "pluginPackageJson": {
+      "file": "evidence/community-union-search/plugin-package.json",
+      "sha256": "df69a868c2bc41dc1712cb1cbf079cee419edce498272ac435ffe65f29c614ba",
+      "bytes": 9832
+    },
+    "dumpConfig": {
+      "file": "evidence/community-union-search/dump-config.yml",
+      "sha256": "fe2cbac3d7966820c68b16683b793334b26af82c4a7c771038e486e2a6bee4c4",
+      "bytes": 51383
+    },
+    "bootLog": {
+      "file": "evidence/community-union-search/boot.log",
+      "sha256": "8aed8c711162fd1a6bc8b1fefaf419f89d7a46ef7f97a02551b2f569c1b89294",
+      "bytes": 219
+    }
+  },
+  "setup": {
+    "profileInit": {
+      "exitCode": 0,
+      "timedOut": false,
+      "durationMs": 144,
+      "error": null
+    }
+  },
+  "finishedAt": "2026-12-17T04:43:38.720Z",
+  "evidenceDigest": "cdd461cfa6bb5e0fc545a1df530ad4d1d517c1bc0f00a491cbb19297f8f7262c"
+}
