@@ -44,6 +44,6 @@
     "dsh-hcb-runtime": "run.mjs"
   },
   "engines": {
-    "node": ">=22"
+    "node": ">=24.9.0 <25"
   }
 }
