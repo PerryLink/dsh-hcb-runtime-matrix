@@ -8,6 +8,10 @@
 > 目标：把 HCB 的 0.3.0-rc.2 真实 install + dump-config + boot 数据从 26 行扩展到 ≥60 行，每行带可复算证据。  
 > 结果：**83 行真实结果 = 76 core（73 pass、2 pass-install-dump、1 fail）+ 7 对照行（3 pass、4 fail）**；install ok 78/83，所有 install 成功且声明 `dsh.bundle` 的 76 行都成功 boot（bootFailed=0，partial=0）；0 次模型/API 调用；已推送 GitHub main（npm 已发布）、未改宿主 checkout、未把真实 `~/.dsh` 当作 DSH_HOME。
 
+<!-- automd:npm-downloads -->
+> npm 累计下载量：**323**（2026-12-21 至 2026-12-21，[官方 API 核验](https://api.npmjs.org/downloads/point/2026-12-21:2026-12-21/dsh-hcb-runtime-matrix)；npm 官方口径，含 CI/镜像/爬虫）
+<!-- /automd:npm-downloads -->
+
 ## 0. 已并入 HCB 与 0.3.0-rc.3 复跑（2026-12-17）
 
 - **并入 HCB**：0.3.0-rc.2 的 83 行 `matrix.json` / `plugins.json` / 567 个证据文件已原样复制到 HCB `data/runtime/0.3.0-rc.2/`；HCB 侧由 `scripts/import-runtime.mjs` 先校验再导入，并写入 `provenance.json` 与 `data/runtime/index.json`。rc.2 的矩阵、证据和状态字节不变，没有被改写成 rc.3。
