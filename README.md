@@ -2,7 +2,7 @@
 
 > **已并入 HCB / 保留为上游数据（2026-12-17）**：本仓 0.3.0-rc.2 的 83 行 `matrix.json`、`plugins.json` 与 `evidence/` 已按 `name@version` 原样并入 [PerryLink/dsh-hcb](https://github.com/PerryLink/dsh-hcb) 的 `data/runtime/0.3.0-rc.2/`（含 provenance、逐文件 SHA-256 与状态）。0.3.0-rc.3 的同清单 83 行复跑结果保存在本仓 `runs/0.3.0-rc.3/`，并同步并入 HCB 的 `data/runtime/0.3.0-rc.3/`。本仓继续作为**上游 runner 与数据源**保留；本仓根的 `matrix.json`/`evidence/` 仍是 0.3.0-rc.2 的原始 83 行，不改写为 rc.3。HCB 中的“声明兼容矩阵”（143 行、latestHost=0.2.2-rc.3）与“runtime-tested 数据”是两层，只有 7 个名字重叠且没有相同 `name@version`，不宣称 143 行都已验证。详见下方 §0 与 HCB 的 `data/runtime/index.json`。
 >
-> **发布状态（2026-12-21）**：GitHub https://github.com/PerryLink/dsh-hcb-runtime-matrix 已发布（最新 tag v0.1.1）；npm https://www.npmjs.com/package/dsh-hcb-runtime-matrix 已发布（2026-12-21 bootstrap）。**本目录 2026-12-15 的 83 行扩展已推送至 GitHub main（npm 已发布）**；后续发布流程见 PUBLISHING.md。
+> **发布状态（2026-12-21）**：GitHub https://github.com/PerryLink/dsh-hcb-runtime-matrix 已发布（最新 tag v0.1.2）；npm https://www.npmjs.com/package/dsh-hcb-runtime-matrix 已发布（2026-12-21 bootstrap）。**本目录 2026-12-15 的 83 行扩展已推送至 GitHub main（npm 已发布）**；后续发布流程见 PUBLISHING.md。
 >
 > 运行时间：原 MVP 2026-12-14 23:30:50–23:33:21（Asia/Shanghai）；本次扩展 **2026-12-15 18:18:56–18:26:28**（整轮 7m22s，含 bootstrap 32.6s）  
 > 目标：把 HCB 的 0.3.0-rc.2 真实 install + dump-config + boot 数据从 26 行扩展到 ≥60 行，每行带可复算证据。  

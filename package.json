@@ -1,6 +1,6 @@
 {
   "name": "dsh-hcb-runtime-matrix",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "private": false,
   "description": "HCB 0.3.0-rc.2/0.3.0-rc.3 runtime-tested matrix for DeepSeek Harness plugins (isolated install + dump-config + web boot).",
   "type": "module",
