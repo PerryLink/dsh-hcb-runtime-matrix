@@ -262,7 +262,7 @@ node run.mjs --bootstrap-runtime \
 | control-tencent-meeting-build-gate | `@deepseek-ai/dsh-tencent-meeting@0.3.0-rc.2` | 0.3.0-rc.2 | fail | pnpm `ERR_PNPM_IGNORED_BUILDS`：`@tencentcloud/tmeet@1.1.3` 构建脚本未获批准；失败后 profile 残留该依赖且 bundles 未启用，已记 warning。 |
 | control-notion-unpinned | `@deepseek-ai/dsh-notion` | 0.2.3-alpha.1 | pass | 裸名装到 npm `latest` 的旧版 0.2.3-alpha.1（无 DSH peers，所以兼容检查放行），install/dump/boot 都过，但**不是 0.3.0-rc.2 构建**。 |
 | control-cheso-design-unpinned | `dsh-cheso-design` | 0.1.9 | pass | **与 2026-12-14 不同**：本次裸名解析到 latest 0.1.9（旧版 0.1.6 已过 release-age 窗口），install/dump/boot 通过。说明 bare-name 结果会随时间翻转。 |
-| control-union-search-unpinned | `dsh-union-search` | 0.41.4 | fail | 裸名解析到 0.41.4（latest 0.41.58）；`engines.dsh` 为 `>=0.1.0-rc.2 <0.3.0-0` 被拒；钉 0.41.58 通过。 |
+| control-union-search-unpinned | `dsh-union-search` | 0.41.4 | fail | 裸名解析到 0.41.4（latest 0.41.58）；`engines.dsh` 为 `>=0.4.0-alpha.1 <0.5.0-0` 被拒；钉 0.41.58 通过。 |
 | control-manage-session-unpinned | `dsh-manage-session` | 2.1.8 | pass | **与 2026-12-14 不同**：本次裸名解析到 latest 2.1.8（旧版 2.1.4 已过 release-age 窗口），通过；2026-12-14 同名 spec 曾解析到 2.1.4 被拒。 |
 | control-cost-meter-unpinned | `dsh-cost-meter` | 1.9.113 | fail | 裸名解析到 1.9.113（2026-12-14 为 1.9.112；latest 1.9.117，钉住 core 为 1.9.115）；`engines.dsh` 拒绝 0.3.0-rc.2。 |
 | official-cua-mcp | `@deepseek-ai/dsh-cua-mcp@0.3.0-rc.2` | 0.3.0-rc.2 | fail | pnpm `ERR_PNPM_IGNORED_BUILDS`：`@deepseek-ai/dsh-subprocess-local@0.3.0-rc.2`、`koffi@3.1.1`、`node-pty@1.2.0-beta.15` 构建脚本未获批准；失败后 profile 残留，已记 warning。 |
